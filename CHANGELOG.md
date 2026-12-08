@@ -12,9 +12,10 @@
 ### Decisions
 - Data model: star schema, 1 fact table + 4 dimensions, many-to-one relationships, single-direction filtering.
 - Documentation: English first, Polish translation (`README.pl.md`).
+- Data audit (stage 1 closed): outliers kept and flagged with `HasDataQualityFlag`; spectral class recalculated from `st_teff`; 180–270 K zone flag kept as a proxy; source: NASA Exoplanet Archive. Details: `docs/data-audit.md`.
 
 ### Next
-- Stage 1: data audit (outliers, spectral classes, habitable zone definition, data source).
+- Stage 2: R2.0 score – revised formula, Python vs DAX.
 
 <details>
 <summary>🇵🇱 Wersja polska</summary>
@@ -28,7 +29,8 @@
 ### Decyzje
 - Model danych: schemat gwiazdy, 1 fakt + 4 wymiary, relacje wiele do jednego, filtrowanie jednokierunkowe.
 - Dokumentacja: najpierw angielski, potem tłumaczenie polskie (`README.pl.md`).
+- Audyt danych (etap 1 zamknięty): outliery zostają i dostają flagę `HasDataQualityFlag`; klasa widmowa liczona z `st_teff`; flaga strefy 180–270 K zostaje jako proxy; źródło: NASA Exoplanet Archive. Szczegóły: `docs/data-audit.md`.
 
 ### Co dalej
-- Etap 1: audyt danych (wartości odstające, klasy widmowe, definicja ekosfery, źródło danych).
+- Etap 2: R2.0 score – poprawiona formuła, Python czy DAX.
 </details>

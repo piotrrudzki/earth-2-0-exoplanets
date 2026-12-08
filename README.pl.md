@@ -11,7 +11,8 @@ który porządkuje planety według podobieństwa do Ziemi.
 _Do uzupełnienia._
 
 ## Źródło danych
-_Do uzupełnienia (źródło i sposób przygotowania plików CSV)._
+[NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/), przygotowane jako schemat gwiazdy w plikach CSV (`data/`).
+Ustalenia i decyzje dotyczące jakości danych (wartości odstające, klasy widmowe, strefa umiarkowana): [docs/data-audit.md](docs/data-audit.md).
 
 ## Model danych
 Schemat gwiazdy: tabela faktów `fact_exoplanet_metrics` (ziarno: planeta) i 4 wymiary:

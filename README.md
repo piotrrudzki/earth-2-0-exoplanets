@@ -11,7 +11,8 @@ that ranks planets by how similar they are to Earth.
 _To be completed._
 
 ## Data source
-_To be completed (source and preparation of the CSV files)._
+[NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/), prepared as a star schema in CSV files (`data/`).
+Data quality findings and decisions (outliers, spectral classes, temperate zone): [docs/data-audit.md](docs/data-audit.md).
 
 ## Data model
 Star schema: fact table `fact_exoplanet_metrics` (grain: one planet) and 4 dimensions:
