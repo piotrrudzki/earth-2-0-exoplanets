@@ -1,34 +1,36 @@
-# Ziemia 2.0 – które egzoplanety są najbardziej podobne do Ziemi?
+# Earth 2.0 – which exoplanets are most similar to Earth?
 
-Dashboard Power BI (2 strony) o egzoplanetach z autorskim wskaźnikiem **R2.0 score**,
-który porządkuje planety według podobieństwa do Ziemi.
+🇬🇧 English | 🇵🇱 [Wersja polska](README.pl.md)
 
-> Projekt w trakcie budowy. Postęp prac: [CHANGELOG.md](CHANGELOG.md).
+A two-page Power BI dashboard about exoplanets with a custom **R2.0 score**
+that ranks planets by how similar they are to Earth.
 
-## Cel projektu
-_Do uzupełnienia._
+> Work in progress. See [CHANGELOG.md](CHANGELOG.md) for progress.
 
-## Źródło danych
-_Do uzupełnienia (źródło i sposób przygotowania plików CSV)._
+## Project goal
+_To be completed._
 
-## Model danych
-Schemat gwiazdy: tabela faktów `fact_exoplanet_metrics` (ziarno: planeta) i 4 wymiary:
+## Data source
+_To be completed (source and preparation of the CSV files)._
+
+## Data model
+Star schema: fact table `fact_exoplanet_metrics` (grain: one planet) and 4 dimensions:
 `dim_planet`, `dim_star`, `dim_discovery`, `dim_calendar`.
-_Diagram i opis relacji – do uzupełnienia._
+_Diagram and relationship description – to be completed._
 
 ## R2.0 score
-_Opis wskaźnika – do uzupełnienia po etapie 2._
+_Description of the score – to be completed after stage 2._
 
-## Zrzuty ekranu
-_Do uzupełnienia._
+## Screenshots
+_To be completed._
 
-## Struktura repozytorium
+## Repository structure
 ```
-data/      pliki CSV (fakt + wymiary)
-python/    earth20_score.py – obliczanie wskaźnika
-powerbi/   raport w formacie .pbip
-docs/      dokumentacja i zrzuty ekranu (docs/img)
+data/      CSV files (fact + dimensions)
+python/    earth20_score.py – score calculation
+powerbi/   report in .pbip format
+docs/      documentation and screenshots (docs/img)
 ```
 
-## Jak uruchomić
-_Do uzupełnienia._
+## How to run
+_To be completed._
