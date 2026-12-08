@@ -1,0 +1,5651 @@
+pl_name,PlanetClass,PlanetID
+11 Com b,Gas Giant,1
+11 UMi b,Gas Giant,2
+14 And b,Gas Giant,3
+14 Her b,Gas Giant,4
+16 Cyg B b,Gas Giant,5
+17 Sco b,Gas Giant,6
+18 Del b,Gas Giant,7
+1RXS J160929.1-210524 b,Gas Giant,8
+24 Boo b,Gas Giant,9
+24 Sex b,Gas Giant,10
+24 Sex c,Gas Giant,11
+2M0437 b,Gas Giant,12
+2MASS J01225093-2439505 b,Gas Giant,13
+2MASS J02192210-3925225 b,Gas Giant,14
+2MASS J0249-0557 c,Gas Giant,15
+2MASS J03590986+2009361 b,Gas Giant,16
+2MASS J04414489+2301513 b,Gas Giant,17
+2MASS J11550485-7919108 b,Gas Giant,18
+2MASS J12073346-3932539 b,Gas Giant,19
+2MASS J19383260+4603591 b,Gas Giant,20
+2MASS J21252752-8138278 b,Gas Giant,21
+2MASS J22362452+4751425 b,Gas Giant,22
+2MASS J22501512+2325342 b,Gas Giant,23
+4 UMa b,Gas Giant,24
+47 UMa b,Gas Giant,25
+47 UMa c,Gas Giant,26
+47 UMa d,Gas Giant,27
+51 Peg b,Gas Giant,28
+55 Cnc B b,Super-Earth,29
+55 Cnc B c,Sub-Neptune,30
+55 Cnc b,Gas Giant,31
+55 Cnc c,Gas Giant,32
+55 Cnc d,Gas Giant,33
+55 Cnc e,Super-Earth,34
+55 Cnc f,Gas Giant,35
+6 Lyn b,Gas Giant,36
+61 Vir b,Sub-Neptune,37
+61 Vir c,Sub-Neptune,38
+61 Vir d,Sub-Neptune,39
+7 CMa b,Gas Giant,40
+7 CMa c,Gas Giant,41
+70 Vir b,Gas Giant,42
+75 Cet b,Gas Giant,43
+75 Cet c,Gas Giant,44
+8 UMi b,Gas Giant,45
+81 Cet b,Gas Giant,46
+91 Aqr b,Gas Giant,47
+AB Aur b,Gas Giant,48
+AB Pic b,Gas Giant,49
+AF Lep b,Gas Giant,50
+AU Mic b,Sub-Neptune,51
+AU Mic c,Sub-Neptune,52
+BD+03 2562 b,Gas Giant,53
+BD+14 4559 b,Gas Giant,54
+BD+15 2375 b,Gas Giant,55
+BD+15 2940 b,Gas Giant,56
+BD+20 2457 b,Gas Giant,57
+BD+20 2457 c,Gas Giant,58
+BD+20 274 b,Gas Giant,59
+BD+20 594 b,Sub-Neptune,60
+BD+37 3172 b,Gas Giant,61
+BD+42 2315 b,Gas Giant,62
+BD+45 564 b,Gas Giant,63
+BD+48 738 b,Gas Giant,64
+BD+48 740 b,Gas Giant,65
+BD+49 828 b,Gas Giant,66
+BD+55 362 b,Gas Giant,67
+BD+60 1417 b,Gas Giant,68
+BD+63 1405 b,Gas Giant,69
+BD-06 1339 c,Gas Giant,70
+BD-08 2823 c,Gas Giant,71
+BD-10 3166 b,Gas Giant,72
+BD-11 4672 b,Gas Giant,73
+BD-11 4672 c,Sub-Neptune,74
+BD-13 2130 b,Gas Giant,75
+BD-14 3065 b,Gas Giant,76
+BD-17 63 b,Gas Giant,77
+BD-210397 b,Gas Giant,78
+BD-210397 c,Gas Giant,79
+BEBOP-3 b,Gas Giant,80
+Barnard b,Terrestrial,81
+Barnard c,Terrestrial,82
+Barnard d,Terrestrial,83
+Barnard e,Terrestrial,84
+CD Cet b,Super-Earth,85
+CD-35 2722 b,Gas Giant,86
+CFBDSIR J145829+101343 b,Gas Giant,87
+CI Tau c,Gas Giant,88
+COCONUTS-2 b,Gas Giant,89
+CT Cha b,Gas Giant,90
+CoRoT-1 b,Gas Giant,91
+CoRoT-10 b,Gas Giant,92
+CoRoT-11 b,Gas Giant,93
+CoRoT-12 b,Gas Giant,94
+CoRoT-13 b,Gas Giant,95
+CoRoT-14 b,Gas Giant,96
+CoRoT-16 b,Gas Giant,97
+CoRoT-17 b,Gas Giant,98
+CoRoT-18 b,Gas Giant,99
+CoRoT-19 b,Gas Giant,100
+CoRoT-2 b,Gas Giant,101
+CoRoT-20 b,Gas Giant,102
+CoRoT-20 c,Gas Giant,103
+CoRoT-21 b,Gas Giant,104
+CoRoT-22 b,Sub-Neptune,105
+CoRoT-23 b,Gas Giant,106
+CoRoT-24 b,Sub-Neptune,107
+CoRoT-24 c,Sub-Neptune,108
+CoRoT-25 b,Gas Giant,109
+CoRoT-26 b,Gas Giant,110
+CoRoT-27 b,Gas Giant,111
+CoRoT-28 b,Gas Giant,112
+CoRoT-29 b,Gas Giant,113
+CoRoT-3 b,Gas Giant,114
+CoRoT-30 b,Gas Giant,115
+CoRoT-31 b,Gas Giant,116
+CoRoT-32 b,Gas Giant,117
+CoRoT-35 b,Gas Giant,118
+CoRoT-36 b,Gas Giant,119
+CoRoT-4 b,Gas Giant,120
+CoRoT-5 b,Gas Giant,121
+CoRoT-6 b,Gas Giant,122
+CoRoT-7 b,Super-Earth,123
+CoRoT-7 c,Sub-Neptune,124
+CoRoT-8 b,Gas Giant,125
+CoRoT-9 b,Gas Giant,126
+DE CVn b,Gas Giant,127
+DH Tau b,Gas Giant,128
+DMPP-1 b,Sub-Neptune,129
+DMPP-1 c,Sub-Neptune,130
+DMPP-1 d,Sub-Neptune,131
+DMPP-1 e,Super-Earth,132
+DMPP-2 b,Gas Giant,133
+DMPP-2 c,Gas Giant,134
+DMPP-2 d,Gas Giant,135
+DMPP-3 A b,Super-Earth,136
+DMPP-4 b,Sub-Neptune,137
+DMPP-6 b,Sub-Neptune,138
+DMPP-6 c,Sub-Neptune,139
+DMPP-7 b,Gas Giant,140
+DMPP-8 b,Gas Giant,141
+DMPP-9 b,Sub-Neptune,142
+DP Leo b,Gas Giant,143
+EPIC 201170410.02,Terrestrial,144
+EPIC 201595106 b,Super-Earth,145
+EPIC 201757695.02,Terrestrial,146
+EPIC 201841433 b,Terrestrial,147
+EPIC 205950854 c,Super-Earth,148
+EPIC 211822797 b,Super-Earth,149
+EPIC 211945201 b,Sub-Neptune,150
+EPIC 212297394 b,Super-Earth,151
+EPIC 212297394 c,Sub-Neptune,152
+EPIC 212587672 b,Super-Earth,153
+EPIC 212587672 c,Sub-Neptune,154
+EPIC 212737443 b,Sub-Neptune,155
+EPIC 212737443 c,Sub-Neptune,156
+EPIC 220674823 b,Super-Earth,157
+EPIC 220674823 c,Sub-Neptune,158
+EPIC 228836835 b,Terrestrial,159
+EPIC 229004835 b,Sub-Neptune,160
+EPIC 246851721 b,Gas Giant,161
+EPIC 249893012 b,Super-Earth,162
+EPIC 249893012 c,Sub-Neptune,163
+EPIC 249893012 d,Sub-Neptune,164
+FU Tau b,Gas Giant,165
+G 192-15 b,Terrestrial,166
+G 192-15 c,Sub-Neptune,167
+G 196-3 b,Gas Giant,168
+G 261-6 b,Terrestrial,169
+G 264-012 b,Super-Earth,170
+G 264-012 c,Super-Earth,171
+G 9-40 b,Super-Earth,172
+GJ 1002 b,Terrestrial,173
+GJ 1002 c,Terrestrial,174
+GJ 1061 b,Terrestrial,175
+GJ 1061 c,Terrestrial,176
+GJ 1061 d,Terrestrial,177
+GJ 1132 b,Terrestrial,178
+GJ 1132 c,Super-Earth,179
+GJ 1137 c,Sub-Neptune,180
+GJ 1148 b,Gas Giant,181
+GJ 1148 c,Gas Giant,182
+GJ 1151 c,Sub-Neptune,183
+GJ 1214 b,Sub-Neptune,184
+GJ 1252 b,Terrestrial,185
+GJ 1265 b,Sub-Neptune,186
+GJ 1289 b,Sub-Neptune,187
+GJ 143 b,Sub-Neptune,188
+GJ 15 A b,Super-Earth,189
+GJ 15 A c,Gas Giant,190
+GJ 160.2 b,Sub-Neptune,191
+GJ 163 b,Sub-Neptune,192
+GJ 163 c,Sub-Neptune,193
+GJ 163 d,Sub-Neptune,194
+GJ 179 b,Gas Giant,195
+GJ 180 b,Sub-Neptune,196
+GJ 180 c,Sub-Neptune,197
+GJ 180 d,Sub-Neptune,198
+GJ 2030 b,Sub-Neptune,199
+GJ 2030 c,Gas Giant,200
+GJ 2056 b,Sub-Neptune,201
+GJ 2126 b,Gas Giant,202
+GJ 229 A c,Sub-Neptune,203
+GJ 229 b,Sub-Neptune,204
+GJ 238 b,Terrestrial,205
+GJ 251 b,Super-Earth,206
+GJ 251 c,Super-Earth,207
+GJ 27.1 b,Sub-Neptune,208
+GJ 273 b,Super-Earth,209
+GJ 273 c,Terrestrial,210
+GJ 3021 b,Gas Giant,211
+GJ 3082 b,Sub-Neptune,212
+GJ 3090 b,Sub-Neptune,213
+GJ 3090 c,Sub-Neptune,214
+GJ 3138 b,Terrestrial,215
+GJ 3138 c,Super-Earth,216
+GJ 3138 d,Sub-Neptune,217
+GJ 317 b,Gas Giant,218
+GJ 317 c,Gas Giant,219
+GJ 3222 b,Sub-Neptune,220
+GJ 328 b,Gas Giant,221
+GJ 328 c,Sub-Neptune,222
+GJ 3293 b,Sub-Neptune,223
+GJ 3293 c,Sub-Neptune,224
+GJ 3293 d,Sub-Neptune,225
+GJ 3293 e,Super-Earth,226
+GJ 3323 b,Terrestrial,227
+GJ 3323 c,Super-Earth,228
+GJ 3341 b,Sub-Neptune,229
+GJ 3378 b,Super-Earth,230
+GJ 338 B b,Sub-Neptune,231
+GJ 3470 b,Sub-Neptune,232
+GJ 3473 b,Super-Earth,233
+GJ 3473 c,Sub-Neptune,234
+GJ 3512 b,Gas Giant,235
+GJ 3512 c,Gas Giant,236
+GJ 357 b,Terrestrial,237
+GJ 357 c,Super-Earth,238
+GJ 357 d,Sub-Neptune,239
+GJ 3634 b,Sub-Neptune,240
+GJ 367 b,Terrestrial,241
+GJ 3779 b,Sub-Neptune,242
+GJ 3929 b,Terrestrial,243
+GJ 3929 c,Sub-Neptune,244
+GJ 393 b,Terrestrial,245
+GJ 3942 b,Sub-Neptune,246
+GJ 3988 b,Super-Earth,247
+GJ 3998 b,Super-Earth,248
+GJ 3998 c,Sub-Neptune,249
+GJ 3998 d,Sub-Neptune,250
+GJ 411 b,Super-Earth,251
+GJ 414 A b,Sub-Neptune,252
+GJ 414 A c,Gas Giant,253
+GJ 422 b,Sub-Neptune,254
+GJ 4274 b,Super-Earth,255
+GJ 4274 c,Sub-Neptune,256
+GJ 4276 b,Sub-Neptune,257
+GJ 433 b,Sub-Neptune,258
+GJ 433 c,Gas Giant,259
+GJ 433 d,Sub-Neptune,260
+GJ 436 b,Sub-Neptune,261
+GJ 463 b,Gas Giant,262
+GJ 480 b,Sub-Neptune,263
+GJ 486 b,Super-Earth,264
+GJ 504 b,Gas Giant,265
+GJ 514 b,Sub-Neptune,266
+GJ 536 b,Sub-Neptune,267
+GJ 536 c,Sub-Neptune,268
+GJ 581 b,Sub-Neptune,269
+GJ 581 c,Sub-Neptune,270
+GJ 581 e,Super-Earth,271
+GJ 625 b,Super-Earth,272
+GJ 649 b,Gas Giant,273
+GJ 674 b,Sub-Neptune,274
+GJ 676 A b,Gas Giant,275
+GJ 676 A c,Gas Giant,276
+GJ 676 A d,Super-Earth,277
+GJ 676 A e,Sub-Neptune,278
+GJ 680 b,Gas Giant,279
+GJ 682 b,Super-Earth,280
+GJ 682 c,Sub-Neptune,281
+GJ 685 b,Sub-Neptune,282
+GJ 687 b,Sub-Neptune,283
+GJ 687 c,Sub-Neptune,284
+GJ 720 A b,Sub-Neptune,285
+GJ 724 b,Sub-Neptune,286
+GJ 740 b,Super-Earth,287
+GJ 806 b,Super-Earth,288
+GJ 806 c,Sub-Neptune,289
+GJ 832 b,Gas Giant,290
+GJ 849 b,Gas Giant,291
+GJ 849 c,Gas Giant,292
+GJ 86 b,Gas Giant,293
+GJ 876 b,Gas Giant,294
+GJ 876 c,Gas Giant,295
+GJ 876 d,Sub-Neptune,296
+GJ 876 e,Sub-Neptune,297
+GJ 887 b,Super-Earth,298
+GJ 887 c,Sub-Neptune,299
+GJ 887 d,Sub-Neptune,300
+GJ 887 e,Terrestrial,301
+GJ 896 A b,Gas Giant,302
+GJ 900 b,Gas Giant,303
+GJ 9066 c,Gas Giant,304
+GJ 9404 b,Sub-Neptune,305
+GJ 96 b,Sub-Neptune,306
+GJ 9689 b,Sub-Neptune,307
+GJ 9714 b,Gas Giant,308
+GJ 9773 b,Gas Giant,309
+GJ 9827 b,Super-Earth,310
+GJ 9827 c,Terrestrial,311
+GJ 9827 d,Super-Earth,312
+GPX-1 b,Gas Giant,313
+GQ Lup b,Gas Giant,314
+GSC 06214-00210 b,Gas Giant,315
+GU Psc b,Gas Giant,316
+Gaia-1 b,Gas Giant,317
+Gaia-2 b,Gas Giant,318
+Gaia23braL b,Gas Giant,319
+Gl 378 b,Sub-Neptune,320
+Gl 410 b,Sub-Neptune,321
+Gl 49 b,Sub-Neptune,322
+Gl 686 b,Sub-Neptune,323
+Gl 725 A b,Super-Earth,324
+Gliese 12 b,Terrestrial,325
+Gliese 48 b,Sub-Neptune,326
+HAT-P-1 b,Gas Giant,327
+HAT-P-11 b,Sub-Neptune,328
+HAT-P-11 c,Gas Giant,329
+HAT-P-12 b,Gas Giant,330
+HAT-P-13 b,Gas Giant,331
+HAT-P-13 c,Gas Giant,332
+HAT-P-14 b,Gas Giant,333
+HAT-P-15 b,Gas Giant,334
+HAT-P-16 b,Gas Giant,335
+HAT-P-17 b,Gas Giant,336
+HAT-P-17 c,Gas Giant,337
+HAT-P-18 b,Gas Giant,338
+HAT-P-19 b,Gas Giant,339
+HAT-P-2 b,Gas Giant,340
+HAT-P-20 b,Gas Giant,341
+HAT-P-21 b,Gas Giant,342
+HAT-P-22 b,Gas Giant,343
+HAT-P-23 b,Gas Giant,344
+HAT-P-24 b,Gas Giant,345
+HAT-P-25 b,Gas Giant,346
+HAT-P-26 b,Gas Giant,347
+HAT-P-27 b,Gas Giant,348
+HAT-P-28 b,Gas Giant,349
+HAT-P-29 b,Gas Giant,350
+HAT-P-3 b,Gas Giant,351
+HAT-P-30 b,Gas Giant,352
+HAT-P-31 b,Gas Giant,353
+HAT-P-32 b,Gas Giant,354
+HAT-P-33 b,Gas Giant,355
+HAT-P-34 b,Gas Giant,356
+HAT-P-35 b,Gas Giant,357
+HAT-P-36 b,Gas Giant,358
+HAT-P-37 b,Gas Giant,359
+HAT-P-38 b,Gas Giant,360
+HAT-P-39 b,Gas Giant,361
+HAT-P-4 b,Gas Giant,362
+HAT-P-40 b,Gas Giant,363
+HAT-P-41 b,Gas Giant,364
+HAT-P-42 b,Gas Giant,365
+HAT-P-43 b,Gas Giant,366
+HAT-P-44 b,Gas Giant,367
+HAT-P-44 c,Gas Giant,368
+HAT-P-45 b,Gas Giant,369
+HAT-P-46 b,Gas Giant,370
+HAT-P-47 b,Gas Giant,371
+HAT-P-49 b,Gas Giant,372
+HAT-P-5 b,Gas Giant,373
+HAT-P-50 b,Gas Giant,374
+HAT-P-51 b,Gas Giant,375
+HAT-P-52 b,Gas Giant,376
+HAT-P-53 b,Gas Giant,377
+HAT-P-54 b,Gas Giant,378
+HAT-P-55 b,Gas Giant,379
+HAT-P-56 b,Gas Giant,380
+HAT-P-57 b,Gas Giant,381
+HAT-P-58 b,Gas Giant,382
+HAT-P-59 b,Gas Giant,383
+HAT-P-6 b,Gas Giant,384
+HAT-P-60 b,Gas Giant,385
+HAT-P-61 b,Gas Giant,386
+HAT-P-62 b,Gas Giant,387
+HAT-P-63 b,Gas Giant,388
+HAT-P-64 b,Gas Giant,389
+HAT-P-65 b,Gas Giant,390
+HAT-P-66 b,Gas Giant,391
+HAT-P-67 b,Gas Giant,392
+HAT-P-68 b,Gas Giant,393
+HAT-P-69 b,Gas Giant,394
+HAT-P-7 b,Gas Giant,395
+HAT-P-70 b,Gas Giant,396
+HAT-P-8 b,Gas Giant,397
+HAT-P-9 b,Gas Giant,398
+HATS-1 b,Gas Giant,399
+HATS-10 b,Gas Giant,400
+HATS-11 b,Gas Giant,401
+HATS-12 b,Gas Giant,402
+HATS-13 b,Gas Giant,403
+HATS-14 b,Gas Giant,404
+HATS-15 b,Gas Giant,405
+HATS-16 b,Gas Giant,406
+HATS-17 b,Gas Giant,407
+HATS-18 b,Gas Giant,408
+HATS-2 b,Gas Giant,409
+HATS-22 b,Gas Giant,410
+HATS-23 b,Gas Giant,411
+HATS-24 b,Gas Giant,412
+HATS-25 b,Gas Giant,413
+HATS-26 b,Gas Giant,414
+HATS-27 b,Gas Giant,415
+HATS-28 b,Gas Giant,416
+HATS-29 b,Gas Giant,417
+HATS-3 b,Gas Giant,418
+HATS-30 b,Gas Giant,419
+HATS-31 b,Gas Giant,420
+HATS-32 b,Gas Giant,421
+HATS-33 b,Gas Giant,422
+HATS-34 b,Gas Giant,423
+HATS-35 b,Gas Giant,424
+HATS-36 b,Gas Giant,425
+HATS-37 A b,Gas Giant,426
+HATS-38 b,Gas Giant,427
+HATS-39 b,Gas Giant,428
+HATS-4 b,Gas Giant,429
+HATS-40 b,Gas Giant,430
+HATS-41 b,Gas Giant,431
+HATS-42 b,Gas Giant,432
+HATS-43 b,Gas Giant,433
+HATS-44 b,Gas Giant,434
+HATS-45 b,Gas Giant,435
+HATS-46 b,Gas Giant,436
+HATS-47 b,Gas Giant,437
+HATS-48 A b,Gas Giant,438
+HATS-49 b,Gas Giant,439
+HATS-5 b,Gas Giant,440
+HATS-50 b,Gas Giant,441
+HATS-51 b,Gas Giant,442
+HATS-52 b,Gas Giant,443
+HATS-53 b,Gas Giant,444
+HATS-54 b,Gas Giant,445
+HATS-55 b,Gas Giant,446
+HATS-56 b,Gas Giant,447
+HATS-57 b,Gas Giant,448
+HATS-58 A b,Gas Giant,449
+HATS-59 b,Gas Giant,450
+HATS-59 c,Gas Giant,451
+HATS-6 b,Gas Giant,452
+HATS-60 b,Gas Giant,453
+HATS-61 b,Gas Giant,454
+HATS-62 b,Gas Giant,455
+HATS-63 b,Gas Giant,456
+HATS-64 b,Gas Giant,457
+HATS-65 b,Gas Giant,458
+HATS-66 b,Gas Giant,459
+HATS-67 b,Gas Giant,460
+HATS-68 b,Gas Giant,461
+HATS-69 b,Gas Giant,462
+HATS-7 b,Gas Giant,463
+HATS-70 b,Gas Giant,464
+HATS-71 b,Gas Giant,465
+HATS-72 b,Gas Giant,466
+HATS-74 A b,Gas Giant,467
+HATS-75 b,Gas Giant,468
+HATS-76 b,Gas Giant,469
+HATS-77 b,Gas Giant,470
+HATS-8 b,Gas Giant,471
+HATS-9 b,Gas Giant,472
+HD 100508 b,Gas Giant,473
+HD 100546 b,Gas Giant,474
+HD 100655 b,Gas Giant,475
+HD 100777 b,Gas Giant,476
+HD 101581 b,Terrestrial,477
+HD 101581 c,Terrestrial,478
+HD 10180 e,Sub-Neptune,479
+HD 10180 f,Sub-Neptune,480
+HD 10180 h,Gas Giant,481
+HD 101930 b,Gas Giant,482
+HD 102117 b,Gas Giant,483
+HD 102195 b,Gas Giant,484
+HD 102272 b,Gas Giant,485
+HD 102329 b,Gas Giant,486
+HD 102843 b,Gas Giant,487
+HD 102888 b,Gas Giant,488
+HD 102956 b,Gas Giant,489
+HD 103197 b,Sub-Neptune,490
+HD 103720 b,Gas Giant,491
+HD 103774 b,Gas Giant,492
+HD 103891 b,Gas Giant,493
+HD 103949 b,Sub-Neptune,494
+HD 104067 b,Gas Giant,495
+HD 104067 c,Sub-Neptune,496
+HD 10442 b,Gas Giant,497
+HD 104985 b,Gas Giant,498
+HD 105618 b,Sub-Neptune,499
+HD 105618 c,Gas Giant,500
+HD 105779 b,Gas Giant,501
+HD 106252 b,Gas Giant,502
+HD 106270 b,Gas Giant,503
+HD 106315 b,Sub-Neptune,504
+HD 106315 c,Sub-Neptune,505
+HD 10647 b,Gas Giant,506
+HD 106515 A b,Gas Giant,507
+HD 106906 b,Gas Giant,508
+HD 10697 b,Gas Giant,509
+HD 107148 b,Gas Giant,510
+HD 107148 c,Sub-Neptune,511
+HD 108147 b,Gas Giant,512
+HD 108202 b,Gas Giant,513
+HD 108236 b,Super-Earth,514
+HD 108236 c,Sub-Neptune,515
+HD 108236 e,Sub-Neptune,516
+HD 108236 f,Sub-Neptune,517
+HD 108341 b,Gas Giant,518
+HD 108863 b,Gas Giant,519
+HD 108874 b,Gas Giant,520
+HD 108874 c,Gas Giant,521
+HD 109246 b,Gas Giant,522
+HD 109271 b,Sub-Neptune,523
+HD 109271 c,Sub-Neptune,524
+HD 109286 b,Gas Giant,525
+HD 109749 b,Gas Giant,526
+HD 10975 b,Gas Giant,527
+HD 109833 b,Sub-Neptune,528
+HD 109833 c,Sub-Neptune,529
+HD 109988 b,Gas Giant,530
+HD 110014 b,Gas Giant,531
+HD 110067 b,Sub-Neptune,532
+HD 110067 d,Sub-Neptune,533
+HD 110067 f,Sub-Neptune,534
+HD 110082 b,Sub-Neptune,535
+HD 110113 b,Sub-Neptune,536
+HD 110113 c,Sub-Neptune,537
+HD 110537 b,Gas Giant,538
+HD 11112 b,Gas Giant,539
+HD 111232 b,Gas Giant,540
+HD 111232 c,Gas Giant,541
+HD 111591 b,Gas Giant,542
+HD 111998 b,Gas Giant,543
+HD 112300 b,Gas Giant,544
+HD 112570 b,Gas Giant,545
+HD 112640 b,Gas Giant,546
+HD 113337 b,Gas Giant,547
+HD 113337 c,Gas Giant,548
+HD 11343 c,Gas Giant,549
+HD 113538 b,Gas Giant,550
+HD 113538 c,Gas Giant,551
+HD 113996 b,Gas Giant,552
+HD 114082 b,Gas Giant,553
+HD 114386 b,Gas Giant,554
+HD 114386 c,Gas Giant,555
+HD 114729 b,Gas Giant,556
+HD 114783 b,Gas Giant,557
+HD 114783 c,Gas Giant,558
+HD 11505 b,Gas Giant,559
+HD 11506 b,Gas Giant,560
+HD 11506 c,Gas Giant,561
+HD 11506 d,Gas Giant,562
+HD 115404 A b,Gas Giant,563
+HD 115404 A c,Gas Giant,564
+HD 115954 b,Gas Giant,565
+HD 116029 b,Gas Giant,566
+HD 117207 b,Gas Giant,567
+HD 11755 b,Gas Giant,568
+HD 117618 b,Gas Giant,569
+HD 118203 b,Gas Giant,570
+HD 118203 c,Gas Giant,571
+HD 11964 b,Gas Giant,572
+HD 11964 c,Sub-Neptune,573
+HD 11977 b,Gas Giant,574
+HD 120084 b,Gas Giant,575
+HD 121504 b,Gas Giant,576
+HD 12235 b,Sub-Neptune,577
+HD 12235 c,Gas Giant,578
+HD 122562 c,Gas Giant,579
+HD 124330 b,Gas Giant,580
+HD 12484 b,Gas Giant,581
+HD 125271 b,Gas Giant,582
+HD 125390 b,Gas Giant,583
+HD 125612 b,Gas Giant,584
+HD 125612 c,Sub-Neptune,585
+HD 125612 d,Gas Giant,586
+HD 126105 b,Gas Giant,587
+HD 12648 b,Gas Giant,588
+HD 126525 b,Gas Giant,589
+HD 12661 b,Gas Giant,590
+HD 12661 c,Gas Giant,591
+HD 126614 b,Gas Giant,592
+HD 127506 b,Sub-Neptune,593
+HD 128311 b,Gas Giant,594
+HD 128311 c,Gas Giant,595
+HD 128356 b,Gas Giant,596
+HD 128717 b,Gas Giant,597
+HD 129445 b,Gas Giant,598
+HD 130322 b,Gas Giant,599
+HD 131496 b,Gas Giant,600
+HD 13167 b,Gas Giant,601
+HD 13189 b,Gas Giant,602
+HD 132406 b,Gas Giant,603
+HD 132563 b,Gas Giant,604
+HD 133131 A b,Gas Giant,605
+HD 133131 A c,Gas Giant,606
+HD 133131 B b,Gas Giant,607
+HD 134060 b,Sub-Neptune,608
+HD 134060 c,Sub-Neptune,609
+HD 134606 b,Sub-Neptune,610
+HD 134606 c,Sub-Neptune,611
+HD 134606 d,Gas Giant,612
+HD 134606 e,Super-Earth,613
+HD 134606 f,Sub-Neptune,614
+HD 134987 b,Gas Giant,615
+HD 134987 c,Gas Giant,616
+HD 135344 A b,Gas Giant,617
+HD 135625 b,Gas Giant,618
+HD 135694 b,Sub-Neptune,619
+HD 135872 b,Gas Giant,620
+HD 136118 b,Gas Giant,621
+HD 136352 b,Super-Earth,622
+HD 136352 c,Sub-Neptune,623
+HD 136352 d,Sub-Neptune,624
+HD 136418 b,Gas Giant,625
+HD 136925 b,Gas Giant,626
+HD 13724 c,Gas Giant,627
+HD 137388 b,Gas Giant,628
+HD 137496 b,Super-Earth,629
+HD 137496 c,Gas Giant,630
+HD 13808 b,Sub-Neptune,631
+HD 13808 c,Sub-Neptune,632
+HD 13908 b,Gas Giant,633
+HD 13908 c,Gas Giant,634
+HD 13931 b,Gas Giant,635
+HD 139357 b,Gas Giant,636
+HD 1397 b,Gas Giant,637
+HD 14067 b,Gas Giant,638
+HD 140901 b,Sub-Neptune,639
+HD 140901 c,Gas Giant,640
+HD 141004 b,Sub-Neptune,641
+HD 141399 b,Gas Giant,642
+HD 141399 c,Gas Giant,643
+HD 141399 d,Gas Giant,644
+HD 141399 e,Gas Giant,645
+HD 141937 b,Gas Giant,646
+HD 142 A d,Gas Giant,647
+HD 142 b,Gas Giant,648
+HD 142 c,Gas Giant,649
+HD 142022 A b,Gas Giant,650
+HD 142245 b,Gas Giant,651
+HD 142415 b,Gas Giant,652
+HD 143105 b,Gas Giant,653
+HD 143361 b,Gas Giant,654
+HD 143811 AB b,Gas Giant,655
+HD 144899 b,Sub-Neptune,656
+HD 145377 b,Gas Giant,657
+HD 145457 b,Gas Giant,658
+HD 145675 c,Gas Giant,659
+HD 145934 b,Gas Giant,660
+HD 1461 b,Sub-Neptune,661
+HD 1461 c,Sub-Neptune,662
+HD 147018 b,Gas Giant,663
+HD 147018 c,Gas Giant,664
+HD 147379 b,Sub-Neptune,665
+HD 147513 b,Gas Giant,666
+HD 14787 b,Gas Giant,667
+HD 147873 b,Gas Giant,668
+HD 147873 c,Gas Giant,669
+HD 148156 b,Gas Giant,670
+HD 148164 b,Gas Giant,671
+HD 148164 c,Gas Giant,672
+HD 148427 b,Gas Giant,673
+HD 149026 b,Gas Giant,674
+HD 149143 b,Gas Giant,675
+HD 149806 b,Gas Giant,676
+HD 150010 b,Gas Giant,677
+HD 1502 b,Gas Giant,678
+HD 150706 b,Gas Giant,679
+HD 151450 b,Gas Giant,680
+HD 151450 c,Gas Giant,681
+HD 152079 b,Gas Giant,682
+HD 152581 b,Gas Giant,683
+HD 152843 b,Sub-Neptune,684
+HD 152843 c,Sub-Neptune,685
+HD 15337 b,Super-Earth,686
+HD 15337 c,Sub-Neptune,687
+HD 153557 b,Sub-Neptune,688
+HD 153557 c,Sub-Neptune,689
+HD 153557 d,Gas Giant,690
+HD 153950 b,Gas Giant,691
+HD 154088 b,Sub-Neptune,692
+HD 154345 b,Gas Giant,693
+HD 154391 b,Gas Giant,694
+HD 154672 b,Gas Giant,695
+HD 154857 b,Gas Giant,696
+HD 154857 c,Gas Giant,697
+HD 155193 b,Gas Giant,698
+HD 155358 b,Gas Giant,699
+HD 155358 c,Gas Giant,700
+HD 155918 b,Sub-Neptune,701
+HD 155918 c,Gas Giant,702
+HD 156098 b,Sub-Neptune,703
+HD 156098 c,Gas Giant,704
+HD 156279 b,Gas Giant,705
+HD 156279 c,Gas Giant,706
+HD 156411 b,Gas Giant,707
+HD 156668 b,Super-Earth,708
+HD 156668 c,Gas Giant,709
+HD 156846 b,Gas Giant,710
+HD 158038 b,Gas Giant,711
+HD 158259 b,Super-Earth,712
+HD 158996 b,Gas Giant,713
+HD 15906 b,Sub-Neptune,714
+HD 15906 c,Sub-Neptune,715
+HD 159243 b,Gas Giant,716
+HD 159243 c,Gas Giant,717
+HD 159868 b,Gas Giant,718
+HD 159868 c,Gas Giant,719
+HD 1605 b,Gas Giant,720
+HD 1605 c,Gas Giant,721
+HD 160691 d,Sub-Neptune,722
+HD 161178 b,Gas Giant,723
+HD 16141 b,Gas Giant,724
+HD 16175 b,Gas Giant,725
+HD 162020 b,Gas Giant,726
+HD 163607 b,Gas Giant,727
+HD 163607 c,Gas Giant,728
+HD 16417 b,Sub-Neptune,729
+HD 164509 b,Gas Giant,730
+HD 164595 b,Sub-Neptune,731
+HD 164604 b,Gas Giant,732
+HD 164604 c,Gas Giant,733
+HD 164922 b,Gas Giant,734
+HD 164922 c,Sub-Neptune,735
+HD 164922 d,Super-Earth,736
+HD 164922 e,Sub-Neptune,737
+HD 165131 b,Gas Giant,738
+HD 165155 b,Gas Giant,739
+HD 1666 b,Gas Giant,740
+HD 166724 b,Gas Giant,741
+HD 167042 b,Gas Giant,742
+HD 16760 b,Gas Giant,743
+HD 167677 b,Gas Giant,744
+HD 167768 b,Gas Giant,745
+HD 168009 b,Sub-Neptune,746
+HD 168443 b,Gas Giant,747
+HD 168443 c,Gas Giant,748
+HD 168746 b,Gas Giant,749
+HD 168863 b,Gas Giant,750
+HD 1690 b,Gas Giant,751
+HD 16905 b,Gas Giant,752
+HD 169142 b,Gas Giant,753
+HD 169830 b,Gas Giant,754
+HD 169830 c,Gas Giant,755
+HD 170469 b,Gas Giant,756
+HD 17092 b,Gas Giant,757
+HD 171028 b,Gas Giant,758
+HD 171238 b,Gas Giant,759
+HD 17156 b,Gas Giant,760
+HD 173416 b,Gas Giant,761
+HD 174205 b,Gas Giant,762
+HD 175167 b,Gas Giant,763
+HD 175541 b,Gas Giant,764
+HD 17674 b,Gas Giant,765
+HD 176986 d,Sub-Neptune,766
+HD 177565 b,Sub-Neptune,767
+HD 177830 b,Gas Giant,768
+HD 177830 c,Gas Giant,769
+HD 178911 B b,Gas Giant,770
+HD 179949 b,Gas Giant,771
+HD 180053 b,Gas Giant,772
+HD 18015 b,Gas Giant,773
+HD 180314 b,Gas Giant,774
+HD 180617 b,Sub-Neptune,775
+HD 180902 b,Gas Giant,776
+HD 181234 b,Gas Giant,777
+HD 181342 b,Gas Giant,778
+HD 18143 b,Sub-Neptune,779
+HD 18143 c,Gas Giant,780
+HD 181433 d,Gas Giant,781
+HD 181720 b,Gas Giant,782
+HD 183263 b,Gas Giant,783
+HD 183263 c,Gas Giant,784
+HD 183579 b,Sub-Neptune,785
+HD 184010 b,Gas Giant,786
+HD 184010 c,Gas Giant,787
+HD 184010 d,Gas Giant,788
+HD 18438 b,Gas Giant,789
+HD 185269 b,Gas Giant,790
+HD 185283 b,Gas Giant,791
+HD 18599 b,Sub-Neptune,792
+HD 187085 b,Gas Giant,793
+HD 187123 b,Gas Giant,794
+HD 187123 c,Gas Giant,795
+HD 18742 b,Gas Giant,796
+HD 188015 b,Gas Giant,797
+HD 188641 b,Gas Giant,798
+HD 189567 b,Sub-Neptune,799
+HD 189567 c,Sub-Neptune,800
+HD 189733 b,Gas Giant,801
+HD 190007 b,Sub-Neptune,802
+HD 190228 b,Gas Giant,803
+HD 190360 b,Gas Giant,804
+HD 190360 c,Sub-Neptune,805
+HD 190360 d,Sub-Neptune,806
+HD 190647 b,Gas Giant,807
+HD 190984 b,Gas Giant,808
+HD 191806 b,Gas Giant,809
+HD 191939 b,Sub-Neptune,810
+HD 191939 c,Sub-Neptune,811
+HD 191939 d,Sub-Neptune,812
+HD 191939 e,Gas Giant,813
+HD 191939 f,Gas Giant,814
+HD 191939 g,Sub-Neptune,815
+HD 192263 b,Gas Giant,816
+HD 192310 b,Sub-Neptune,817
+HD 192310 c,Sub-Neptune,818
+HD 192699 b,Gas Giant,819
+HD 194490 b,Gas Giant,820
+HD 195019 b,Gas Giant,821
+HD 196050 b,Gas Giant,822
+HD 196067 b,Gas Giant,823
+HD 19615 b,Gas Giant,824
+HD 196885 A b,Gas Giant,825
+HD 197037 b,Gas Giant,826
+HD 199509 b,Gas Giant,827
+HD 19994 b,Gas Giant,828
+HD 20003 b,Sub-Neptune,829
+HD 20003 c,Sub-Neptune,830
+HD 200964 b,Gas Giant,831
+HD 200964 c,Gas Giant,832
+HD 202206 c,Gas Giant,833
+HD 202772 A b,Gas Giant,834
+HD 203030 b,Gas Giant,835
+HD 20329 b,Super-Earth,836
+HD 203387 b,Gas Giant,837
+HD 203387 c,Gas Giant,838
+HD 2039 b,Gas Giant,839
+HD 204313 b,Gas Giant,840
+HD 204313 c,Sub-Neptune,841
+HD 204313 e,Gas Giant,842
+HD 204941 b,Gas Giant,843
+HD 205158 b,Gas Giant,844
+HD 205739 b,Gas Giant,845
+HD 206255 b,Gas Giant,846
+HD 206610 b,Gas Giant,847
+HD 206893 b,Gas Giant,848
+HD 206893 c,Gas Giant,849
+HD 207496 b,Sub-Neptune,850
+HD 20781 b,Terrestrial,851
+HD 20781 c,Sub-Neptune,852
+HD 20781 d,Sub-Neptune,853
+HD 20781 e,Sub-Neptune,854
+HD 20782 b,Gas Giant,855
+HD 207832 b,Gas Giant,856
+HD 207832 c,Gas Giant,857
+HD 207897 b,Sub-Neptune,858
+HD 20794 b,Super-Earth,859
+HD 20794 d,Sub-Neptune,860
+HD 20794 e,Sub-Neptune,861
+HD 20794 f,Sub-Neptune,862
+HD 208487 b,Gas Giant,863
+HD 208527 b,Gas Giant,864
+HD 20868 b,Gas Giant,865
+HD 208897 b,Gas Giant,866
+HD 209458 b,Gas Giant,867
+HD 210193 b,Gas Giant,868
+HD 210277 b,Gas Giant,869
+HD 210702 b,Gas Giant,870
+HD 211403 b,Gas Giant,871
+HD 211810 b,Gas Giant,872
+HD 211970 b,Sub-Neptune,873
+HD 212301 b,Gas Giant,874
+HD 212771 b,Gas Giant,875
+HD 213240 b,Gas Giant,876
+HD 213472 b,Gas Giant,877
+HD 213519 b,Sub-Neptune,878
+HD 213885 b,Super-Earth,879
+HD 213885 c,Sub-Neptune,880
+HD 21411 b,Gas Giant,881
+HD 214823 b,Gas Giant,882
+HD 21520 b,Sub-Neptune,883
+HD 215497 c,Gas Giant,884
+HD 216435 b,Gas Giant,885
+HD 216437 b,Gas Giant,886
+HD 216520 b,Sub-Neptune,887
+HD 216520 c,Sub-Neptune,888
+HD 216536 b,Gas Giant,889
+HD 216770 b,Gas Giant,890
+HD 21693 b,Sub-Neptune,891
+HD 21693 c,Sub-Neptune,892
+HD 217107 b,Gas Giant,893
+HD 217107 c,Gas Giant,894
+HD 21749 c,Terrestrial,895
+HD 217786 b,Gas Giant,896
+HD 217786 c,Sub-Neptune,897
+HD 217958 b,Gas Giant,898
+HD 218566 b,Gas Giant,899
+HD 219077 b,Gas Giant,900
+HD 219134 b,Super-Earth,901
+HD 219134 c,Super-Earth,902
+HD 219134 g,Sub-Neptune,903
+HD 219134 h,Gas Giant,904
+HD 219139 b,Gas Giant,905
+HD 219415 b,Gas Giant,906
+HD 219666 b,Sub-Neptune,907
+HD 219828 b,Sub-Neptune,908
+HD 219828 c,Gas Giant,909
+HD 220074 b,Gas Giant,910
+HD 220197 b,Gas Giant,911
+HD 220689 b,Gas Giant,912
+HD 220773 b,Gas Giant,913
+HD 220842 b,Gas Giant,914
+HD 221287 b,Gas Giant,915
+HD 221416 b,Gas Giant,916
+HD 221420 b,Gas Giant,917
+HD 221585 b,Gas Giant,918
+HD 222076 b,Gas Giant,919
+HD 222155 b,Gas Giant,920
+HD 222237 b,Gas Giant,921
+HD 222582 b,Gas Giant,922
+HD 224018 b,Terrestrial,923
+HD 224018 c,Sub-Neptune,924
+HD 224018 d,Sub-Neptune,925
+HD 224538 b,Gas Giant,926
+HD 224693 b,Gas Giant,927
+HD 22496 b,Sub-Neptune,928
+HD 22532 b,Gas Giant,929
+HD 22781 b,Gas Giant,930
+HD 22946 d,Sub-Neptune,931
+HD 23079 b,Gas Giant,932
+HD 23127 b,Gas Giant,933
+HD 231701 b,Gas Giant,934
+HD 233604 b,Gas Giant,935
+HD 233832 b,Gas Giant,936
+HD 23472 b,Sub-Neptune,937
+HD 23472 c,Super-Earth,938
+HD 23472 d,Terrestrial,939
+HD 23472 e,Terrestrial,940
+HD 23472 f,Terrestrial,941
+HD 235088 b,Super-Earth,942
+HD 23596 b,Gas Giant,943
+HD 238090 b,Sub-Neptune,944
+HD 238914 b,Gas Giant,945
+HD 240210 b,Gas Giant,946
+HD 240237 b,Gas Giant,947
+HD 24040 b,Gas Giant,948
+HD 24040 c,Gas Giant,949
+HD 24064 b,Gas Giant,950
+HD 24085 b,Sub-Neptune,951
+HD 25015 b,Gas Giant,952
+HD 25171 b,Gas Giant,953
+HD 25463 b,Sub-Neptune,954
+HD 25463 c,Super-Earth,955
+HD 25723 b,Gas Giant,956
+HD 25912 b,Gas Giant,957
+HD 25912 c,Gas Giant,958
+HD 260655 b,Terrestrial,959
+HD 260655 c,Super-Earth,960
+HD 26161 b,Gas Giant,961
+HD 2638 b,Gas Giant,962
+HD 2685 b,Gas Giant,963
+HD 27442 b,Gas Giant,964
+HD 27631 b,Gas Giant,965
+HD 27894 b,Gas Giant,966
+HD 27894 c,Gas Giant,967
+HD 27894 d,Gas Giant,968
+HD 27969 b,Gas Giant,969
+HD 28109 b,Sub-Neptune,970
+HD 28109 c,Sub-Neptune,971
+HD 28109 d,Sub-Neptune,972
+HD 28185 b,Gas Giant,973
+HD 28185 c,Gas Giant,974
+HD 28192 b,Gas Giant,975
+HD 28254 b,Gas Giant,976
+HD 284149 AB b,Gas Giant,977
+HD 28471 b,Super-Earth,978
+HD 28471 c,Sub-Neptune,979
+HD 28471 d,Sub-Neptune,980
+HD 285507 b,Gas Giant,981
+HD 285968 b,Sub-Neptune,982
+HD 28678 b,Gas Giant,983
+HD 29021 b,Gas Giant,984
+HD 290327 b,Gas Giant,985
+HD 29399 b,Gas Giant,986
+HD 2952 b,Gas Giant,987
+HD 29985 b,Gas Giant,988
+HD 30177 b,Gas Giant,989
+HD 30177 c,Gas Giant,990
+HD 30562 b,Gas Giant,991
+HD 30669 b,Gas Giant,992
+HD 30856 b,Gas Giant,993
+HD 31253 b,Gas Giant,994
+HD 31527 b,Sub-Neptune,995
+HD 31527 c,Sub-Neptune,996
+HD 31527 d,Sub-Neptune,997
+HD 3167 b,Super-Earth,998
+HD 3167 c,Sub-Neptune,999
+HD 3167 d,Sub-Neptune,1000
+HD 3167 e,Sub-Neptune,1001
+HD 32518 b,Gas Giant,1002
+HD 32963 b,Gas Giant,1003
+HD 330075 b,Gas Giant,1004
+HD 331093 b,Gas Giant,1005
+HD 33142 b,Gas Giant,1006
+HD 33142 c,Gas Giant,1007
+HD 33142 d,Gas Giant,1008
+HD 332231 b,Gas Giant,1009
+HD 33283 b,Gas Giant,1010
+HD 33564 b,Gas Giant,1011
+HD 33844 b,Gas Giant,1012
+HD 33844 c,Gas Giant,1013
+HD 34445 b,Gas Giant,1014
+HD 34445 c,Gas Giant,1015
+HD 34445 d,Gas Giant,1016
+HD 34445 e,Sub-Neptune,1017
+HD 34445 f,Gas Giant,1018
+HD 34445 g,Gas Giant,1019
+HD 35759 b,Gas Giant,1020
+HD 35843 b,Sub-Neptune,1021
+HD 35843 c,Sub-Neptune,1022
+HD 360 b,Gas Giant,1023
+HD 36384 b,Gas Giant,1024
+HD 3651 b,Gas Giant,1025
+HD 37124 b,Gas Giant,1026
+HD 37124 c,Gas Giant,1027
+HD 37124 d,Gas Giant,1028
+HD 37605 b,Gas Giant,1029
+HD 37605 c,Gas Giant,1030
+HD 3765 b,Gas Giant,1031
+HD 38283 b,Gas Giant,1032
+HD 38529 b,Gas Giant,1033
+HD 38529 c,Gas Giant,1034
+HD 38801 b,Gas Giant,1035
+HD 39091 b,Gas Giant,1036
+HD 39194 b,Super-Earth,1037
+HD 39194 c,Sub-Neptune,1038
+HD 39194 d,Sub-Neptune,1039
+HD 39855 b,Sub-Neptune,1040
+HD 40307 f,Sub-Neptune,1041
+HD 40307 g,Sub-Neptune,1042
+HD 40956 b,Gas Giant,1043
+HD 40979 b,Gas Giant,1044
+HD 4113 b,Gas Giant,1045
+HD 42012 b,Gas Giant,1046
+HD 4203 b,Gas Giant,1047
+HD 4203 c,Gas Giant,1048
+HD 4208 b,Gas Giant,1049
+HD 42618 b,Sub-Neptune,1050
+HD 4308 b,Sub-Neptune,1051
+HD 4313 b,Gas Giant,1052
+HD 43197 b,Gas Giant,1053
+HD 43197 c,Gas Giant,1054
+HD 43691 b,Gas Giant,1055
+HD 44219 b,Gas Giant,1056
+HD 45184 b,Sub-Neptune,1057
+HD 45184 c,Sub-Neptune,1058
+HD 45350 b,Gas Giant,1059
+HD 45364 b,Gas Giant,1060
+HD 45364 c,Gas Giant,1061
+HD 45652 b,Gas Giant,1062
+HD 457 b,Gas Giant,1063
+HD 46375 b,Gas Giant,1064
+HD 47186 b,Sub-Neptune,1065
+HD 47186 c,Gas Giant,1066
+HD 4732 b,Gas Giant,1067
+HD 4732 c,Gas Giant,1068
+HD 47366 b,Gas Giant,1069
+HD 47366 c,Gas Giant,1070
+HD 47536 b,Gas Giant,1071
+HD 4760 b,Gas Giant,1072
+HD 48265 b,Gas Giant,1073
+HD 48265 c,Gas Giant,1074
+HD 48948 b,Sub-Neptune,1075
+HD 48948 c,Sub-Neptune,1076
+HD 48948 d,Sub-Neptune,1077
+HD 4917 b,Gas Giant,1078
+HD 49674 b,Gas Giant,1079
+HD 50499 b,Gas Giant,1080
+HD 50499 c,Gas Giant,1081
+HD 50554 b,Gas Giant,1082
+HD 51608 b,Sub-Neptune,1083
+HD 51608 c,Sub-Neptune,1084
+HD 52265 b,Gas Giant,1085
+HD 5278 b,Sub-Neptune,1086
+HD 5278 c,Sub-Neptune,1087
+HD 5319 b,Gas Giant,1088
+HD 5319 c,Gas Giant,1089
+HD 5388 b,Gas Giant,1090
+HD 55696 b,Gas Giant,1091
+HD 5583 b,Gas Giant,1092
+HD 5608 b,Gas Giant,1093
+HD 564 b,Gas Giant,1094
+HD 56414 b,Sub-Neptune,1095
+HD 56957 b,Gas Giant,1096
+HD 5891 b,Gas Giant,1097
+HD 59686 A b,Gas Giant,1098
+HD 60292 b,Gas Giant,1099
+HD 60532 b,Gas Giant,1100
+HD 60532 c,Gas Giant,1101
+HD 6061 b,Sub-Neptune,1102
+HD 60779 b,Sub-Neptune,1103
+HD 62364 b,Gas Giant,1104
+HD 62364 c,Gas Giant,1105
+HD 62509 b,Gas Giant,1106
+HD 62549 b,Gas Giant,1107
+HD 63433 b,Sub-Neptune,1108
+HD 63433 c,Sub-Neptune,1109
+HD 63433 d,Terrestrial,1110
+HD 63454 b,Gas Giant,1111
+HD 63765 b,Gas Giant,1112
+HD 63935 b,Sub-Neptune,1113
+HD 63935 c,Sub-Neptune,1114
+HD 64114 b,Sub-Neptune,1115
+HD 64121 b,Gas Giant,1116
+HD 6434 b,Gas Giant,1117
+HD 65216 b,Gas Giant,1118
+HD 65216 c,Gas Giant,1119
+HD 66141 b,Gas Giant,1120
+HD 66428 b,Gas Giant,1121
+HD 66428 c,Gas Giant,1122
+HD 67087 b,Gas Giant,1123
+HD 67087 c,Gas Giant,1124
+HD 6718 b,Gas Giant,1125
+HD 68402 b,Gas Giant,1126
+HD 68475 b,Gas Giant,1127
+HD 6860 b,Gas Giant,1128
+HD 68988 b,Gas Giant,1129
+HD 68988 c,Gas Giant,1130
+HD 69123 b,Gas Giant,1131
+HD 69830 b,Sub-Neptune,1132
+HD 69830 c,Sub-Neptune,1133
+HD 69830 d,Sub-Neptune,1134
+HD 70573 b,Gas Giant,1135
+HD 70642 b,Gas Giant,1136
+HD 72490 b,Gas Giant,1137
+HD 72659 b,Gas Giant,1138
+HD 72659 c,Gas Giant,1139
+HD 72892 b,Gas Giant,1140
+HD 73256 c,Gas Giant,1141
+HD 73267 b,Gas Giant,1142
+HD 73267 c,Gas Giant,1143
+HD 73344 b,Sub-Neptune,1144
+HD 73344 c,Gas Giant,1145
+HD 73344 d,Gas Giant,1146
+HD 73526 b,Gas Giant,1147
+HD 73526 c,Gas Giant,1148
+HD 73534 b,Gas Giant,1149
+HD 73583 b,Sub-Neptune,1150
+HD 73583 c,Sub-Neptune,1151
+HD 74156 b,Gas Giant,1152
+HD 74156 c,Gas Giant,1153
+HD 7449 b,Gas Giant,1154
+HD 74698 b,Sub-Neptune,1155
+HD 74698 c,Gas Giant,1156
+HD 75289 b,Gas Giant,1157
+HD 75302 b,Gas Giant,1158
+HD 75784 b,Gas Giant,1159
+HD 75784 c,Gas Giant,1160
+HD 75898 b,Gas Giant,1161
+HD 75898 c,Gas Giant,1162
+HD 76700 b,Gas Giant,1163
+HD 76920 b,Gas Giant,1164
+HD 77338 b,Sub-Neptune,1165
+HD 77946 b,Sub-Neptune,1166
+HD 79181 b,Gas Giant,1167
+HD 79498 b,Gas Giant,1168
+HD 80606 b,Gas Giant,1169
+HD 80653 b,Super-Earth,1170
+HD 80869 b,Gas Giant,1171
+HD 80883 b,Gas Giant,1172
+HD 80913 b,Gas Giant,1173
+HD 81040 b,Gas Giant,1174
+HD 81688 b,Gas Giant,1175
+HD 81817 b,Gas Giant,1176
+HD 81817 c,Gas Giant,1177
+HD 82886 b,Gas Giant,1178
+HD 82943 b,Gas Giant,1179
+HD 82943 c,Gas Giant,1180
+HD 8326 b,Gas Giant,1181
+HD 83443 b,Gas Giant,1182
+HD 83443 c,Gas Giant,1183
+HD 8535 b,Gas Giant,1184
+HD 85390 b,Gas Giant,1185
+HD 85426 c,Sub-Neptune,1186
+HD 8574 b,Gas Giant,1187
+HD 86065 b,Gas Giant,1188
+HD 86081 b,Gas Giant,1189
+HD 86226 b,Gas Giant,1190
+HD 86226 c,Sub-Neptune,1191
+HD 86264 b,Gas Giant,1192
+HD 86728 b,Sub-Neptune,1193
+HD 8673 b,Gas Giant,1194
+HD 86950 b,Gas Giant,1195
+HD 87646 b,Gas Giant,1196
+HD 87816 b,Gas Giant,1197
+HD 87816 c,Gas Giant,1198
+HD 87883 b,Gas Giant,1199
+HD 88072 b,Gas Giant,1200
+HD 88133 b,Gas Giant,1201
+HD 88986 b,Sub-Neptune,1202
+HD 89307 b,Gas Giant,1203
+HD 89345 b,Gas Giant,1204
+HD 89744 b,Gas Giant,1205
+HD 89839 b,Gas Giant,1206
+HD 90156 b,Sub-Neptune,1207
+HD 9174 b,Gas Giant,1208
+HD 92788 b,Gas Giant,1209
+HD 92788 c,Gas Giant,1210
+HD 93083 b,Gas Giant,1211
+HD 93351 b,Super-Earth,1212
+HD 93351 c,Gas Giant,1213
+HD 93385 b,Super-Earth,1214
+HD 93385 c,Sub-Neptune,1215
+HD 93385 d,Sub-Neptune,1216
+HD 93963 A b,Super-Earth,1217
+HD 93963 A c,Sub-Neptune,1218
+HD 9446 b,Gas Giant,1219
+HD 9446 c,Gas Giant,1220
+HD 94771 b,Gas Giant,1221
+HD 94834 b,Gas Giant,1222
+HD 94890 b,Gas Giant,1223
+HD 94890 c,Gas Giant,1224
+HD 95086 b,Gas Giant,1225
+HD 95089 b,Gas Giant,1226
+HD 95089 c,Gas Giant,1227
+HD 95127 b,Gas Giant,1228
+HD 95338 b,Sub-Neptune,1229
+HD 95544 b,Gas Giant,1230
+HD 95735 c,Sub-Neptune,1231
+HD 95872 b,Gas Giant,1232
+HD 96063 b,Gas Giant,1233
+HD 96127 b,Gas Giant,1234
+HD 96167 b,Gas Giant,1235
+HD 96700 b,Sub-Neptune,1236
+HD 96700 c,Super-Earth,1237
+HD 96700 d,Sub-Neptune,1238
+HD 96992 b,Gas Giant,1239
+HD 97037 b,Gas Giant,1240
+HD 97048 b,Gas Giant,1241
+HD 97658 b,Sub-Neptune,1242
+HD 98219 b,Gas Giant,1243
+HD 98649 b,Gas Giant,1244
+HD 98736 b,Gas Giant,1245
+HD 99109 b,Gas Giant,1246
+HD 99283 b,Gas Giant,1247
+HD 99492 b,Sub-Neptune,1248
+HD 99706 b,Gas Giant,1249
+HIP 10090 b,Gas Giant,1250
+HIP 10090 c,Gas Giant,1251
+HIP 105854 b,Gas Giant,1252
+HIP 107772 b,Sub-Neptune,1253
+HIP 107773 b,Gas Giant,1254
+HIP 109384 b,Gas Giant,1255
+HIP 109600 b,Gas Giant,1256
+HIP 111909 b,Gas Giant,1257
+HIP 111909 c,Gas Giant,1258
+HIP 113103 b,Super-Earth,1259
+HIP 113103 c,Sub-Neptune,1260
+HIP 114933 b,Gas Giant,1261
+HIP 116454 b,Sub-Neptune,1262
+HIP 12961 b,Gas Giant,1263
+HIP 14810 b,Gas Giant,1264
+HIP 14810 c,Gas Giant,1265
+HIP 14810 d,Gas Giant,1266
+HIP 18606 b,Gas Giant,1267
+HIP 19976 b,Sub-Neptune,1268
+HIP 21152 b,Gas Giant,1269
+HIP 29442 c,Super-Earth,1270
+HIP 29442 d,Super-Earth,1271
+HIP 34222 b,Gas Giant,1272
+HIP 35173 b,Sub-Neptune,1273
+HIP 35965 b,Gas Giant,1274
+HIP 38594 b,Sub-Neptune,1275
+HIP 38594 c,Gas Giant,1276
+HIP 39017 b,Gas Giant,1277
+HIP 39330 b,Gas Giant,1278
+HIP 41378 b,Sub-Neptune,1279
+HIP 41378 c,Sub-Neptune,1280
+HIP 41378 d,Sub-Neptune,1281
+HIP 41378 e,Sub-Neptune,1282
+HIP 41378 f,Gas Giant,1283
+HIP 41378 g,Sub-Neptune,1284
+HIP 4845 b,Sub-Neptune,1285
+HIP 48714 b,Sub-Neptune,1286
+HIP 5158 b,Gas Giant,1287
+HIP 5158 c,Gas Giant,1288
+HIP 54373 b,Sub-Neptune,1289
+HIP 54373 c,Sub-Neptune,1290
+HIP 54515 b,Gas Giant,1291
+HIP 54597 b,Gas Giant,1292
+HIP 55507 b,Gas Giant,1293
+HIP 56640 b,Gas Giant,1294
+HIP 57274 c,Gas Giant,1295
+HIP 57274 d,Gas Giant,1296
+HIP 5763 b,Gas Giant,1297
+HIP 63242 b,Gas Giant,1298
+HIP 65 A b,Gas Giant,1299
+HIP 65407 b,Gas Giant,1300
+HIP 65407 c,Gas Giant,1301
+HIP 65426 b,Gas Giant,1302
+HIP 65891 b,Gas Giant,1303
+HIP 66074 b,Gas Giant,1304
+HIP 67522 b,Gas Giant,1305
+HIP 67522 c,Gas Giant,1306
+HIP 67537 b,Gas Giant,1307
+HIP 67851 b,Gas Giant,1308
+HIP 67851 c,Gas Giant,1309
+HIP 70849 b,Gas Giant,1310
+HIP 71135 b,Sub-Neptune,1311
+HIP 74890 b,Gas Giant,1312
+HIP 75092 b,Gas Giant,1313
+HIP 77900 b,Gas Giant,1314
+HIP 78530 b,Gas Giant,1315
+HIP 79098 AB b,Gas Giant,1316
+HIP 79431 b,Gas Giant,1317
+HIP 8152 b,Sub-Neptune,1318
+HIP 8152 c,Sub-Neptune,1319
+HIP 8541 b,Gas Giant,1320
+HIP 8923 b,Gas Giant,1321
+HIP 90988 b,Gas Giant,1322
+HIP 91258 b,Gas Giant,1323
+HIP 948 b,Gas Giant,1324
+HIP 9618 b,Sub-Neptune,1325
+HIP 9618 c,Sub-Neptune,1326
+HIP 97166 b,Sub-Neptune,1327
+HIP 97166 c,Sub-Neptune,1328
+HIP 97233 b,Gas Giant,1329
+HIP 98599 b,Gas Giant,1330
+HIP 99770 b,Gas Giant,1331
+HN Lib b,Sub-Neptune,1332
+HN Peg b,Gas Giant,1333
+HR 5183 b,Gas Giant,1334
+HR 810 b,Gas Giant,1335
+HR 858 b,Sub-Neptune,1336
+HR 858 c,Super-Earth,1337
+HR 858 d,Sub-Neptune,1338
+HR 8799 b,Gas Giant,1339
+HR 8799 c,Gas Giant,1340
+HR 8799 d,Gas Giant,1341
+HR 8799 e,Gas Giant,1342
+HS Psc b,Gas Giant,1343
+IC 4651 9122 b,Gas Giant,1344
+IRAS 04125+2902 b,Gas Giant,1345
+K2-10 b,Sub-Neptune,1346
+K2-100 b,Sub-Neptune,1347
+K2-101 b,Sub-Neptune,1348
+K2-104 b,Super-Earth,1349
+K2-105 b,Sub-Neptune,1350
+K2-107 b,Gas Giant,1351
+K2-108 b,Sub-Neptune,1352
+K2-11 b,Gas Giant,1353
+K2-110 b,Sub-Neptune,1354
+K2-111 b,Super-Earth,1355
+K2-111 c,Sub-Neptune,1356
+K2-113 b,Gas Giant,1357
+K2-114 b,Gas Giant,1358
+K2-115 b,Gas Giant,1359
+K2-116 b,Terrestrial,1360
+K2-117 b,Sub-Neptune,1361
+K2-117 c,Sub-Neptune,1362
+K2-118 b,Sub-Neptune,1363
+K2-119 b,Sub-Neptune,1364
+K2-12 b,Sub-Neptune,1365
+K2-121 b,Gas Giant,1366
+K2-122 b,Terrestrial,1367
+K2-123 b,Sub-Neptune,1368
+K2-124 b,Sub-Neptune,1369
+K2-125 b,Sub-Neptune,1370
+K2-126 b,Super-Earth,1371
+K2-127 b,Gas Giant,1372
+K2-128 b,Super-Earth,1373
+K2-129 b,Terrestrial,1374
+K2-13 b,Super-Earth,1375
+K2-130 b,Super-Earth,1376
+K2-131 b,Super-Earth,1377
+K2-132 b,Gas Giant,1378
+K2-133 b,Super-Earth,1379
+K2-133 c,Super-Earth,1380
+K2-133 d,Sub-Neptune,1381
+K2-133 e,Super-Earth,1382
+K2-136 b,Terrestrial,1383
+K2-136 c,Sub-Neptune,1384
+K2-136 d,Super-Earth,1385
+K2-138 b,Super-Earth,1386
+K2-138 c,Sub-Neptune,1387
+K2-138 d,Sub-Neptune,1388
+K2-138 e,Sub-Neptune,1389
+K2-138 f,Sub-Neptune,1390
+K2-138 g,Sub-Neptune,1391
+K2-139 b,Gas Giant,1392
+K2-14 b,Sub-Neptune,1393
+K2-140 b,Gas Giant,1394
+K2-141 b,Super-Earth,1395
+K2-141 c,Gas Giant,1396
+K2-146 b,Sub-Neptune,1397
+K2-146 c,Sub-Neptune,1398
+K2-147 b,Super-Earth,1399
+K2-148 b,Super-Earth,1400
+K2-148 c,Super-Earth,1401
+K2-148 d,Super-Earth,1402
+K2-149 b,Super-Earth,1403
+K2-15 b,Sub-Neptune,1404
+K2-150 b,Sub-Neptune,1405
+K2-151 b,Super-Earth,1406
+K2-152 b,Sub-Neptune,1407
+K2-153 b,Sub-Neptune,1408
+K2-154 b,Super-Earth,1409
+K2-154 c,Sub-Neptune,1410
+K2-155 b,Super-Earth,1411
+K2-155 c,Sub-Neptune,1412
+K2-155 d,Super-Earth,1413
+K2-156 b,Terrestrial,1414
+K2-157 b,Terrestrial,1415
+K2-157 c,Gas Giant,1416
+K2-157 d,Sub-Neptune,1417
+K2-158 b,Sub-Neptune,1418
+K2-158 c,Super-Earth,1419
+K2-159 b,Sub-Neptune,1420
+K2-16 b,Sub-Neptune,1421
+K2-16 c,Sub-Neptune,1422
+K2-162 b,Super-Earth,1423
+K2-165 d,Sub-Neptune,1424
+K2-166 b,Sub-Neptune,1425
+K2-167 b,Sub-Neptune,1426
+K2-168 b,Super-Earth,1427
+K2-17 b,Sub-Neptune,1428
+K2-174 b,Sub-Neptune,1429
+K2-178 b,Sub-Neptune,1430
+K2-18 b,Sub-Neptune,1431
+K2-18 c,Sub-Neptune,1432
+K2-180 b,Sub-Neptune,1433
+K2-181 b,Sub-Neptune,1434
+K2-182 b,Sub-Neptune,1435
+K2-183 c,Sub-Neptune,1436
+K2-183 d,Sub-Neptune,1437
+K2-184 b,Super-Earth,1438
+K2-185 b,Terrestrial,1439
+K2-185 c,Sub-Neptune,1440
+K2-187 b,Terrestrial,1441
+K2-187 c,Super-Earth,1442
+K2-187 d,Sub-Neptune,1443
+K2-187 e,Super-Earth,1444
+K2-188 b,Super-Earth,1445
+K2-188 c,Sub-Neptune,1446
+K2-189 b,Super-Earth,1447
+K2-189 c,Sub-Neptune,1448
+K2-19 b,Gas Giant,1449
+K2-19 c,Sub-Neptune,1450
+K2-19 d,Terrestrial,1451
+K2-192 b,Super-Earth,1452
+K2-193 b,Sub-Neptune,1453
+K2-195 b,Sub-Neptune,1454
+K2-197 b,Sub-Neptune,1455
+K2-198 b,Sub-Neptune,1456
+K2-198 c,Super-Earth,1457
+K2-198 d,Sub-Neptune,1458
+K2-199 b,Super-Earth,1459
+K2-199 c,Sub-Neptune,1460
+K2-203 b,Super-Earth,1461
+K2-204 b,Sub-Neptune,1462
+K2-208 b,Super-Earth,1463
+K2-21 b,Super-Earth,1464
+K2-21 c,Sub-Neptune,1465
+K2-211 b,Super-Earth,1466
+K2-212 b,Sub-Neptune,1467
+K2-214 b,Sub-Neptune,1468
+K2-216 b,Super-Earth,1469
+K2-220 b,Sub-Neptune,1470
+K2-222 b,Sub-Neptune,1471
+K2-223 b,Terrestrial,1472
+K2-223 c,Super-Earth,1473
+K2-224 b,Super-Earth,1474
+K2-224 c,Sub-Neptune,1475
+K2-225 b,Sub-Neptune,1476
+K2-226 b,Super-Earth,1477
+K2-228 b,Terrestrial,1478
+K2-229 b,Terrestrial,1479
+K2-229 c,Sub-Neptune,1480
+K2-230 b,Super-Earth,1481
+K2-232 b,Gas Giant,1482
+K2-233 b,Super-Earth,1483
+K2-233 c,Super-Earth,1484
+K2-233 d,Sub-Neptune,1485
+K2-237 b,Gas Giant,1486
+K2-238 b,Gas Giant,1487
+K2-239 b,Terrestrial,1488
+K2-239 c,Terrestrial,1489
+K2-239 d,Terrestrial,1490
+K2-24 b,Sub-Neptune,1491
+K2-24 c,Gas Giant,1492
+K2-240 b,Sub-Neptune,1493
+K2-240 c,Super-Earth,1494
+K2-241 b,Sub-Neptune,1495
+K2-242 b,Sub-Neptune,1496
+K2-243 b,Sub-Neptune,1497
+K2-243 c,Sub-Neptune,1498
+K2-244 b,Super-Earth,1499
+K2-245 b,Sub-Neptune,1500
+K2-246 b,Sub-Neptune,1501
+K2-247 b,Sub-Neptune,1502
+K2-247 c,Sub-Neptune,1503
+K2-248 b,Sub-Neptune,1504
+K2-249 b,Sub-Neptune,1505
+K2-25 b,Sub-Neptune,1506
+K2-250 b,Sub-Neptune,1507
+K2-251 b,Sub-Neptune,1508
+K2-252 b,Super-Earth,1509
+K2-254 b,Super-Earth,1510
+K2-254 c,Sub-Neptune,1511
+K2-255 b,Sub-Neptune,1512
+K2-257 b,Terrestrial,1513
+K2-258 b,Sub-Neptune,1514
+K2-259 b,Sub-Neptune,1515
+K2-26 b,Sub-Neptune,1516
+K2-260 b,Gas Giant,1517
+K2-261 b,Gas Giant,1518
+K2-263 b,Sub-Neptune,1519
+K2-264 b,Sub-Neptune,1520
+K2-264 c,Sub-Neptune,1521
+K2-265 b,Super-Earth,1522
+K2-266 b,Sub-Neptune,1523
+K2-266 c,Terrestrial,1524
+K2-266 d,Sub-Neptune,1525
+K2-266 e,Sub-Neptune,1526
+K2-268 b,Super-Earth,1527
+K2-268 c,Sub-Neptune,1528
+K2-268 d,Super-Earth,1529
+K2-268 e,Super-Earth,1530
+K2-268 f,Sub-Neptune,1531
+K2-269 b,Super-Earth,1532
+K2-27 b,Sub-Neptune,1533
+K2-270 b,Super-Earth,1534
+K2-270 c,Sub-Neptune,1535
+K2-271 b,Gas Giant,1536
+K2-272 b,Sub-Neptune,1537
+K2-273 b,Sub-Neptune,1538
+K2-274 b,Sub-Neptune,1539
+K2-275 b,Sub-Neptune,1540
+K2-275 c,Sub-Neptune,1541
+K2-276 b,Sub-Neptune,1542
+K2-277 b,Sub-Neptune,1543
+K2-278 b,Sub-Neptune,1544
+K2-279 b,Terrestrial,1545
+K2-28 b,Sub-Neptune,1546
+K2-280 b,Gas Giant,1547
+K2-281 b,Gas Giant,1548
+K2-282 b,Sub-Neptune,1549
+K2-283 b,Sub-Neptune,1550
+K2-284 b,Sub-Neptune,1551
+K2-285 b,Sub-Neptune,1552
+K2-285 c,Sub-Neptune,1553
+K2-286 b,Sub-Neptune,1554
+K2-287 b,Gas Giant,1555
+K2-288 B b,Super-Earth,1556
+K2-289 b,Gas Giant,1557
+K2-29 b,Gas Giant,1558
+K2-290 b,Sub-Neptune,1559
+K2-290 c,Gas Giant,1560
+K2-291 b,Super-Earth,1561
+K2-292 b,Sub-Neptune,1562
+K2-293 b,Sub-Neptune,1563
+K2-294 b,Super-Earth,1564
+K2-295 b,Gas Giant,1565
+K2-3 b,Sub-Neptune,1566
+K2-3 c,Super-Earth,1567
+K2-3 d,Super-Earth,1568
+K2-30 b,Gas Giant,1569
+K2-308 b,Gas Giant,1570
+K2-31 b,Gas Giant,1571
+K2-312 c,Gas Giant,1572
+K2-315 b,Terrestrial,1573
+K2-316 b,Super-Earth,1574
+K2-316 c,Super-Earth,1575
+K2-317 b,Sub-Neptune,1576
+K2-318 b,Super-Earth,1577
+K2-319 b,Sub-Neptune,1578
+K2-32 b,Sub-Neptune,1579
+K2-32 c,Sub-Neptune,1580
+K2-32 d,Sub-Neptune,1581
+K2-32 e,Terrestrial,1582
+K2-320 b,Sub-Neptune,1583
+K2-321 b,Sub-Neptune,1584
+K2-322 b,Super-Earth,1585
+K2-323 b,Sub-Neptune,1586
+K2-324 b,Sub-Neptune,1587
+K2-325 b,Sub-Neptune,1588
+K2-326 b,Sub-Neptune,1589
+K2-329 b,Gas Giant,1590
+K2-330 b,Sub-Neptune,1591
+K2-331 b,Super-Earth,1592
+K2-331 c,Sub-Neptune,1593
+K2-332 b,Sub-Neptune,1594
+K2-333 b,Gas Giant,1595
+K2-334 b,Sub-Neptune,1596
+K2-335 b,Sub-Neptune,1597
+K2-336 b,Terrestrial,1598
+K2-337 b,Sub-Neptune,1599
+K2-338 b,Terrestrial,1600
+K2-339 b,Super-Earth,1601
+K2-34 b,Gas Giant,1602
+K2-340 b,Sub-Neptune,1603
+K2-341 b,Sub-Neptune,1604
+K2-342 b,Sub-Neptune,1605
+K2-343 b,Super-Earth,1606
+K2-343 c,Sub-Neptune,1607
+K2-344 b,Super-Earth,1608
+K2-345 b,Sub-Neptune,1609
+K2-346 b,Sub-Neptune,1610
+K2-347 b,Sub-Neptune,1611
+K2-348 b,Sub-Neptune,1612
+K2-348 c,Sub-Neptune,1613
+K2-349 b,Super-Earth,1614
+K2-35 b,Super-Earth,1615
+K2-35 c,Super-Earth,1616
+K2-350 b,Super-Earth,1617
+K2-350 c,Sub-Neptune,1618
+K2-351 b,Sub-Neptune,1619
+K2-352 b,Super-Earth,1620
+K2-352 c,Super-Earth,1621
+K2-352 d,Sub-Neptune,1622
+K2-353 b,Sub-Neptune,1623
+K2-354 b,Super-Earth,1624
+K2-355 b,Sub-Neptune,1625
+K2-356 b,Sub-Neptune,1626
+K2-357 b,Sub-Neptune,1627
+K2-358 b,Sub-Neptune,1628
+K2-36 b,Super-Earth,1629
+K2-36 c,Sub-Neptune,1630
+K2-360 c,Sub-Neptune,1631
+K2-37 b,Super-Earth,1632
+K2-37 c,Sub-Neptune,1633
+K2-37 d,Sub-Neptune,1634
+K2-370 b,Sub-Neptune,1635
+K2-38 b,Super-Earth,1636
+K2-38 c,Sub-Neptune,1637
+K2-388 b,Sub-Neptune,1638
+K2-389 b,Sub-Neptune,1639
+K2-39 b,Gas Giant,1640
+K2-390 b,Sub-Neptune,1641
+K2-394 b,Super-Earth,1642
+K2-4 b,Sub-Neptune,1643
+K2-403 b,Sub-Neptune,1644
+K2-405 b,Sub-Neptune,1645
+K2-411 b,Terrestrial,1646
+K2-412 b,Sub-Neptune,1647
+K2-413 b,Terrestrial,1648
+K2-413 c,Terrestrial,1649
+K2-414 b,Terrestrial,1650
+K2-414 c,Super-Earth,1651
+K2-419 A b,Gas Giant,1652
+K2-42 b,Sub-Neptune,1653
+K2-43 b,Sub-Neptune,1654
+K2-43 c,Sub-Neptune,1655
+K2-44 b,Sub-Neptune,1656
+K2-45 b,Gas Giant,1657
+K2-46 b,Sub-Neptune,1658
+K2-47 b,Super-Earth,1659
+K2-48 b,Sub-Neptune,1660
+K2-49 b,Super-Earth,1661
+K2-5 b,Super-Earth,1662
+K2-5 c,Sub-Neptune,1663
+K2-50 b,Super-Earth,1664
+K2-53 b,Sub-Neptune,1665
+K2-54 b,Sub-Neptune,1666
+K2-55 b,Sub-Neptune,1667
+K2-57 b,Sub-Neptune,1668
+K2-58 b,Sub-Neptune,1669
+K2-58 c,Super-Earth,1670
+K2-58 d,Super-Earth,1671
+K2-59 b,Sub-Neptune,1672
+K2-59 c,Sub-Neptune,1673
+K2-6 b,Sub-Neptune,1674
+K2-60 b,Gas Giant,1675
+K2-61 b,Super-Earth,1676
+K2-62 b,Sub-Neptune,1677
+K2-62 c,Super-Earth,1678
+K2-63 b,Sub-Neptune,1679
+K2-63 c,Sub-Neptune,1680
+K2-64 b,Sub-Neptune,1681
+K2-65 b,Super-Earth,1682
+K2-66 b,Sub-Neptune,1683
+K2-68 b,Super-Earth,1684
+K2-69 b,Sub-Neptune,1685
+K2-7 b,Sub-Neptune,1686
+K2-70 b,Sub-Neptune,1687
+K2-71 b,Sub-Neptune,1688
+K2-72 b,Terrestrial,1689
+K2-72 c,Terrestrial,1690
+K2-72 d,Terrestrial,1691
+K2-72 e,Super-Earth,1692
+K2-73 b,Sub-Neptune,1693
+K2-73 c,Gas Giant,1694
+K2-74 b,Sub-Neptune,1695
+K2-75 b,Sub-Neptune,1696
+K2-75 c,Sub-Neptune,1697
+K2-79 b,Sub-Neptune,1698
+K2-8 b,Sub-Neptune,1699
+K2-8 c,Sub-Neptune,1700
+K2-80 b,Sub-Neptune,1701
+K2-80 c,Super-Earth,1702
+K2-81 b,Super-Earth,1703
+K2-83 b,Terrestrial,1704
+K2-83 c,Super-Earth,1705
+K2-84 b,Sub-Neptune,1706
+K2-84 c,Sub-Neptune,1707
+K2-85 b,Super-Earth,1708
+K2-86 b,Super-Earth,1709
+K2-87 b,Gas Giant,1710
+K2-88 b,Terrestrial,1711
+K2-89 b,Terrestrial,1712
+K2-9 b,Sub-Neptune,1713
+K2-90 b,Sub-Neptune,1714
+K2-90 c,Super-Earth,1715
+K2-91 b,Terrestrial,1716
+K2-95 b,Sub-Neptune,1717
+K2-97 b,Gas Giant,1718
+K2-98 b,Sub-Neptune,1719
+K2-99 b,Gas Giant,1720
+K2-99 c,Gas Giant,1721
+KELT-1 b,Gas Giant,1722
+KELT-10 b,Gas Giant,1723
+KELT-11 b,Gas Giant,1724
+KELT-12 b,Gas Giant,1725
+KELT-14 b,Gas Giant,1726
+KELT-15 b,Gas Giant,1727
+KELT-16 b,Gas Giant,1728
+KELT-17 b,Gas Giant,1729
+KELT-18 b,Gas Giant,1730
+KELT-19 A b,Gas Giant,1731
+KELT-2 A b,Gas Giant,1732
+KELT-20 b,Gas Giant,1733
+KELT-21 b,Gas Giant,1734
+KELT-23 A b,Gas Giant,1735
+KELT-24 b,Gas Giant,1736
+KELT-3 b,Gas Giant,1737
+KELT-4 A b,Gas Giant,1738
+KELT-6 b,Gas Giant,1739
+KELT-6 c,Gas Giant,1740
+KELT-7 b,Gas Giant,1741
+KELT-8 b,Gas Giant,1742
+KELT-9 b,Gas Giant,1743
+KIC 3526061 b,Gas Giant,1744
+KIC 5437945 b,Gas Giant,1745
+KIC 9663113 b,Sub-Neptune,1746
+KOBE-1 b,Sub-Neptune,1747
+KOBE-1 c,Sub-Neptune,1748
+KOI-12 b,Gas Giant,1749
+KOI-1257 b,Gas Giant,1750
+KOI-13 b,Gas Giant,1751
+KOI-134 b,Gas Giant,1752
+KOI-134 c,Gas Giant,1753
+KOI-142 b,Sub-Neptune,1754
+KOI-142 c,Gas Giant,1755
+KOI-1599.01,Super-Earth,1756
+KOI-1599.02,Super-Earth,1757
+KOI-1783.01,Gas Giant,1758
+KOI-1783.02,Sub-Neptune,1759
+KOI-1831 d,Terrestrial,1760
+KOI-1833 d,Sub-Neptune,1761
+KOI-2513.01,Sub-Neptune,1762
+KOI-3503 b,Terrestrial,1763
+KOI-3503 c,Terrestrial,1764
+KOI-351 b,Super-Earth,1765
+KOI-351 c,Terrestrial,1766
+KOI-351 d,Sub-Neptune,1767
+KOI-351 e,Sub-Neptune,1768
+KOI-351 f,Sub-Neptune,1769
+KOI-351 g,Gas Giant,1770
+KOI-351 h,Gas Giant,1771
+KOI-3680 b,Gas Giant,1772
+KOI-55 b,Terrestrial,1773
+KOI-55 c,Terrestrial,1774
+KOI-7368 b,Sub-Neptune,1775
+KOI-7913 b,Sub-Neptune,1776
+KOI-94 b,Super-Earth,1777
+KOI-94 c,Sub-Neptune,1778
+KOI-94 d,Gas Giant,1779
+KOI-94 e,Gas Giant,1780
+KOI-984 b,Sub-Neptune,1781
+KOI-984 c,Gas Giant,1782
+KOINTREAU-3 b,Gas Giant,1783
+KPS-1 b,Gas Giant,1784
+Kapteyn c,Sub-Neptune,1785
+Kepler-10 b,Super-Earth,1786
+Kepler-10 c,Sub-Neptune,1787
+Kepler-10 d,Sub-Neptune,1788
+Kepler-100 b,Super-Earth,1789
+Kepler-100 c,Sub-Neptune,1790
+Kepler-100 d,Super-Earth,1791
+Kepler-100 e,Sub-Neptune,1792
+Kepler-1000 b,Sub-Neptune,1793
+Kepler-1001 b,Sub-Neptune,1794
+Kepler-1001 c,Super-Earth,1795
+Kepler-1002 b,Super-Earth,1796
+Kepler-1003 b,Super-Earth,1797
+Kepler-1004 b,Gas Giant,1798
+Kepler-1005 b,Super-Earth,1799
+Kepler-1006 b,Super-Earth,1800
+Kepler-1007 b,Super-Earth,1801
+Kepler-1008 b,Super-Earth,1802
+Kepler-1009 b,Sub-Neptune,1803
+Kepler-101 b,Sub-Neptune,1804
+Kepler-101 c,Super-Earth,1805
+Kepler-1010 b,Sub-Neptune,1806
+Kepler-1011 b,Sub-Neptune,1807
+Kepler-1012 b,Super-Earth,1808
+Kepler-1013 b,Sub-Neptune,1809
+Kepler-1014 b,Sub-Neptune,1810
+Kepler-1015 b,Sub-Neptune,1811
+Kepler-1016 b,Sub-Neptune,1812
+Kepler-1016 c,Sub-Neptune,1813
+Kepler-1017 b,Super-Earth,1814
+Kepler-1018 b,Sub-Neptune,1815
+Kepler-1019 b,Super-Earth,1816
+Kepler-102 b,Terrestrial,1817
+Kepler-102 c,Terrestrial,1818
+Kepler-102 d,Terrestrial,1819
+Kepler-102 e,Sub-Neptune,1820
+Kepler-102 f,Terrestrial,1821
+Kepler-1020 b,Sub-Neptune,1822
+Kepler-1021 b,Sub-Neptune,1823
+Kepler-1022 b,Sub-Neptune,1824
+Kepler-1023 b,Sub-Neptune,1825
+Kepler-1024 b,Sub-Neptune,1826
+Kepler-1025 b,Super-Earth,1827
+Kepler-1026 b,Sub-Neptune,1828
+Kepler-1027 b,Terrestrial,1829
+Kepler-1028 b,Super-Earth,1830
+Kepler-1029 b,Super-Earth,1831
+Kepler-103 b,Sub-Neptune,1832
+Kepler-103 c,Sub-Neptune,1833
+Kepler-1030 b,Sub-Neptune,1834
+Kepler-1031 b,Terrestrial,1835
+Kepler-1032 b,Super-Earth,1836
+Kepler-1033 b,Sub-Neptune,1837
+Kepler-1034 b,Sub-Neptune,1838
+Kepler-1035 b,Terrestrial,1839
+Kepler-1036 b,Sub-Neptune,1840
+Kepler-1037 b,Super-Earth,1841
+Kepler-1038 b,Sub-Neptune,1842
+Kepler-1038 c,Super-Earth,1843
+Kepler-1039 b,Super-Earth,1844
+Kepler-104 b,Sub-Neptune,1845
+Kepler-104 c,Sub-Neptune,1846
+Kepler-104 d,Sub-Neptune,1847
+Kepler-1040 b,Sub-Neptune,1848
+Kepler-1041 b,Sub-Neptune,1849
+Kepler-1042 b,Sub-Neptune,1850
+Kepler-1043 b,Sub-Neptune,1851
+Kepler-1044 b,Sub-Neptune,1852
+Kepler-1045 b,Sub-Neptune,1853
+Kepler-1046 b,Super-Earth,1854
+Kepler-1047 b,Sub-Neptune,1855
+Kepler-1047 c,Terrestrial,1856
+Kepler-1048 b,Super-Earth,1857
+Kepler-1049 b,Terrestrial,1858
+Kepler-105 b,Sub-Neptune,1859
+Kepler-105 c,Super-Earth,1860
+Kepler-1050 b,Super-Earth,1861
+Kepler-1050 c,Super-Earth,1862
+Kepler-1051 b,Sub-Neptune,1863
+Kepler-1052 b,Sub-Neptune,1864
+Kepler-1052 c,Sub-Neptune,1865
+Kepler-1053 b,Terrestrial,1866
+Kepler-1054 b,Sub-Neptune,1867
+Kepler-1055 b,Terrestrial,1868
+Kepler-1056 b,Sub-Neptune,1869
+Kepler-1057 b,Sub-Neptune,1870
+Kepler-1058 b,Sub-Neptune,1871
+Kepler-1059 b,Super-Earth,1872
+Kepler-106 c,Sub-Neptune,1873
+Kepler-106 e,Sub-Neptune,1874
+Kepler-1060 b,Sub-Neptune,1875
+Kepler-1061 b,Super-Earth,1876
+Kepler-1062 b,Super-Earth,1877
+Kepler-1063 b,Super-Earth,1878
+Kepler-1064 b,Super-Earth,1879
+Kepler-1065 b,Sub-Neptune,1880
+Kepler-1065 c,Super-Earth,1881
+Kepler-1066 b,Sub-Neptune,1882
+Kepler-1067 b,Terrestrial,1883
+Kepler-1067 c,Super-Earth,1884
+Kepler-1068 b,Sub-Neptune,1885
+Kepler-1069 b,Super-Earth,1886
+Kepler-107 b,Super-Earth,1887
+Kepler-107 c,Super-Earth,1888
+Kepler-107 d,Terrestrial,1889
+Kepler-107 e,Sub-Neptune,1890
+Kepler-1070 b,Super-Earth,1891
+Kepler-1071 b,Sub-Neptune,1892
+Kepler-1072 b,Super-Earth,1893
+Kepler-1073 b,Sub-Neptune,1894
+Kepler-1073 c,Super-Earth,1895
+Kepler-1073 d,Super-Earth,1896
+Kepler-1074 b,Super-Earth,1897
+Kepler-1075 b,Super-Earth,1898
+Kepler-1076 b,Terrestrial,1899
+Kepler-1077 b,Sub-Neptune,1900
+Kepler-1078 b,Super-Earth,1901
+Kepler-1079 b,Super-Earth,1902
+Kepler-108 b,Gas Giant,1903
+Kepler-108 c,Gas Giant,1904
+Kepler-1080 b,Sub-Neptune,1905
+Kepler-1081 b,Terrestrial,1906
+Kepler-1082 b,Terrestrial,1907
+Kepler-1083 b,Sub-Neptune,1908
+Kepler-1084 b,Terrestrial,1909
+Kepler-1085 b,Gas Giant,1910
+Kepler-1085 c,Sub-Neptune,1911
+Kepler-1086 b,Sub-Neptune,1912
+Kepler-1086 c,Sub-Neptune,1913
+Kepler-1087 b,Terrestrial,1914
+Kepler-1088 b,Super-Earth,1915
+Kepler-1089 b,Super-Earth,1916
+Kepler-109 b,Sub-Neptune,1917
+Kepler-109 c,Sub-Neptune,1918
+Kepler-1090 b,Sub-Neptune,1919
+Kepler-1090 c,Sub-Neptune,1920
+Kepler-1091 b,Super-Earth,1921
+Kepler-1092 b,Sub-Neptune,1922
+Kepler-1093 b,Super-Earth,1923
+Kepler-1093 c,Super-Earth,1924
+Kepler-1094 b,Sub-Neptune,1925
+Kepler-1095 b,Terrestrial,1926
+Kepler-1096 b,Terrestrial,1927
+Kepler-1097 b,Sub-Neptune,1928
+Kepler-1098 b,Super-Earth,1929
+Kepler-1099 b,Sub-Neptune,1930
+Kepler-11 b,Super-Earth,1931
+Kepler-11 c,Sub-Neptune,1932
+Kepler-11 d,Sub-Neptune,1933
+Kepler-11 e,Sub-Neptune,1934
+Kepler-11 f,Sub-Neptune,1935
+Kepler-11 g,Sub-Neptune,1936
+Kepler-110 b,Super-Earth,1937
+Kepler-110 c,Sub-Neptune,1938
+Kepler-1100 b,Super-Earth,1939
+Kepler-1101 b,Sub-Neptune,1940
+Kepler-1102 b,Sub-Neptune,1941
+Kepler-1103 b,Sub-Neptune,1942
+Kepler-1104 b,Terrestrial,1943
+Kepler-1105 b,Sub-Neptune,1944
+Kepler-1106 b,Super-Earth,1945
+Kepler-1107 b,Super-Earth,1946
+Kepler-1108 b,Super-Earth,1947
+Kepler-1109 b,Sub-Neptune,1948
+Kepler-111 b,Super-Earth,1949
+Kepler-111 c,Gas Giant,1950
+Kepler-1110 b,Sub-Neptune,1951
+Kepler-1111 b,Sub-Neptune,1952
+Kepler-1112 b,Sub-Neptune,1953
+Kepler-1113 b,Sub-Neptune,1954
+Kepler-1114 b,Super-Earth,1955
+Kepler-1115 b,Super-Earth,1956
+Kepler-1116 b,Sub-Neptune,1957
+Kepler-1117 b,Terrestrial,1958
+Kepler-1118 b,Sub-Neptune,1959
+Kepler-1119 b,Super-Earth,1960
+Kepler-112 b,Sub-Neptune,1961
+Kepler-112 c,Sub-Neptune,1962
+Kepler-1120 b,Super-Earth,1963
+Kepler-1121 b,Super-Earth,1964
+Kepler-1122 b,Sub-Neptune,1965
+Kepler-1123 b,Super-Earth,1966
+Kepler-1124 b,Super-Earth,1967
+Kepler-1125 b,Super-Earth,1968
+Kepler-1126 b,Super-Earth,1969
+Kepler-1126 c,Super-Earth,1970
+Kepler-1127 b,Super-Earth,1971
+Kepler-1128 b,Sub-Neptune,1972
+Kepler-1129 b,Sub-Neptune,1973
+Kepler-1129 c,Sub-Neptune,1974
+Kepler-113 b,Super-Earth,1975
+Kepler-113 c,Sub-Neptune,1976
+Kepler-1130 b,Terrestrial,1977
+Kepler-1130 c,Terrestrial,1978
+Kepler-1130 d,Terrestrial,1979
+Kepler-1131 b,Super-Earth,1980
+Kepler-1132 b,Sub-Neptune,1981
+Kepler-1133 b,Super-Earth,1982
+Kepler-1134 b,Sub-Neptune,1983
+Kepler-1135 b,Super-Earth,1984
+Kepler-1136 b,Super-Earth,1985
+Kepler-1137 b,Sub-Neptune,1986
+Kepler-1138 b,Super-Earth,1987
+Kepler-1139 b,Terrestrial,1988
+Kepler-114 b,Super-Earth,1989
+Kepler-114 c,Super-Earth,1990
+Kepler-114 d,Sub-Neptune,1991
+Kepler-1140 b,Sub-Neptune,1992
+Kepler-1141 b,Terrestrial,1993
+Kepler-1142 b,Super-Earth,1994
+Kepler-1143 b,Super-Earth,1995
+Kepler-1143 c,Sub-Neptune,1996
+Kepler-1144 b,Super-Earth,1997
+Kepler-1145 b,Super-Earth,1998
+Kepler-1146 b,Terrestrial,1999
+Kepler-1147 b,Sub-Neptune,2000
+Kepler-1148 b,Super-Earth,2001
+Kepler-1149 b,Super-Earth,2002
+Kepler-115 b,Terrestrial,2003
+Kepler-115 c,Sub-Neptune,2004
+Kepler-1150 b,Terrestrial,2005
+Kepler-1151 b,Sub-Neptune,2006
+Kepler-1152 b,Terrestrial,2007
+Kepler-1153 b,Super-Earth,2008
+Kepler-1154 b,Sub-Neptune,2009
+Kepler-1154 c,Sub-Neptune,2010
+Kepler-1155 b,Sub-Neptune,2011
+Kepler-1156 b,Super-Earth,2012
+Kepler-1157 b,Terrestrial,2013
+Kepler-1158 b,Sub-Neptune,2014
+Kepler-1159 b,Sub-Neptune,2015
+Kepler-116 b,Sub-Neptune,2016
+Kepler-116 c,Sub-Neptune,2017
+Kepler-1160 b,Sub-Neptune,2018
+Kepler-1161 b,Sub-Neptune,2019
+Kepler-1162 b,Sub-Neptune,2020
+Kepler-1162 c,Super-Earth,2021
+Kepler-1163 b,Terrestrial,2022
+Kepler-1164 b,Terrestrial,2023
+Kepler-1165 b,Super-Earth,2024
+Kepler-1165 c,Sub-Neptune,2025
+Kepler-1166 b,Super-Earth,2026
+Kepler-1167 b,Super-Earth,2027
+Kepler-1168 b,Sub-Neptune,2028
+Kepler-1169 b,Terrestrial,2029
+Kepler-117 b,Gas Giant,2030
+Kepler-117 c,Gas Giant,2031
+Kepler-1170 b,Sub-Neptune,2032
+Kepler-1171 b,Sub-Neptune,2033
+Kepler-1172 b,Sub-Neptune,2034
+Kepler-1173 b,Terrestrial,2035
+Kepler-1174 b,Super-Earth,2036
+Kepler-1175 b,Sub-Neptune,2037
+Kepler-1176 b,Sub-Neptune,2038
+Kepler-1177 b,Super-Earth,2039
+Kepler-1178 b,Terrestrial,2040
+Kepler-1179 b,Super-Earth,2041
+Kepler-118 b,Super-Earth,2042
+Kepler-118 c,Gas Giant,2043
+Kepler-1180 b,Super-Earth,2044
+Kepler-1181 b,Super-Earth,2045
+Kepler-1181 c,Super-Earth,2046
+Kepler-1182 b,Sub-Neptune,2047
+Kepler-1183 b,Sub-Neptune,2048
+Kepler-1184 b,Sub-Neptune,2049
+Kepler-1185 b,Super-Earth,2050
+Kepler-1186 b,Sub-Neptune,2051
+Kepler-1187 b,Sub-Neptune,2052
+Kepler-1188 b,Sub-Neptune,2053
+Kepler-1189 b,Super-Earth,2054
+Kepler-119 b,Sub-Neptune,2055
+Kepler-119 c,Terrestrial,2056
+Kepler-1190 b,Super-Earth,2057
+Kepler-1191 b,Super-Earth,2058
+Kepler-1192 b,Sub-Neptune,2059
+Kepler-1193 b,Super-Earth,2060
+Kepler-1194 b,Super-Earth,2061
+Kepler-1195 b,Sub-Neptune,2062
+Kepler-1196 b,Sub-Neptune,2063
+Kepler-1197 b,Super-Earth,2064
+Kepler-1198 b,Super-Earth,2065
+Kepler-1199 b,Terrestrial,2066
+Kepler-12 b,Gas Giant,2067
+Kepler-120 b,Sub-Neptune,2068
+Kepler-120 c,Super-Earth,2069
+Kepler-1200 b,Terrestrial,2070
+Kepler-1201 b,Sub-Neptune,2071
+Kepler-1202 b,Sub-Neptune,2072
+Kepler-1203 b,Terrestrial,2073
+Kepler-1204 b,Sub-Neptune,2074
+Kepler-1205 b,Super-Earth,2075
+Kepler-1206 b,Super-Earth,2076
+Kepler-1207 b,Super-Earth,2077
+Kepler-1208 b,Sub-Neptune,2078
+Kepler-1209 b,Super-Earth,2079
+Kepler-121 b,Sub-Neptune,2080
+Kepler-121 c,Sub-Neptune,2081
+Kepler-1210 b,Super-Earth,2082
+Kepler-1211 b,Sub-Neptune,2083
+Kepler-1212 b,Sub-Neptune,2084
+Kepler-1213 b,Terrestrial,2085
+Kepler-1214 b,Sub-Neptune,2086
+Kepler-1215 b,Terrestrial,2087
+Kepler-1216 b,Super-Earth,2088
+Kepler-1217 b,Super-Earth,2089
+Kepler-1218 b,Super-Earth,2090
+Kepler-1219 b,Sub-Neptune,2091
+Kepler-122 b,Sub-Neptune,2092
+Kepler-122 c,Sub-Neptune,2093
+Kepler-122 d,Sub-Neptune,2094
+Kepler-122 e,Sub-Neptune,2095
+Kepler-122 f,Super-Earth,2096
+Kepler-1220 b,Super-Earth,2097
+Kepler-1221 b,Super-Earth,2098
+Kepler-1222 b,Terrestrial,2099
+Kepler-1223 b,Terrestrial,2100
+Kepler-1224 b,Super-Earth,2101
+Kepler-1225 b,Super-Earth,2102
+Kepler-1226 b,Super-Earth,2103
+Kepler-1227 b,Sub-Neptune,2104
+Kepler-1228 b,Super-Earth,2105
+Kepler-1229 b,Super-Earth,2106
+Kepler-123 b,Sub-Neptune,2107
+Kepler-123 c,Super-Earth,2108
+Kepler-1230 b,Sub-Neptune,2109
+Kepler-1231 b,Super-Earth,2110
+Kepler-1232 b,Super-Earth,2111
+Kepler-1233 b,Sub-Neptune,2112
+Kepler-1234 b,Sub-Neptune,2113
+Kepler-1235 b,Terrestrial,2114
+Kepler-1236 b,Sub-Neptune,2115
+Kepler-1237 b,Sub-Neptune,2116
+Kepler-1238 b,Super-Earth,2117
+Kepler-1239 b,Sub-Neptune,2118
+Kepler-124 b,Terrestrial,2119
+Kepler-124 c,Super-Earth,2120
+Kepler-124 d,Terrestrial,2121
+Kepler-1240 b,Terrestrial,2122
+Kepler-1241 b,Sub-Neptune,2123
+Kepler-1242 b,Sub-Neptune,2124
+Kepler-1243 b,Super-Earth,2125
+Kepler-1244 b,Super-Earth,2126
+Kepler-1245 b,Super-Earth,2127
+Kepler-1245 c,Super-Earth,2128
+Kepler-1246 b,Super-Earth,2129
+Kepler-1247 b,Sub-Neptune,2130
+Kepler-1248 b,Terrestrial,2131
+Kepler-1249 b,Sub-Neptune,2132
+Kepler-125 b,Sub-Neptune,2133
+Kepler-125 c,Terrestrial,2134
+Kepler-1250 b,Super-Earth,2135
+Kepler-1251 b,Super-Earth,2136
+Kepler-1252 b,Super-Earth,2137
+Kepler-1253 b,Super-Earth,2138
+Kepler-1254 b,Super-Earth,2139
+Kepler-1254 c,Super-Earth,2140
+Kepler-1254 d,Super-Earth,2141
+Kepler-1255 b,Sub-Neptune,2142
+Kepler-1256 b,Super-Earth,2143
+Kepler-1257 b,Super-Earth,2144
+Kepler-1258 b,Terrestrial,2145
+Kepler-1259 b,Super-Earth,2146
+Kepler-126 b,Super-Earth,2147
+Kepler-126 c,Super-Earth,2148
+Kepler-126 d,Sub-Neptune,2149
+Kepler-1260 b,Super-Earth,2150
+Kepler-1261 b,Sub-Neptune,2151
+Kepler-1262 b,Super-Earth,2152
+Kepler-1263 b,Terrestrial,2153
+Kepler-1264 b,Terrestrial,2154
+Kepler-1265 b,Super-Earth,2155
+Kepler-1266 b,Sub-Neptune,2156
+Kepler-1266 c,Super-Earth,2157
+Kepler-1267 b,Sub-Neptune,2158
+Kepler-1268 b,Sub-Neptune,2159
+Kepler-1269 b,Super-Earth,2160
+Kepler-127 b,Super-Earth,2161
+Kepler-127 c,Sub-Neptune,2162
+Kepler-127 d,Sub-Neptune,2163
+Kepler-1270 b,Sub-Neptune,2164
+Kepler-1271 b,Super-Earth,2165
+Kepler-1272 b,Sub-Neptune,2166
+Kepler-1273 b,Sub-Neptune,2167
+Kepler-1274 b,Super-Earth,2168
+Kepler-1275 b,Super-Earth,2169
+Kepler-1276 b,Terrestrial,2170
+Kepler-1277 b,Super-Earth,2171
+Kepler-1278 b,Terrestrial,2172
+Kepler-1279 b,Super-Earth,2173
+Kepler-128 b,Super-Earth,2174
+Kepler-128 c,Super-Earth,2175
+Kepler-1280 b,Super-Earth,2176
+Kepler-1281 b,Super-Earth,2177
+Kepler-1282 b,Super-Earth,2178
+Kepler-1283 b,Super-Earth,2179
+Kepler-1284 b,Terrestrial,2180
+Kepler-1285 b,Terrestrial,2181
+Kepler-1286 b,Sub-Neptune,2182
+Kepler-1287 b,Super-Earth,2183
+Kepler-1288 b,Terrestrial,2184
+Kepler-1289 b,Super-Earth,2185
+Kepler-129 b,Sub-Neptune,2186
+Kepler-129 c,Sub-Neptune,2187
+Kepler-129 d,Gas Giant,2188
+Kepler-1290 b,Super-Earth,2189
+Kepler-1291 b,Super-Earth,2190
+Kepler-1292 b,Super-Earth,2191
+Kepler-1293 b,Terrestrial,2192
+Kepler-1294 b,Sub-Neptune,2193
+Kepler-1295 b,Super-Earth,2194
+Kepler-1296 b,Terrestrial,2195
+Kepler-1297 b,Terrestrial,2196
+Kepler-1298 b,Super-Earth,2197
+Kepler-1299 b,Sub-Neptune,2198
+Kepler-130 b,Terrestrial,2199
+Kepler-130 c,Sub-Neptune,2200
+Kepler-130 d,Super-Earth,2201
+Kepler-1300 b,Super-Earth,2202
+Kepler-1301 b,Super-Earth,2203
+Kepler-1302 b,Super-Earth,2204
+Kepler-1303 b,Super-Earth,2205
+Kepler-1304 b,Sub-Neptune,2206
+Kepler-1305 b,Super-Earth,2207
+Kepler-1306 b,Super-Earth,2208
+Kepler-1307 b,Sub-Neptune,2209
+Kepler-1308 b,Terrestrial,2210
+Kepler-1309 b,Sub-Neptune,2211
+Kepler-131 b,Sub-Neptune,2212
+Kepler-131 c,Terrestrial,2213
+Kepler-1310 b,Super-Earth,2214
+Kepler-1311 b,Terrestrial,2215
+Kepler-1311 c,Terrestrial,2216
+Kepler-1311 d,Gas Giant,2217
+Kepler-1312 b,Sub-Neptune,2218
+Kepler-1312 c,Terrestrial,2219
+Kepler-1313 b,Super-Earth,2220
+Kepler-1314 b,Sub-Neptune,2221
+Kepler-1315 b,Super-Earth,2222
+Kepler-1315 c,Super-Earth,2223
+Kepler-1316 b,Sub-Neptune,2224
+Kepler-1317 b,Super-Earth,2225
+Kepler-1318 b,Sub-Neptune,2226
+Kepler-1319 b,Super-Earth,2227
+Kepler-132 b,Terrestrial,2228
+Kepler-132 c,Super-Earth,2229
+Kepler-132 d,Super-Earth,2230
+Kepler-132 e,Terrestrial,2231
+Kepler-1320 b,Super-Earth,2232
+Kepler-1321 b,Sub-Neptune,2233
+Kepler-1321 c,Sub-Neptune,2234
+Kepler-1321 d,Sub-Neptune,2235
+Kepler-1322 b,Super-Earth,2236
+Kepler-1322 c,Sub-Neptune,2237
+Kepler-1323 b,Super-Earth,2238
+Kepler-1324 b,Super-Earth,2239
+Kepler-1325 b,Sub-Neptune,2240
+Kepler-1326 b,Sub-Neptune,2241
+Kepler-1327 b,Super-Earth,2242
+Kepler-1328 b,Terrestrial,2243
+Kepler-1329 b,Sub-Neptune,2244
+Kepler-133 b,Super-Earth,2245
+Kepler-133 c,Sub-Neptune,2246
+Kepler-1330 b,Super-Earth,2247
+Kepler-1331 b,Terrestrial,2248
+Kepler-1332 b,Super-Earth,2249
+Kepler-1333 b,Sub-Neptune,2250
+Kepler-1334 b,Sub-Neptune,2251
+Kepler-1335 b,Super-Earth,2252
+Kepler-1336 b,Super-Earth,2253
+Kepler-1336 c,Super-Earth,2254
+Kepler-1337 b,Sub-Neptune,2255
+Kepler-1338 b,Terrestrial,2256
+Kepler-1339 b,Terrestrial,2257
+Kepler-134 b,Sub-Neptune,2258
+Kepler-134 c,Super-Earth,2259
+Kepler-1340 b,Super-Earth,2260
+Kepler-1341 b,Sub-Neptune,2261
+Kepler-1342 b,Super-Earth,2262
+Kepler-1343 b,Super-Earth,2263
+Kepler-1344 b,Super-Earth,2264
+Kepler-1345 b,Sub-Neptune,2265
+Kepler-1346 b,Super-Earth,2266
+Kepler-1347 b,Terrestrial,2267
+Kepler-1348 b,Super-Earth,2268
+Kepler-1349 b,Terrestrial,2269
+Kepler-135 b,Super-Earth,2270
+Kepler-135 c,Terrestrial,2271
+Kepler-1350 b,Sub-Neptune,2272
+Kepler-1350 c,Super-Earth,2273
+Kepler-1351 b,Terrestrial,2274
+Kepler-1352 b,Terrestrial,2275
+Kepler-1353 b,Super-Earth,2276
+Kepler-1354 b,Sub-Neptune,2277
+Kepler-1355 b,Super-Earth,2278
+Kepler-1356 b,Super-Earth,2279
+Kepler-1357 b,Super-Earth,2280
+Kepler-1358 b,Terrestrial,2281
+Kepler-1359 b,Sub-Neptune,2282
+Kepler-136 b,Sub-Neptune,2283
+Kepler-136 c,Super-Earth,2284
+Kepler-1360 b,Sub-Neptune,2285
+Kepler-1361 b,Terrestrial,2286
+Kepler-1362 b,Sub-Neptune,2287
+Kepler-1363 b,Super-Earth,2288
+Kepler-1364 b,Sub-Neptune,2289
+Kepler-1365 b,Terrestrial,2290
+Kepler-1365 c,Terrestrial,2291
+Kepler-1366 b,Super-Earth,2292
+Kepler-1367 b,Terrestrial,2293
+Kepler-1368 b,Super-Earth,2294
+Kepler-1369 b,Sub-Neptune,2295
+Kepler-137 b,Super-Earth,2296
+Kepler-137 c,Super-Earth,2297
+Kepler-1370 b,Super-Earth,2298
+Kepler-1370 c,Super-Earth,2299
+Kepler-1371 b,Terrestrial,2300
+Kepler-1371 c,Terrestrial,2301
+Kepler-1372 b,Super-Earth,2302
+Kepler-1373 b,Terrestrial,2303
+Kepler-1374 b,Sub-Neptune,2304
+Kepler-1375 b,Super-Earth,2305
+Kepler-1376 b,Terrestrial,2306
+Kepler-1377 b,Super-Earth,2307
+Kepler-1378 b,Sub-Neptune,2308
+Kepler-1379 b,Super-Earth,2309
+Kepler-138 b,Terrestrial,2310
+Kepler-138 c,Super-Earth,2311
+Kepler-138 d,Super-Earth,2312
+Kepler-138 e,Terrestrial,2313
+Kepler-1380 b,Super-Earth,2314
+Kepler-1381 b,Sub-Neptune,2315
+Kepler-1382 b,Super-Earth,2316
+Kepler-1383 b,Super-Earth,2317
+Kepler-1384 b,Super-Earth,2318
+Kepler-1385 b,Terrestrial,2319
+Kepler-1386 b,Terrestrial,2320
+Kepler-1387 b,Terrestrial,2321
+Kepler-1388 b,Sub-Neptune,2322
+Kepler-1388 c,Sub-Neptune,2323
+Kepler-1388 d,Sub-Neptune,2324
+Kepler-1388 e,Sub-Neptune,2325
+Kepler-1389 b,Super-Earth,2326
+Kepler-139 b,Sub-Neptune,2327
+Kepler-139 c,Sub-Neptune,2328
+Kepler-139 d,Super-Earth,2329
+Kepler-139 e,Gas Giant,2330
+Kepler-1390 b,Terrestrial,2331
+Kepler-1391 b,Super-Earth,2332
+Kepler-1392 b,Super-Earth,2333
+Kepler-1393 b,Terrestrial,2334
+Kepler-1394 b,Super-Earth,2335
+Kepler-1395 b,Terrestrial,2336
+Kepler-1396 b,Sub-Neptune,2337
+Kepler-1397 b,Super-Earth,2338
+Kepler-1398 b,Terrestrial,2339
+Kepler-1398 c,Terrestrial,2340
+Kepler-1399 b,Super-Earth,2341
+Kepler-14 b,Gas Giant,2342
+Kepler-140 b,Super-Earth,2343
+Kepler-140 c,Super-Earth,2344
+Kepler-1400 b,Super-Earth,2345
+Kepler-1401 b,Super-Earth,2346
+Kepler-1402 b,Terrestrial,2347
+Kepler-1403 b,Sub-Neptune,2348
+Kepler-1404 b,Sub-Neptune,2349
+Kepler-1405 b,Sub-Neptune,2350
+Kepler-1406 b,Terrestrial,2351
+Kepler-1407 b,Sub-Neptune,2352
+Kepler-1408 b,Terrestrial,2353
+Kepler-1409 b,Terrestrial,2354
+Kepler-141 b,Terrestrial,2355
+Kepler-141 c,Super-Earth,2356
+Kepler-1410 b,Super-Earth,2357
+Kepler-1411 b,Sub-Neptune,2358
+Kepler-1412 b,Terrestrial,2359
+Kepler-1413 b,Super-Earth,2360
+Kepler-1414 b,Terrestrial,2361
+Kepler-1415 b,Super-Earth,2362
+Kepler-1416 b,Terrestrial,2363
+Kepler-1417 b,Terrestrial,2364
+Kepler-1418 b,Super-Earth,2365
+Kepler-1419 b,Sub-Neptune,2366
+Kepler-142 b,Super-Earth,2367
+Kepler-142 c,Sub-Neptune,2368
+Kepler-142 d,Sub-Neptune,2369
+Kepler-1420 b,Super-Earth,2370
+Kepler-1421 b,Terrestrial,2371
+Kepler-1422 b,Sub-Neptune,2372
+Kepler-1423 b,Terrestrial,2373
+Kepler-1424 b,Terrestrial,2374
+Kepler-1425 b,Terrestrial,2375
+Kepler-1426 b,Super-Earth,2376
+Kepler-1427 b,Terrestrial,2377
+Kepler-1428 b,Super-Earth,2378
+Kepler-1429 b,Super-Earth,2379
+Kepler-143 b,Sub-Neptune,2380
+Kepler-143 c,Sub-Neptune,2381
+Kepler-1430 b,Terrestrial,2382
+Kepler-1431 b,Super-Earth,2383
+Kepler-1432 b,Sub-Neptune,2384
+Kepler-1433 b,Super-Earth,2385
+Kepler-1434 b,Terrestrial,2386
+Kepler-1435 b,Terrestrial,2387
+Kepler-1436 b,Super-Earth,2388
+Kepler-1437 b,Super-Earth,2389
+Kepler-1438 b,Terrestrial,2390
+Kepler-1439 b,Super-Earth,2391
+Kepler-144 b,Super-Earth,2392
+Kepler-144 c,Super-Earth,2393
+Kepler-1440 b,Super-Earth,2394
+Kepler-1441 b,Super-Earth,2395
+Kepler-1442 b,Sub-Neptune,2396
+Kepler-1443 b,Terrestrial,2397
+Kepler-1444 b,Sub-Neptune,2398
+Kepler-1445 b,Terrestrial,2399
+Kepler-1446 b,Terrestrial,2400
+Kepler-1447 b,Sub-Neptune,2401
+Kepler-1448 b,Super-Earth,2402
+Kepler-1449 b,Super-Earth,2403
+Kepler-145 b,Sub-Neptune,2404
+Kepler-145 c,Sub-Neptune,2405
+Kepler-1450 b,Super-Earth,2406
+Kepler-1451 b,Sub-Neptune,2407
+Kepler-1452 b,Sub-Neptune,2408
+Kepler-1453 b,Sub-Neptune,2409
+Kepler-1454 b,Super-Earth,2410
+Kepler-1455 b,Sub-Neptune,2411
+Kepler-1456 b,Terrestrial,2412
+Kepler-1457 b,Super-Earth,2413
+Kepler-1458 b,Sub-Neptune,2414
+Kepler-1459 b,Super-Earth,2415
+Kepler-146 b,Sub-Neptune,2416
+Kepler-146 c,Sub-Neptune,2417
+Kepler-1460 b,Super-Earth,2418
+Kepler-1461 b,Sub-Neptune,2419
+Kepler-1462 b,Sub-Neptune,2420
+Kepler-1463 b,Super-Earth,2421
+Kepler-1464 b,Super-Earth,2422
+Kepler-1464 c,Terrestrial,2423
+Kepler-1465 b,Super-Earth,2424
+Kepler-1466 b,Super-Earth,2425
+Kepler-1467 b,Sub-Neptune,2426
+Kepler-1468 b,Super-Earth,2427
+Kepler-1468 c,Terrestrial,2428
+Kepler-1468 d,Sub-Neptune,2429
+Kepler-1469 b,Sub-Neptune,2430
+Kepler-147 b,Super-Earth,2431
+Kepler-147 c,Sub-Neptune,2432
+Kepler-1470 b,Terrestrial,2433
+Kepler-1471 b,Super-Earth,2434
+Kepler-1471 c,Super-Earth,2435
+Kepler-1472 b,Super-Earth,2436
+Kepler-1473 b,Terrestrial,2437
+Kepler-1474 b,Sub-Neptune,2438
+Kepler-1475 b,Sub-Neptune,2439
+Kepler-1476 b,Super-Earth,2440
+Kepler-1477 b,Terrestrial,2441
+Kepler-1478 b,Super-Earth,2442
+Kepler-1479 b,Super-Earth,2443
+Kepler-148 b,Super-Earth,2444
+Kepler-148 c,Sub-Neptune,2445
+Kepler-148 d,Gas Giant,2446
+Kepler-1480 b,Super-Earth,2447
+Kepler-1481 b,Terrestrial,2448
+Kepler-1482 b,Terrestrial,2449
+Kepler-1483 b,Super-Earth,2450
+Kepler-1484 b,Sub-Neptune,2451
+Kepler-1485 b,Super-Earth,2452
+Kepler-1486 b,Sub-Neptune,2453
+Kepler-1487 b,Sub-Neptune,2454
+Kepler-1487 c,Gas Giant,2455
+Kepler-1488 b,Super-Earth,2456
+Kepler-1488 c,Super-Earth,2457
+Kepler-1489 b,Super-Earth,2458
+Kepler-149 b,Sub-Neptune,2459
+Kepler-149 c,Super-Earth,2460
+Kepler-149 d,Sub-Neptune,2461
+Kepler-1490 b,Sub-Neptune,2462
+Kepler-1491 b,Super-Earth,2463
+Kepler-1491 c,Sub-Neptune,2464
+Kepler-1492 b,Super-Earth,2465
+Kepler-1493 b,Super-Earth,2466
+Kepler-1494 b,Sub-Neptune,2467
+Kepler-1495 b,Sub-Neptune,2468
+Kepler-1496 b,Sub-Neptune,2469
+Kepler-1497 b,Super-Earth,2470
+Kepler-1498 b,Super-Earth,2471
+Kepler-1499 b,Terrestrial,2472
+Kepler-15 b,Gas Giant,2473
+Kepler-150 b,Super-Earth,2474
+Kepler-150 c,Sub-Neptune,2475
+Kepler-150 d,Sub-Neptune,2476
+Kepler-150 e,Sub-Neptune,2477
+Kepler-150 f,Sub-Neptune,2478
+Kepler-1500 b,Terrestrial,2479
+Kepler-1501 b,Super-Earth,2480
+Kepler-1502 b,Sub-Neptune,2481
+Kepler-1503 b,Sub-Neptune,2482
+Kepler-1504 b,Sub-Neptune,2483
+Kepler-1505 b,Terrestrial,2484
+Kepler-1506 b,Super-Earth,2485
+Kepler-1507 b,Terrestrial,2486
+Kepler-1508 b,Super-Earth,2487
+Kepler-1509 b,Super-Earth,2488
+Kepler-151 b,Sub-Neptune,2489
+Kepler-151 c,Sub-Neptune,2490
+Kepler-1510 b,Sub-Neptune,2491
+Kepler-1511 b,Super-Earth,2492
+Kepler-1512 b,Terrestrial,2493
+Kepler-1513 b,Gas Giant,2494
+Kepler-1514 b,Gas Giant,2495
+Kepler-1514 c,Terrestrial,2496
+Kepler-1515 b,Gas Giant,2497
+Kepler-1516 b,Super-Earth,2498
+Kepler-1517 b,Gas Giant,2499
+Kepler-1518 b,Sub-Neptune,2500
+Kepler-1518 c,Sub-Neptune,2501
+Kepler-1519 b,Gas Giant,2502
+Kepler-152 b,Sub-Neptune,2503
+Kepler-152 c,Sub-Neptune,2504
+Kepler-1520 b,Sub-Neptune,2505
+Kepler-1521 b,Sub-Neptune,2506
+Kepler-1522 b,Super-Earth,2507
+Kepler-1523 b,Super-Earth,2508
+Kepler-1524 b,Sub-Neptune,2509
+Kepler-1525 b,Terrestrial,2510
+Kepler-1526 b,Sub-Neptune,2511
+Kepler-1527 b,Sub-Neptune,2512
+Kepler-1528 b,Super-Earth,2513
+Kepler-1529 b,Sub-Neptune,2514
+Kepler-153 b,Sub-Neptune,2515
+Kepler-153 c,Sub-Neptune,2516
+Kepler-1530 b,Super-Earth,2517
+Kepler-1530 c,Super-Earth,2518
+Kepler-1530 d,Sub-Neptune,2519
+Kepler-1531 b,Terrestrial,2520
+Kepler-1532 b,Super-Earth,2521
+Kepler-1533 b,Sub-Neptune,2522
+Kepler-1534 b,Super-Earth,2523
+Kepler-1535 b,Sub-Neptune,2524
+Kepler-1536 b,Sub-Neptune,2525
+Kepler-1537 b,Terrestrial,2526
+Kepler-1538 b,Sub-Neptune,2527
+Kepler-1539 b,Sub-Neptune,2528
+Kepler-154 b,Sub-Neptune,2529
+Kepler-154 c,Sub-Neptune,2530
+Kepler-154 d,Sub-Neptune,2531
+Kepler-154 e,Super-Earth,2532
+Kepler-154 f,Super-Earth,2533
+Kepler-1540 b,Sub-Neptune,2534
+Kepler-1541 b,Terrestrial,2535
+Kepler-1542 b,Terrestrial,2536
+Kepler-1542 c,Terrestrial,2537
+Kepler-1542 d,Terrestrial,2538
+Kepler-1542 e,Terrestrial,2539
+Kepler-1543 b,Sub-Neptune,2540
+Kepler-1544 b,Super-Earth,2541
+Kepler-1545 b,Sub-Neptune,2542
+Kepler-1546 b,Sub-Neptune,2543
+Kepler-1547 b,Terrestrial,2544
+Kepler-1548 b,Sub-Neptune,2545
+Kepler-1549 b,Sub-Neptune,2546
+Kepler-155 b,Sub-Neptune,2547
+Kepler-155 c,Sub-Neptune,2548
+Kepler-1550 b,Sub-Neptune,2549
+Kepler-1551 b,Sub-Neptune,2550
+Kepler-1552 b,Sub-Neptune,2551
+Kepler-1553 b,Terrestrial,2552
+Kepler-1554 b,Sub-Neptune,2553
+Kepler-1555 b,Super-Earth,2554
+Kepler-1556 b,Super-Earth,2555
+Kepler-1557 b,Super-Earth,2556
+Kepler-1558 b,Terrestrial,2557
+Kepler-1559 b,Terrestrial,2558
+Kepler-156 b,Sub-Neptune,2559
+Kepler-156 c,Sub-Neptune,2560
+Kepler-1560 b,Terrestrial,2561
+Kepler-1561 b,Terrestrial,2562
+Kepler-1562 b,Sub-Neptune,2563
+Kepler-1563 b,Terrestrial,2564
+Kepler-1564 b,Super-Earth,2565
+Kepler-1565 b,Terrestrial,2566
+Kepler-1566 b,Terrestrial,2567
+Kepler-1567 b,Sub-Neptune,2568
+Kepler-1568 b,Super-Earth,2569
+Kepler-1569 b,Super-Earth,2570
+Kepler-157 b,Super-Earth,2571
+Kepler-157 c,Sub-Neptune,2572
+Kepler-157 d,Super-Earth,2573
+Kepler-1570 b,Terrestrial,2574
+Kepler-1571 b,Super-Earth,2575
+Kepler-1572 b,Terrestrial,2576
+Kepler-1573 b,Terrestrial,2577
+Kepler-1574 b,Super-Earth,2578
+Kepler-1575 b,Super-Earth,2579
+Kepler-1576 b,Terrestrial,2580
+Kepler-1577 b,Terrestrial,2581
+Kepler-1578 b,Terrestrial,2582
+Kepler-1579 b,Terrestrial,2583
+Kepler-158 b,Sub-Neptune,2584
+Kepler-158 c,Super-Earth,2585
+Kepler-1580 b,Sub-Neptune,2586
+Kepler-1581 b,Terrestrial,2587
+Kepler-1582 b,Super-Earth,2588
+Kepler-1583 b,Terrestrial,2589
+Kepler-1584 b,Super-Earth,2590
+Kepler-1585 b,Super-Earth,2591
+Kepler-1586 b,Super-Earth,2592
+Kepler-1587 b,Super-Earth,2593
+Kepler-1588 b,Terrestrial,2594
+Kepler-1589 b,Terrestrial,2595
+Kepler-159 b,Sub-Neptune,2596
+Kepler-159 c,Sub-Neptune,2597
+Kepler-1590 b,Terrestrial,2598
+Kepler-1591 b,Super-Earth,2599
+Kepler-1592 b,Super-Earth,2600
+Kepler-1593 b,Sub-Neptune,2601
+Kepler-1594 b,Terrestrial,2602
+Kepler-1595 b,Terrestrial,2603
+Kepler-1596 b,Super-Earth,2604
+Kepler-1597 b,Terrestrial,2605
+Kepler-1598 b,Terrestrial,2606
+Kepler-1599 b,Super-Earth,2607
+Kepler-16 b,Gas Giant,2608
+Kepler-160 b,Super-Earth,2609
+Kepler-160 c,Sub-Neptune,2610
+Kepler-1600 b,Sub-Neptune,2611
+Kepler-1600 c,Super-Earth,2612
+Kepler-1601 b,Terrestrial,2613
+Kepler-1602 b,Super-Earth,2614
+Kepler-1603 b,Super-Earth,2615
+Kepler-1604 b,Super-Earth,2616
+Kepler-1605 b,Terrestrial,2617
+Kepler-1606 b,Sub-Neptune,2618
+Kepler-1607 b,Terrestrial,2619
+Kepler-1608 b,Super-Earth,2620
+Kepler-1609 b,Sub-Neptune,2621
+Kepler-161 b,Sub-Neptune,2622
+Kepler-161 c,Sub-Neptune,2623
+Kepler-1610 b,Super-Earth,2624
+Kepler-1610 c,Sub-Neptune,2625
+Kepler-1611 b,Terrestrial,2626
+Kepler-1612 b,Terrestrial,2627
+Kepler-1613 b,Sub-Neptune,2628
+Kepler-1614 b,Super-Earth,2629
+Kepler-1615 b,Sub-Neptune,2630
+Kepler-1616 b,Terrestrial,2631
+Kepler-1617 b,Terrestrial,2632
+Kepler-1618 b,Super-Earth,2633
+Kepler-1619 b,Terrestrial,2634
+Kepler-162 b,Super-Earth,2635
+Kepler-162 c,Sub-Neptune,2636
+Kepler-1620 b,Super-Earth,2637
+Kepler-1621 b,Sub-Neptune,2638
+Kepler-1622 b,Super-Earth,2639
+Kepler-1623 b,Super-Earth,2640
+Kepler-1624 b,Gas Giant,2641
+Kepler-1625 b,Gas Giant,2642
+Kepler-1626 b,Sub-Neptune,2643
+Kepler-1627 b,Sub-Neptune,2644
+Kepler-1628 b,Gas Giant,2645
+Kepler-1629 b,Terrestrial,2646
+Kepler-163 b,Terrestrial,2647
+Kepler-163 c,Sub-Neptune,2648
+Kepler-1630 b,Sub-Neptune,2649
+Kepler-1631 b,Super-Earth,2650
+Kepler-1632 b,Sub-Neptune,2651
+Kepler-1633 b,Super-Earth,2652
+Kepler-1634 b,Sub-Neptune,2653
+Kepler-1635 b,Sub-Neptune,2654
+Kepler-1636 b,Sub-Neptune,2655
+Kepler-1637 b,Terrestrial,2656
+Kepler-1638 b,Super-Earth,2657
+Kepler-1639 b,Sub-Neptune,2658
+Kepler-164 b,Super-Earth,2659
+Kepler-164 c,Sub-Neptune,2660
+Kepler-164 d,Sub-Neptune,2661
+Kepler-164 e,Sub-Neptune,2662
+Kepler-1640 b,Sub-Neptune,2663
+Kepler-1641 b,Sub-Neptune,2664
+Kepler-1641 c,Sub-Neptune,2665
+Kepler-1642 b,Sub-Neptune,2666
+Kepler-1642 c,Sub-Neptune,2667
+Kepler-1643 b,Sub-Neptune,2668
+Kepler-1644 b,Super-Earth,2669
+Kepler-1645 b,Super-Earth,2670
+Kepler-1646 b,Terrestrial,2671
+Kepler-1647 b,Gas Giant,2672
+Kepler-1649 b,Terrestrial,2673
+Kepler-1649 c,Terrestrial,2674
+Kepler-165 b,Sub-Neptune,2675
+Kepler-165 c,Sub-Neptune,2676
+Kepler-1650 b,Terrestrial,2677
+Kepler-1651 b,Super-Earth,2678
+Kepler-1652 b,Super-Earth,2679
+Kepler-1653 b,Sub-Neptune,2680
+Kepler-1654 b,Gas Giant,2681
+Kepler-1655 b,Sub-Neptune,2682
+Kepler-1656 b,Sub-Neptune,2683
+Kepler-1656 c,Gas Giant,2684
+Kepler-166 b,Sub-Neptune,2685
+Kepler-166 c,Sub-Neptune,2686
+Kepler-166 d,Super-Earth,2687
+Kepler-1660 AB b,Gas Giant,2688
+Kepler-1661 b,Sub-Neptune,2689
+Kepler-1663 b,Sub-Neptune,2690
+Kepler-1664 b,Sub-Neptune,2691
+Kepler-1665 b,Sub-Neptune,2692
+Kepler-1666 b,Sub-Neptune,2693
+Kepler-1666 c,Sub-Neptune,2694
+Kepler-1667 b,Sub-Neptune,2695
+Kepler-1668 b,Sub-Neptune,2696
+Kepler-1669 b,Sub-Neptune,2697
+Kepler-1669 c,Super-Earth,2698
+Kepler-1669 d,Terrestrial,2699
+Kepler-167 b,Super-Earth,2700
+Kepler-167 c,Super-Earth,2701
+Kepler-167 d,Terrestrial,2702
+Kepler-167 e,Gas Giant,2703
+Kepler-1670 b,Sub-Neptune,2704
+Kepler-1671 b,Super-Earth,2705
+Kepler-1672 b,Sub-Neptune,2706
+Kepler-1673 b,Sub-Neptune,2707
+Kepler-1674 b,Sub-Neptune,2708
+Kepler-1675 b,Sub-Neptune,2709
+Kepler-1677 b,Sub-Neptune,2710
+Kepler-1678 b,Sub-Neptune,2711
+Kepler-1679 b,Sub-Neptune,2712
+Kepler-168 b,Super-Earth,2713
+Kepler-168 c,Sub-Neptune,2714
+Kepler-1680 b,Super-Earth,2715
+Kepler-1681 b,Sub-Neptune,2716
+Kepler-1682 b,Sub-Neptune,2717
+Kepler-1683 b,Super-Earth,2718
+Kepler-1684 b,Sub-Neptune,2719
+Kepler-1685 b,Sub-Neptune,2720
+Kepler-1686 b,Super-Earth,2721
+Kepler-1687 b,Super-Earth,2722
+Kepler-1688 b,Super-Earth,2723
+Kepler-1689 b,Terrestrial,2724
+Kepler-169 b,Terrestrial,2725
+Kepler-169 c,Terrestrial,2726
+Kepler-169 d,Super-Earth,2727
+Kepler-169 e,Sub-Neptune,2728
+Kepler-169 f,Sub-Neptune,2729
+Kepler-1690 b,Sub-Neptune,2730
+Kepler-1691 b,Super-Earth,2731
+Kepler-1692 b,Terrestrial,2732
+Kepler-1693 b,Super-Earth,2733
+Kepler-1693 c,Terrestrial,2734
+Kepler-1694 b,Terrestrial,2735
+Kepler-1695 b,Terrestrial,2736
+Kepler-1696 b,Sub-Neptune,2737
+Kepler-1697 b,Super-Earth,2738
+Kepler-1698 b,Terrestrial,2739
+Kepler-1699 b,Super-Earth,2740
+Kepler-17 b,Gas Giant,2741
+Kepler-170 b,Sub-Neptune,2742
+Kepler-170 c,Sub-Neptune,2743
+Kepler-1700 b,Sub-Neptune,2744
+Kepler-1701 b,Sub-Neptune,2745
+Kepler-1702 b,Super-Earth,2746
+Kepler-1704 b,Gas Giant,2747
+Kepler-1705 b,Sub-Neptune,2748
+Kepler-1709 b,Sub-Neptune,2749
+Kepler-171 b,Sub-Neptune,2750
+Kepler-171 c,Sub-Neptune,2751
+Kepler-171 d,Super-Earth,2752
+Kepler-1710 b,Sub-Neptune,2753
+Kepler-1711 b,Super-Earth,2754
+Kepler-1712 b,Sub-Neptune,2755
+Kepler-1713 b,Super-Earth,2756
+Kepler-1714 b,Sub-Neptune,2757
+Kepler-1715 b,Sub-Neptune,2758
+Kepler-1716 b,Sub-Neptune,2759
+Kepler-1717 b,Sub-Neptune,2760
+Kepler-1718 b,Sub-Neptune,2761
+Kepler-1719 b,Sub-Neptune,2762
+Kepler-172 b,Sub-Neptune,2763
+Kepler-172 c,Sub-Neptune,2764
+Kepler-172 d,Sub-Neptune,2765
+Kepler-172 e,Sub-Neptune,2766
+Kepler-1720 b,Sub-Neptune,2767
+Kepler-1721 b,Sub-Neptune,2768
+Kepler-1722 b,Sub-Neptune,2769
+Kepler-1723 b,Sub-Neptune,2770
+Kepler-1724 b,Sub-Neptune,2771
+Kepler-1725 b,Sub-Neptune,2772
+Kepler-1726 b,Sub-Neptune,2773
+Kepler-1727 b,Sub-Neptune,2774
+Kepler-1728 b,Sub-Neptune,2775
+Kepler-1729 b,Sub-Neptune,2776
+Kepler-173 b,Super-Earth,2777
+Kepler-173 c,Sub-Neptune,2778
+Kepler-1730 b,Sub-Neptune,2779
+Kepler-1731 b,Sub-Neptune,2780
+Kepler-1732 b,Sub-Neptune,2781
+Kepler-1733 b,Sub-Neptune,2782
+Kepler-1734 b,Sub-Neptune,2783
+Kepler-1735 b,Terrestrial,2784
+Kepler-1736 b,Sub-Neptune,2785
+Kepler-1738 b,Sub-Neptune,2786
+Kepler-1739 b,Sub-Neptune,2787
+Kepler-174 b,Super-Earth,2788
+Kepler-174 c,Super-Earth,2789
+Kepler-174 d,Sub-Neptune,2790
+Kepler-1740 b,Sub-Neptune,2791
+Kepler-1741 b,Super-Earth,2792
+Kepler-1742 b,Sub-Neptune,2793
+Kepler-1743 b,Super-Earth,2794
+Kepler-1744 b,Sub-Neptune,2795
+Kepler-1745 b,Super-Earth,2796
+Kepler-1746 b,Gas Giant,2797
+Kepler-1747 b,Sub-Neptune,2798
+Kepler-1748 b,Sub-Neptune,2799
+Kepler-1749 b,Super-Earth,2800
+Kepler-175 b,Sub-Neptune,2801
+Kepler-175 c,Sub-Neptune,2802
+Kepler-1750 b,Gas Giant,2803
+Kepler-1751 b,Super-Earth,2804
+Kepler-1752 b,Sub-Neptune,2805
+Kepler-1753 b,Sub-Neptune,2806
+Kepler-1754 b,Sub-Neptune,2807
+Kepler-1755 b,Sub-Neptune,2808
+Kepler-1757 b,Sub-Neptune,2809
+Kepler-1758 b,Sub-Neptune,2810
+Kepler-1759 b,Terrestrial,2811
+Kepler-176 b,Super-Earth,2812
+Kepler-176 c,Sub-Neptune,2813
+Kepler-176 d,Sub-Neptune,2814
+Kepler-176 e,Super-Earth,2815
+Kepler-1761 b,Super-Earth,2816
+Kepler-1762 b,Sub-Neptune,2817
+Kepler-1763 b,Terrestrial,2818
+Kepler-1764 b,Sub-Neptune,2819
+Kepler-1765 b,Sub-Neptune,2820
+Kepler-1766 b,Sub-Neptune,2821
+Kepler-1767 b,Sub-Neptune,2822
+Kepler-1768 b,Sub-Neptune,2823
+Kepler-1769 b,Sub-Neptune,2824
+Kepler-177 b,Sub-Neptune,2825
+Kepler-177 c,Gas Giant,2826
+Kepler-1770 b,Sub-Neptune,2827
+Kepler-1771 b,Sub-Neptune,2828
+Kepler-1772 b,Sub-Neptune,2829
+Kepler-1773 b,Sub-Neptune,2830
+Kepler-1774 b,Sub-Neptune,2831
+Kepler-1775 b,Sub-Neptune,2832
+Kepler-1776 b,Sub-Neptune,2833
+Kepler-1777 b,Sub-Neptune,2834
+Kepler-1778 b,Sub-Neptune,2835
+Kepler-1779 b,Sub-Neptune,2836
+Kepler-178 b,Sub-Neptune,2837
+Kepler-178 c,Sub-Neptune,2838
+Kepler-178 d,Sub-Neptune,2839
+Kepler-1780 b,Sub-Neptune,2840
+Kepler-1781 b,Sub-Neptune,2841
+Kepler-1782 b,Sub-Neptune,2842
+Kepler-1783 b,Super-Earth,2843
+Kepler-1784 b,Sub-Neptune,2844
+Kepler-1785 b,Sub-Neptune,2845
+Kepler-1786 b,Sub-Neptune,2846
+Kepler-1787 b,Sub-Neptune,2847
+Kepler-1788 b,Sub-Neptune,2848
+Kepler-1789 b,Sub-Neptune,2849
+Kepler-179 b,Super-Earth,2850
+Kepler-179 c,Sub-Neptune,2851
+Kepler-1790 b,Sub-Neptune,2852
+Kepler-1791 b,Sub-Neptune,2853
+Kepler-1792 b,Sub-Neptune,2854
+Kepler-1793 b,Sub-Neptune,2855
+Kepler-1794 b,Super-Earth,2856
+Kepler-1796 b,Sub-Neptune,2857
+Kepler-1797 b,Sub-Neptune,2858
+Kepler-1798 b,Sub-Neptune,2859
+Kepler-1799 b,Sub-Neptune,2860
+Kepler-18 b,Sub-Neptune,2861
+Kepler-18 c,Sub-Neptune,2862
+Kepler-18 d,Gas Giant,2863
+Kepler-180 b,Super-Earth,2864
+Kepler-180 c,Sub-Neptune,2865
+Kepler-1800 b,Terrestrial,2866
+Kepler-1801 b,Sub-Neptune,2867
+Kepler-1801 c,Sub-Neptune,2868
+Kepler-1802 b,Super-Earth,2869
+Kepler-1802 c,Sub-Neptune,2870
+Kepler-1804 b,Super-Earth,2871
+Kepler-1805 b,Super-Earth,2872
+Kepler-1806 b,Sub-Neptune,2873
+Kepler-1807 b,Sub-Neptune,2874
+Kepler-1808 b,Sub-Neptune,2875
+Kepler-1809 b,Super-Earth,2876
+Kepler-181 b,Super-Earth,2877
+Kepler-181 c,Super-Earth,2878
+Kepler-1810 b,Sub-Neptune,2879
+Kepler-1811 b,Sub-Neptune,2880
+Kepler-1812 b,Sub-Neptune,2881
+Kepler-1814 b,Sub-Neptune,2882
+Kepler-1814 c,Super-Earth,2883
+Kepler-1815 b,Sub-Neptune,2884
+Kepler-1816 b,Super-Earth,2885
+Kepler-1817 b,Sub-Neptune,2886
+Kepler-1818 b,Super-Earth,2887
+Kepler-1819 b,Sub-Neptune,2888
+Kepler-182 b,Sub-Neptune,2889
+Kepler-182 c,Sub-Neptune,2890
+Kepler-1820 b,Sub-Neptune,2891
+Kepler-1821 b,Sub-Neptune,2892
+Kepler-1822 b,Sub-Neptune,2893
+Kepler-1823 b,Sub-Neptune,2894
+Kepler-1824 b,Sub-Neptune,2895
+Kepler-1825 b,Super-Earth,2896
+Kepler-1826 b,Super-Earth,2897
+Kepler-1827 b,Super-Earth,2898
+Kepler-1828 b,Sub-Neptune,2899
+Kepler-1829 b,Sub-Neptune,2900
+Kepler-183 b,Sub-Neptune,2901
+Kepler-183 c,Sub-Neptune,2902
+Kepler-1830 b,Sub-Neptune,2903
+Kepler-1831 b,Super-Earth,2904
+Kepler-1832 b,Terrestrial,2905
+Kepler-1833 b,Super-Earth,2906
+Kepler-1834 b,Super-Earth,2907
+Kepler-1834 c,Terrestrial,2908
+Kepler-1835 b,Sub-Neptune,2909
+Kepler-1836 b,Sub-Neptune,2910
+Kepler-1837 b,Sub-Neptune,2911
+Kepler-1838 b,Super-Earth,2912
+Kepler-1839 b,Super-Earth,2913
+Kepler-184 b,Sub-Neptune,2914
+Kepler-184 c,Super-Earth,2915
+Kepler-184 d,Sub-Neptune,2916
+Kepler-1840 b,Sub-Neptune,2917
+Kepler-1841 b,Super-Earth,2918
+Kepler-1842 b,Sub-Neptune,2919
+Kepler-1843 b,Sub-Neptune,2920
+Kepler-1844 b,Sub-Neptune,2921
+Kepler-1845 b,Sub-Neptune,2922
+Kepler-1846 b,Super-Earth,2923
+Kepler-1847 b,Sub-Neptune,2924
+Kepler-1848 b,Super-Earth,2925
+Kepler-1849 b,Sub-Neptune,2926
+Kepler-185 b,Terrestrial,2927
+Kepler-185 c,Sub-Neptune,2928
+Kepler-1850 b,Terrestrial,2929
+Kepler-1851 b,Sub-Neptune,2930
+Kepler-1852 b,Super-Earth,2931
+Kepler-1853 b,Super-Earth,2932
+Kepler-1854 b,Sub-Neptune,2933
+Kepler-1856 b,Super-Earth,2934
+Kepler-1857 b,Super-Earth,2935
+Kepler-1858 b,Sub-Neptune,2936
+Kepler-1859 b,Super-Earth,2937
+Kepler-1859 c,Super-Earth,2938
+Kepler-186 b,Terrestrial,2939
+Kepler-186 c,Super-Earth,2940
+Kepler-186 d,Super-Earth,2941
+Kepler-186 e,Super-Earth,2942
+Kepler-186 f,Terrestrial,2943
+Kepler-1860 b,Terrestrial,2944
+Kepler-1861 b,Sub-Neptune,2945
+Kepler-1862 b,Sub-Neptune,2946
+Kepler-1863 b,Sub-Neptune,2947
+Kepler-1864 b,Terrestrial,2948
+Kepler-1865 b,Super-Earth,2949
+Kepler-1866 b,Sub-Neptune,2950
+Kepler-1867 b,Terrestrial,2951
+Kepler-1868 b,Sub-Neptune,2952
+Kepler-1869 b,Terrestrial,2953
+Kepler-1869 c,Terrestrial,2954
+Kepler-187 b,Super-Earth,2955
+Kepler-187 c,Sub-Neptune,2956
+Kepler-1870 b,Sub-Neptune,2957
+Kepler-1871 b,Sub-Neptune,2958
+Kepler-1872 b,Sub-Neptune,2959
+Kepler-1873 b,Super-Earth,2960
+Kepler-1874 b,Sub-Neptune,2961
+Kepler-1875 b,Sub-Neptune,2962
+Kepler-1876 b,Terrestrial,2963
+Kepler-1877 b,Terrestrial,2964
+Kepler-1878 b,Sub-Neptune,2965
+Kepler-1879 b,Sub-Neptune,2966
+Kepler-188 b,Super-Earth,2967
+Kepler-188 c,Sub-Neptune,2968
+Kepler-1880 b,Sub-Neptune,2969
+Kepler-1881 b,Sub-Neptune,2970
+Kepler-1882 b,Super-Earth,2971
+Kepler-1883 b,Sub-Neptune,2972
+Kepler-1884 b,Super-Earth,2973
+Kepler-1885 b,Super-Earth,2974
+Kepler-1886 b,Sub-Neptune,2975
+Kepler-1887 b,Sub-Neptune,2976
+Kepler-1888 b,Super-Earth,2977
+Kepler-1889 b,Sub-Neptune,2978
+Kepler-189 b,Terrestrial,2979
+Kepler-189 c,Sub-Neptune,2980
+Kepler-1890 b,Terrestrial,2981
+Kepler-1891 b,Super-Earth,2982
+Kepler-1892 b,Super-Earth,2983
+Kepler-1893 b,Super-Earth,2984
+Kepler-1894 b,Terrestrial,2985
+Kepler-1894 c,Terrestrial,2986
+Kepler-1895 b,Sub-Neptune,2987
+Kepler-1896 b,Sub-Neptune,2988
+Kepler-1897 b,Sub-Neptune,2989
+Kepler-1898 b,Terrestrial,2990
+Kepler-1899 b,Super-Earth,2991
+Kepler-19 b,Sub-Neptune,2992
+Kepler-19 c,Sub-Neptune,2993
+Kepler-190 b,Super-Earth,2994
+Kepler-190 c,Super-Earth,2995
+Kepler-1900 b,Super-Earth,2996
+Kepler-1901 b,Super-Earth,2997
+Kepler-1902 b,Terrestrial,2998
+Kepler-1903 b,Sub-Neptune,2999
+Kepler-1904 b,Super-Earth,3000
+Kepler-1905 b,Super-Earth,3001
+Kepler-1906 b,Sub-Neptune,3002
+Kepler-1907 b,Terrestrial,3003
+Kepler-1907 c,Terrestrial,3004
+Kepler-1909 b,Terrestrial,3005
+Kepler-191 b,Super-Earth,3006
+Kepler-191 c,Super-Earth,3007
+Kepler-191 d,Sub-Neptune,3008
+Kepler-1911 b,Terrestrial,3009
+Kepler-1912 b,Super-Earth,3010
+Kepler-1913 b,Super-Earth,3011
+Kepler-1914 b,Sub-Neptune,3012
+Kepler-1915 b,Sub-Neptune,3013
+Kepler-1916 b,Sub-Neptune,3014
+Kepler-1917 b,Super-Earth,3015
+Kepler-1918 b,Sub-Neptune,3016
+Kepler-1919 b,Sub-Neptune,3017
+Kepler-192 b,Sub-Neptune,3018
+Kepler-192 c,Sub-Neptune,3019
+Kepler-192 d,Terrestrial,3020
+Kepler-1920 b,Sub-Neptune,3021
+Kepler-1921 b,Sub-Neptune,3022
+Kepler-1921 c,Super-Earth,3023
+Kepler-1922 b,Sub-Neptune,3024
+Kepler-1923 b,Super-Earth,3025
+Kepler-1924 b,Sub-Neptune,3026
+Kepler-1925 b,Sub-Neptune,3027
+Kepler-1926 b,Sub-Neptune,3028
+Kepler-1927 b,Sub-Neptune,3029
+Kepler-1928 b,Super-Earth,3030
+Kepler-1929 b,Sub-Neptune,3031
+Kepler-193 b,Sub-Neptune,3032
+Kepler-193 c,Sub-Neptune,3033
+Kepler-1930 b,Super-Earth,3034
+Kepler-1931 b,Sub-Neptune,3035
+Kepler-1932 b,Super-Earth,3036
+Kepler-1933 b,Terrestrial,3037
+Kepler-1934 b,Terrestrial,3038
+Kepler-1935 b,Sub-Neptune,3039
+Kepler-1936 b,Sub-Neptune,3040
+Kepler-1937 b,Sub-Neptune,3041
+Kepler-1938 b,Super-Earth,3042
+Kepler-1939 b,Terrestrial,3043
+Kepler-194 b,Super-Earth,3044
+Kepler-194 c,Sub-Neptune,3045
+Kepler-194 d,Sub-Neptune,3046
+Kepler-1940 b,Super-Earth,3047
+Kepler-1941 b,Sub-Neptune,3048
+Kepler-1942 b,Sub-Neptune,3049
+Kepler-1943 b,Super-Earth,3050
+Kepler-1944 b,Sub-Neptune,3051
+Kepler-1946 b,Sub-Neptune,3052
+Kepler-1947 b,Terrestrial,3053
+Kepler-1948 b,Terrestrial,3054
+Kepler-1949 b,Sub-Neptune,3055
+Kepler-195 b,Sub-Neptune,3056
+Kepler-195 c,Super-Earth,3057
+Kepler-1950 b,Super-Earth,3058
+Kepler-1951 b,Sub-Neptune,3059
+Kepler-1952 b,Terrestrial,3060
+Kepler-1953 b,Super-Earth,3061
+Kepler-1954 b,Super-Earth,3062
+Kepler-1955 b,Terrestrial,3063
+Kepler-1956 b,Terrestrial,3064
+Kepler-1957 b,Terrestrial,3065
+Kepler-1958 b,Sub-Neptune,3066
+Kepler-1959 b,Terrestrial,3067
+Kepler-196 b,Super-Earth,3068
+Kepler-196 c,Sub-Neptune,3069
+Kepler-196 d,Sub-Neptune,3070
+Kepler-1960 b,Super-Earth,3071
+Kepler-1961 b,Super-Earth,3072
+Kepler-1962 b,Terrestrial,3073
+Kepler-1963 b,Terrestrial,3074
+Kepler-1965 b,Super-Earth,3075
+Kepler-1966 b,Terrestrial,3076
+Kepler-1967 b,Terrestrial,3077
+Kepler-1968 b,Super-Earth,3078
+Kepler-1969 b,Super-Earth,3079
+Kepler-197 b,Terrestrial,3080
+Kepler-197 c,Terrestrial,3081
+Kepler-197 d,Terrestrial,3082
+Kepler-197 e,Terrestrial,3083
+Kepler-1972 b,Terrestrial,3084
+Kepler-1972 c,Terrestrial,3085
+Kepler-1977 b,Super-Earth,3086
+Kepler-1978 b,Sub-Neptune,3087
+Kepler-198 b,Sub-Neptune,3088
+Kepler-198 c,Sub-Neptune,3089
+Kepler-198 d,Super-Earth,3090
+Kepler-1980 b,Sub-Neptune,3091
+Kepler-1981 b,Gas Giant,3092
+Kepler-1982 b,Terrestrial,3093
+Kepler-1983 b,Sub-Neptune,3094
+Kepler-1986 b,Super-Earth,3095
+Kepler-1987 b,Terrestrial,3096
+Kepler-1987 c,Super-Earth,3097
+Kepler-1987 d,Sub-Neptune,3098
+Kepler-1987 e,Super-Earth,3099
+Kepler-1988 b,Super-Earth,3100
+Kepler-1989 b,Sub-Neptune,3101
+Kepler-199 b,Sub-Neptune,3102
+Kepler-199 c,Sub-Neptune,3103
+Kepler-1990 b,Sub-Neptune,3104
+Kepler-1990 c,Terrestrial,3105
+Kepler-1991 b,Super-Earth,3106
+Kepler-1991 c,Sub-Neptune,3107
+Kepler-1992 b,Terrestrial,3108
+Kepler-1993 b,Sub-Neptune,3109
+Kepler-1994 b,Terrestrial,3110
+Kepler-1995 b,Sub-Neptune,3111
+Kepler-1996 b,Sub-Neptune,3112
+Kepler-1996 c,Sub-Neptune,3113
+Kepler-1997 b,Sub-Neptune,3114
+Kepler-1998 b,Terrestrial,3115
+Kepler-1999 b,Sub-Neptune,3116
+Kepler-20 b,Super-Earth,3117
+Kepler-20 c,Sub-Neptune,3118
+Kepler-20 d,Sub-Neptune,3119
+Kepler-20 e,Terrestrial,3120
+Kepler-20 f,Terrestrial,3121
+Kepler-20 g,Sub-Neptune,3122
+Kepler-200 b,Sub-Neptune,3123
+Kepler-200 c,Super-Earth,3124
+Kepler-2000 b,Sub-Neptune,3125
+Kepler-2000 c,Super-Earth,3126
+Kepler-2001 b,Terrestrial,3127
+Kepler-2001 c,Super-Earth,3128
+Kepler-201 b,Sub-Neptune,3129
+Kepler-201 c,Sub-Neptune,3130
+Kepler-202 b,Super-Earth,3131
+Kepler-202 c,Super-Earth,3132
+Kepler-203 b,Sub-Neptune,3133
+Kepler-203 c,Sub-Neptune,3134
+Kepler-203 d,Super-Earth,3135
+Kepler-204 b,Sub-Neptune,3136
+Kepler-204 c,Super-Earth,3137
+Kepler-205 b,Super-Earth,3138
+Kepler-205 c,Super-Earth,3139
+Kepler-206 b,Terrestrial,3140
+Kepler-206 c,Super-Earth,3141
+Kepler-206 d,Terrestrial,3142
+Kepler-207 b,Super-Earth,3143
+Kepler-207 c,Super-Earth,3144
+Kepler-207 d,Sub-Neptune,3145
+Kepler-208 b,Super-Earth,3146
+Kepler-208 c,Super-Earth,3147
+Kepler-208 d,Terrestrial,3148
+Kepler-208 e,Super-Earth,3149
+Kepler-209 b,Sub-Neptune,3150
+Kepler-209 c,Sub-Neptune,3151
+Kepler-21 b,Super-Earth,3152
+Kepler-210 b,Sub-Neptune,3153
+Kepler-210 c,Sub-Neptune,3154
+Kepler-211 b,Super-Earth,3155
+Kepler-211 c,Super-Earth,3156
+Kepler-212 b,Terrestrial,3157
+Kepler-212 c,Sub-Neptune,3158
+Kepler-213 b,Super-Earth,3159
+Kepler-213 c,Sub-Neptune,3160
+Kepler-214 b,Sub-Neptune,3161
+Kepler-214 c,Sub-Neptune,3162
+Kepler-215 b,Super-Earth,3163
+Kepler-215 c,Super-Earth,3164
+Kepler-215 d,Sub-Neptune,3165
+Kepler-215 e,Super-Earth,3166
+Kepler-216 b,Sub-Neptune,3167
+Kepler-216 c,Sub-Neptune,3168
+Kepler-217 b,Sub-Neptune,3169
+Kepler-217 c,Super-Earth,3170
+Kepler-217 d,Super-Earth,3171
+Kepler-218 b,Super-Earth,3172
+Kepler-218 c,Sub-Neptune,3173
+Kepler-218 d,Sub-Neptune,3174
+Kepler-219 b,Sub-Neptune,3175
+Kepler-219 c,Sub-Neptune,3176
+Kepler-219 d,Sub-Neptune,3177
+Kepler-22 b,Sub-Neptune,3178
+Kepler-220 b,Terrestrial,3179
+Kepler-220 c,Super-Earth,3180
+Kepler-220 d,Terrestrial,3181
+Kepler-220 e,Super-Earth,3182
+Kepler-221 b,Super-Earth,3183
+Kepler-221 c,Sub-Neptune,3184
+Kepler-221 d,Sub-Neptune,3185
+Kepler-221 e,Sub-Neptune,3186
+Kepler-222 b,Sub-Neptune,3187
+Kepler-222 c,Sub-Neptune,3188
+Kepler-222 d,Sub-Neptune,3189
+Kepler-223 b,Sub-Neptune,3190
+Kepler-223 c,Sub-Neptune,3191
+Kepler-223 d,Sub-Neptune,3192
+Kepler-223 e,Sub-Neptune,3193
+Kepler-224 b,Super-Earth,3194
+Kepler-224 c,Sub-Neptune,3195
+Kepler-224 d,Sub-Neptune,3196
+Kepler-224 e,Super-Earth,3197
+Kepler-225 b,Terrestrial,3198
+Kepler-225 c,Super-Earth,3199
+Kepler-226 b,Super-Earth,3200
+Kepler-226 c,Sub-Neptune,3201
+Kepler-226 d,Terrestrial,3202
+Kepler-227 b,Sub-Neptune,3203
+Kepler-227 c,Sub-Neptune,3204
+Kepler-228 b,Super-Earth,3205
+Kepler-228 c,Sub-Neptune,3206
+Kepler-228 d,Sub-Neptune,3207
+Kepler-229 b,Sub-Neptune,3208
+Kepler-229 c,Sub-Neptune,3209
+Kepler-229 d,Sub-Neptune,3210
+Kepler-23 b,Super-Earth,3211
+Kepler-23 c,Sub-Neptune,3212
+Kepler-23 d,Sub-Neptune,3213
+Kepler-230 b,Sub-Neptune,3214
+Kepler-230 c,Sub-Neptune,3215
+Kepler-231 b,Super-Earth,3216
+Kepler-231 c,Super-Earth,3217
+Kepler-232 b,Sub-Neptune,3218
+Kepler-232 c,Sub-Neptune,3219
+Kepler-233 b,Sub-Neptune,3220
+Kepler-233 c,Sub-Neptune,3221
+Kepler-234 b,Sub-Neptune,3222
+Kepler-234 c,Sub-Neptune,3223
+Kepler-235 b,Sub-Neptune,3224
+Kepler-235 c,Super-Earth,3225
+Kepler-235 d,Sub-Neptune,3226
+Kepler-235 e,Sub-Neptune,3227
+Kepler-236 b,Super-Earth,3228
+Kepler-236 c,Sub-Neptune,3229
+Kepler-237 b,Super-Earth,3230
+Kepler-237 c,Sub-Neptune,3231
+Kepler-238 b,Super-Earth,3232
+Kepler-238 c,Sub-Neptune,3233
+Kepler-238 d,Sub-Neptune,3234
+Kepler-238 e,Sub-Neptune,3235
+Kepler-238 f,Sub-Neptune,3236
+Kepler-239 b,Sub-Neptune,3237
+Kepler-239 c,Sub-Neptune,3238
+Kepler-24 b,Sub-Neptune,3239
+Kepler-24 c,Sub-Neptune,3240
+Kepler-24 d,Super-Earth,3241
+Kepler-24 e,Sub-Neptune,3242
+Kepler-240 b,Super-Earth,3243
+Kepler-240 c,Sub-Neptune,3244
+Kepler-241 b,Sub-Neptune,3245
+Kepler-241 c,Sub-Neptune,3246
+Kepler-242 b,Sub-Neptune,3247
+Kepler-242 c,Sub-Neptune,3248
+Kepler-243 b,Sub-Neptune,3249
+Kepler-243 c,Super-Earth,3250
+Kepler-244 b,Sub-Neptune,3251
+Kepler-244 c,Sub-Neptune,3252
+Kepler-244 d,Sub-Neptune,3253
+Kepler-245 b,Sub-Neptune,3254
+Kepler-245 c,Sub-Neptune,3255
+Kepler-245 d,Sub-Neptune,3256
+Kepler-245 e,Super-Earth,3257
+Kepler-246 b,Sub-Neptune,3258
+Kepler-246 c,Super-Earth,3259
+Kepler-247 b,Super-Earth,3260
+Kepler-247 c,Sub-Neptune,3261
+Kepler-247 d,Sub-Neptune,3262
+Kepler-248 b,Sub-Neptune,3263
+Kepler-248 c,Sub-Neptune,3264
+Kepler-249 b,Terrestrial,3265
+Kepler-249 c,Super-Earth,3266
+Kepler-249 d,Super-Earth,3267
+Kepler-25 b,Sub-Neptune,3268
+Kepler-25 c,Sub-Neptune,3269
+Kepler-25 d,Gas Giant,3270
+Kepler-250 b,Terrestrial,3271
+Kepler-250 c,Sub-Neptune,3272
+Kepler-250 d,Sub-Neptune,3273
+Kepler-251 b,Super-Earth,3274
+Kepler-251 c,Sub-Neptune,3275
+Kepler-251 d,Sub-Neptune,3276
+Kepler-251 e,Sub-Neptune,3277
+Kepler-252 b,Terrestrial,3278
+Kepler-252 c,Sub-Neptune,3279
+Kepler-253 b,Super-Earth,3280
+Kepler-253 c,Sub-Neptune,3281
+Kepler-253 d,Sub-Neptune,3282
+Kepler-254 b,Sub-Neptune,3283
+Kepler-254 c,Sub-Neptune,3284
+Kepler-254 d,Sub-Neptune,3285
+Kepler-255 b,Super-Earth,3286
+Kepler-255 c,Sub-Neptune,3287
+Kepler-255 d,Super-Earth,3288
+Kepler-256 b,Super-Earth,3289
+Kepler-256 c,Sub-Neptune,3290
+Kepler-256 d,Sub-Neptune,3291
+Kepler-256 e,Sub-Neptune,3292
+Kepler-257 b,Sub-Neptune,3293
+Kepler-257 c,Sub-Neptune,3294
+Kepler-257 d,Sub-Neptune,3295
+Kepler-258 b,Sub-Neptune,3296
+Kepler-258 c,Sub-Neptune,3297
+Kepler-259 b,Sub-Neptune,3298
+Kepler-259 c,Sub-Neptune,3299
+Kepler-26 b,Sub-Neptune,3300
+Kepler-26 c,Sub-Neptune,3301
+Kepler-26 d,Terrestrial,3302
+Kepler-26 e,Sub-Neptune,3303
+Kepler-260 b,Sub-Neptune,3304
+Kepler-260 c,Super-Earth,3305
+Kepler-261 b,Sub-Neptune,3306
+Kepler-261 c,Sub-Neptune,3307
+Kepler-262 b,Super-Earth,3308
+Kepler-262 c,Super-Earth,3309
+Kepler-263 b,Sub-Neptune,3310
+Kepler-263 c,Sub-Neptune,3311
+Kepler-264 b,Sub-Neptune,3312
+Kepler-264 c,Sub-Neptune,3313
+Kepler-265 b,Super-Earth,3314
+Kepler-265 c,Sub-Neptune,3315
+Kepler-265 d,Sub-Neptune,3316
+Kepler-265 e,Sub-Neptune,3317
+Kepler-266 b,Sub-Neptune,3318
+Kepler-266 c,Sub-Neptune,3319
+Kepler-267 b,Super-Earth,3320
+Kepler-267 c,Sub-Neptune,3321
+Kepler-267 d,Sub-Neptune,3322
+Kepler-268 b,Sub-Neptune,3323
+Kepler-268 c,Sub-Neptune,3324
+Kepler-269 b,Sub-Neptune,3325
+Kepler-269 c,Super-Earth,3326
+Kepler-27 d,Sub-Neptune,3327
+Kepler-270 b,Sub-Neptune,3328
+Kepler-270 c,Super-Earth,3329
+Kepler-271 b,Terrestrial,3330
+Kepler-271 c,Terrestrial,3331
+Kepler-271 d,Terrestrial,3332
+Kepler-272 b,Super-Earth,3333
+Kepler-272 c,Super-Earth,3334
+Kepler-272 d,Sub-Neptune,3335
+Kepler-273 b,Super-Earth,3336
+Kepler-273 c,Super-Earth,3337
+Kepler-274 b,Super-Earth,3338
+Kepler-274 c,Super-Earth,3339
+Kepler-275 b,Sub-Neptune,3340
+Kepler-275 c,Sub-Neptune,3341
+Kepler-275 d,Sub-Neptune,3342
+Kepler-276 b,Sub-Neptune,3343
+Kepler-276 c,Sub-Neptune,3344
+Kepler-276 d,Sub-Neptune,3345
+Kepler-277 b,Sub-Neptune,3346
+Kepler-277 c,Sub-Neptune,3347
+Kepler-278 b,Sub-Neptune,3348
+Kepler-278 c,Sub-Neptune,3349
+Kepler-279 b,Sub-Neptune,3350
+Kepler-279 c,Sub-Neptune,3351
+Kepler-279 d,Sub-Neptune,3352
+Kepler-279 e,Sub-Neptune,3353
+Kepler-28 b,Super-Earth,3354
+Kepler-28 c,Super-Earth,3355
+Kepler-280 b,Super-Earth,3356
+Kepler-280 c,Sub-Neptune,3357
+Kepler-281 b,Sub-Neptune,3358
+Kepler-281 c,Sub-Neptune,3359
+Kepler-281 d,Sub-Neptune,3360
+Kepler-282 b,Terrestrial,3361
+Kepler-282 c,Terrestrial,3362
+Kepler-282 d,Sub-Neptune,3363
+Kepler-282 e,Sub-Neptune,3364
+Kepler-283 b,Sub-Neptune,3365
+Kepler-283 c,Super-Earth,3366
+Kepler-284 b,Sub-Neptune,3367
+Kepler-284 c,Sub-Neptune,3368
+Kepler-285 b,Super-Earth,3369
+Kepler-285 c,Terrestrial,3370
+Kepler-286 b,Terrestrial,3371
+Kepler-286 c,Super-Earth,3372
+Kepler-286 d,Super-Earth,3373
+Kepler-286 e,Super-Earth,3374
+Kepler-287 b,Sub-Neptune,3375
+Kepler-287 c,Sub-Neptune,3376
+Kepler-288 b,Super-Earth,3377
+Kepler-288 c,Sub-Neptune,3378
+Kepler-288 d,Sub-Neptune,3379
+Kepler-289 b,Sub-Neptune,3380
+Kepler-289 c,Gas Giant,3381
+Kepler-289 d,Sub-Neptune,3382
+Kepler-289 e,Sub-Neptune,3383
+Kepler-29 b,Sub-Neptune,3384
+Kepler-29 c,Sub-Neptune,3385
+Kepler-290 b,Sub-Neptune,3386
+Kepler-290 c,Sub-Neptune,3387
+Kepler-290 d,Terrestrial,3388
+Kepler-291 b,Sub-Neptune,3389
+Kepler-291 c,Super-Earth,3390
+Kepler-292 b,Super-Earth,3391
+Kepler-292 c,Super-Earth,3392
+Kepler-292 d,Sub-Neptune,3393
+Kepler-292 e,Sub-Neptune,3394
+Kepler-292 f,Sub-Neptune,3395
+Kepler-293 b,Sub-Neptune,3396
+Kepler-293 c,Sub-Neptune,3397
+Kepler-294 b,Super-Earth,3398
+Kepler-294 c,Sub-Neptune,3399
+Kepler-295 b,Terrestrial,3400
+Kepler-295 c,Terrestrial,3401
+Kepler-295 d,Super-Earth,3402
+Kepler-296 b,Super-Earth,3403
+Kepler-296 c,Sub-Neptune,3404
+Kepler-296 d,Sub-Neptune,3405
+Kepler-296 e,Super-Earth,3406
+Kepler-296 f,Super-Earth,3407
+Kepler-297 b,Sub-Neptune,3408
+Kepler-297 c,Gas Giant,3409
+Kepler-298 b,Super-Earth,3410
+Kepler-298 c,Super-Earth,3411
+Kepler-298 d,Sub-Neptune,3412
+Kepler-299 b,Super-Earth,3413
+Kepler-299 c,Sub-Neptune,3414
+Kepler-299 d,Super-Earth,3415
+Kepler-299 e,Super-Earth,3416
+Kepler-30 b,Sub-Neptune,3417
+Kepler-30 c,Gas Giant,3418
+Kepler-30 d,Gas Giant,3419
+Kepler-300 b,Super-Earth,3420
+Kepler-300 c,Sub-Neptune,3421
+Kepler-301 b,Super-Earth,3422
+Kepler-301 c,Super-Earth,3423
+Kepler-301 d,Super-Earth,3424
+Kepler-302 b,Sub-Neptune,3425
+Kepler-303 b,Terrestrial,3426
+Kepler-303 c,Terrestrial,3427
+Kepler-304 b,Sub-Neptune,3428
+Kepler-304 c,Sub-Neptune,3429
+Kepler-304 d,Sub-Neptune,3430
+Kepler-304 e,Terrestrial,3431
+Kepler-305 b,Sub-Neptune,3432
+Kepler-305 c,Sub-Neptune,3433
+Kepler-305 d,Sub-Neptune,3434
+Kepler-305 e,Super-Earth,3435
+Kepler-306 b,Super-Earth,3436
+Kepler-306 c,Sub-Neptune,3437
+Kepler-306 d,Sub-Neptune,3438
+Kepler-306 e,Sub-Neptune,3439
+Kepler-307 b,Sub-Neptune,3440
+Kepler-307 c,Sub-Neptune,3441
+Kepler-308 b,Sub-Neptune,3442
+Kepler-308 c,Sub-Neptune,3443
+Kepler-309 b,Super-Earth,3444
+Kepler-309 c,Sub-Neptune,3445
+Kepler-31 b,Sub-Neptune,3446
+Kepler-31 c,Sub-Neptune,3447
+Kepler-31 d,Sub-Neptune,3448
+Kepler-310 b,Terrestrial,3449
+Kepler-310 c,Sub-Neptune,3450
+Kepler-310 d,Sub-Neptune,3451
+Kepler-311 b,Super-Earth,3452
+Kepler-311 c,Super-Earth,3453
+Kepler-311 d,Sub-Neptune,3454
+Kepler-312 b,Super-Earth,3455
+Kepler-312 c,Sub-Neptune,3456
+Kepler-313 b,Sub-Neptune,3457
+Kepler-313 c,Sub-Neptune,3458
+Kepler-314 b,Terrestrial,3459
+Kepler-314 c,Sub-Neptune,3460
+Kepler-315 b,Sub-Neptune,3461
+Kepler-315 c,Sub-Neptune,3462
+Kepler-316 b,Terrestrial,3463
+Kepler-316 c,Terrestrial,3464
+Kepler-317 b,Sub-Neptune,3465
+Kepler-317 c,Super-Earth,3466
+Kepler-318 b,Sub-Neptune,3467
+Kepler-318 c,Sub-Neptune,3468
+Kepler-319 b,Super-Earth,3469
+Kepler-319 c,Sub-Neptune,3470
+Kepler-319 d,Sub-Neptune,3471
+Kepler-32 b,Sub-Neptune,3472
+Kepler-32 c,Sub-Neptune,3473
+Kepler-32 d,Sub-Neptune,3474
+Kepler-32 e,Super-Earth,3475
+Kepler-32 f,Terrestrial,3476
+Kepler-320 b,Terrestrial,3477
+Kepler-320 c,Super-Earth,3478
+Kepler-321 b,Super-Earth,3479
+Kepler-321 c,Sub-Neptune,3480
+Kepler-322 b,Terrestrial,3481
+Kepler-322 c,Super-Earth,3482
+Kepler-323 b,Super-Earth,3483
+Kepler-323 c,Super-Earth,3484
+Kepler-324 b,Terrestrial,3485
+Kepler-324 c,Sub-Neptune,3486
+Kepler-324 e,Sub-Neptune,3487
+Kepler-325 b,Sub-Neptune,3488
+Kepler-325 c,Sub-Neptune,3489
+Kepler-325 d,Sub-Neptune,3490
+Kepler-326 b,Super-Earth,3491
+Kepler-326 c,Super-Earth,3492
+Kepler-326 d,Terrestrial,3493
+Kepler-327 b,Terrestrial,3494
+Kepler-327 c,Terrestrial,3495
+Kepler-327 d,Super-Earth,3496
+Kepler-328 b,Sub-Neptune,3497
+Kepler-328 c,Sub-Neptune,3498
+Kepler-329 b,Super-Earth,3499
+Kepler-329 c,Super-Earth,3500
+Kepler-33 b,Super-Earth,3501
+Kepler-33 c,Sub-Neptune,3502
+Kepler-33 d,Sub-Neptune,3503
+Kepler-33 e,Sub-Neptune,3504
+Kepler-33 f,Sub-Neptune,3505
+Kepler-330 b,Super-Earth,3506
+Kepler-330 c,Super-Earth,3507
+Kepler-331 b,Super-Earth,3508
+Kepler-331 c,Super-Earth,3509
+Kepler-331 d,Super-Earth,3510
+Kepler-332 b,Terrestrial,3511
+Kepler-332 c,Terrestrial,3512
+Kepler-332 d,Terrestrial,3513
+Kepler-333 b,Super-Earth,3514
+Kepler-333 c,Terrestrial,3515
+Kepler-334 b,Terrestrial,3516
+Kepler-334 c,Super-Earth,3517
+Kepler-334 d,Super-Earth,3518
+Kepler-335 b,Sub-Neptune,3519
+Kepler-335 c,Sub-Neptune,3520
+Kepler-336 b,Terrestrial,3521
+Kepler-336 c,Sub-Neptune,3522
+Kepler-336 d,Sub-Neptune,3523
+Kepler-337 b,Super-Earth,3524
+Kepler-337 c,Sub-Neptune,3525
+Kepler-338 b,Sub-Neptune,3526
+Kepler-338 c,Sub-Neptune,3527
+Kepler-338 d,Sub-Neptune,3528
+Kepler-338 e,Super-Earth,3529
+Kepler-339 b,Super-Earth,3530
+Kepler-339 c,Terrestrial,3531
+Kepler-339 d,Terrestrial,3532
+Kepler-34 b,Gas Giant,3533
+Kepler-340 b,Sub-Neptune,3534
+Kepler-340 c,Sub-Neptune,3535
+Kepler-341 b,Terrestrial,3536
+Kepler-341 c,Super-Earth,3537
+Kepler-341 d,Super-Earth,3538
+Kepler-341 e,Super-Earth,3539
+Kepler-342 b,Sub-Neptune,3540
+Kepler-342 c,Super-Earth,3541
+Kepler-342 d,Sub-Neptune,3542
+Kepler-342 e,Terrestrial,3543
+Kepler-343 b,Sub-Neptune,3544
+Kepler-343 c,Sub-Neptune,3545
+Kepler-344 b,Sub-Neptune,3546
+Kepler-344 c,Sub-Neptune,3547
+Kepler-345 b,Terrestrial,3548
+Kepler-345 c,Terrestrial,3549
+Kepler-346 b,Sub-Neptune,3550
+Kepler-346 c,Sub-Neptune,3551
+Kepler-347 b,Super-Earth,3552
+Kepler-347 c,Super-Earth,3553
+Kepler-347 d,Sub-Neptune,3554
+Kepler-348 b,Super-Earth,3555
+Kepler-348 c,Super-Earth,3556
+Kepler-349 b,Super-Earth,3557
+Kepler-349 c,Super-Earth,3558
+Kepler-35 b,Gas Giant,3559
+Kepler-350 b,Super-Earth,3560
+Kepler-350 c,Sub-Neptune,3561
+Kepler-350 d,Sub-Neptune,3562
+Kepler-351 b,Sub-Neptune,3563
+Kepler-351 c,Sub-Neptune,3564
+Kepler-351 d,Sub-Neptune,3565
+Kepler-352 b,Terrestrial,3566
+Kepler-352 c,Terrestrial,3567
+Kepler-352 d,Terrestrial,3568
+Kepler-353 b,Terrestrial,3569
+Kepler-353 c,Super-Earth,3570
+Kepler-354 b,Super-Earth,3571
+Kepler-354 c,Super-Earth,3572
+Kepler-354 d,Terrestrial,3573
+Kepler-355 b,Super-Earth,3574
+Kepler-355 c,Sub-Neptune,3575
+Kepler-356 b,Super-Earth,3576
+Kepler-356 c,Super-Earth,3577
+Kepler-357 b,Super-Earth,3578
+Kepler-357 c,Sub-Neptune,3579
+Kepler-357 d,Sub-Neptune,3580
+Kepler-358 b,Sub-Neptune,3581
+Kepler-358 c,Sub-Neptune,3582
+Kepler-359 b,Sub-Neptune,3583
+Kepler-359 c,Sub-Neptune,3584
+Kepler-359 d,Sub-Neptune,3585
+Kepler-36 b,Super-Earth,3586
+Kepler-36 c,Sub-Neptune,3587
+Kepler-360 b,Super-Earth,3588
+Kepler-360 c,Sub-Neptune,3589
+Kepler-361 b,Super-Earth,3590
+Kepler-361 c,Sub-Neptune,3591
+Kepler-362 b,Terrestrial,3592
+Kepler-362 c,Super-Earth,3593
+Kepler-363 b,Terrestrial,3594
+Kepler-363 c,Super-Earth,3595
+Kepler-363 d,Sub-Neptune,3596
+Kepler-364 b,Super-Earth,3597
+Kepler-364 c,Sub-Neptune,3598
+Kepler-365 b,Sub-Neptune,3599
+Kepler-365 c,Super-Earth,3600
+Kepler-366 b,Super-Earth,3601
+Kepler-366 c,Super-Earth,3602
+Kepler-367 b,Super-Earth,3603
+Kepler-367 c,Terrestrial,3604
+Kepler-368 b,Sub-Neptune,3605
+Kepler-368 c,Sub-Neptune,3606
+Kepler-369 b,Terrestrial,3607
+Kepler-369 c,Super-Earth,3608
+Kepler-37 b,Terrestrial,3609
+Kepler-37 c,Terrestrial,3610
+Kepler-37 d,Sub-Neptune,3611
+Kepler-37 e,Terrestrial,3612
+Kepler-370 b,Super-Earth,3613
+Kepler-370 c,Super-Earth,3614
+Kepler-371 b,Super-Earth,3615
+Kepler-371 c,Super-Earth,3616
+Kepler-372 b,Super-Earth,3617
+Kepler-372 c,Sub-Neptune,3618
+Kepler-372 d,Super-Earth,3619
+Kepler-373 b,Super-Earth,3620
+Kepler-373 c,Terrestrial,3621
+Kepler-374 b,Terrestrial,3622
+Kepler-374 c,Terrestrial,3623
+Kepler-374 d,Super-Earth,3624
+Kepler-375 b,Super-Earth,3625
+Kepler-375 c,Sub-Neptune,3626
+Kepler-376 b,Terrestrial,3627
+Kepler-376 c,Super-Earth,3628
+Kepler-377 b,Super-Earth,3629
+Kepler-377 c,Sub-Neptune,3630
+Kepler-378 b,Terrestrial,3631
+Kepler-378 c,Terrestrial,3632
+Kepler-379 b,Super-Earth,3633
+Kepler-379 c,Sub-Neptune,3634
+Kepler-380 b,Terrestrial,3635
+Kepler-380 c,Super-Earth,3636
+Kepler-381 b,Terrestrial,3637
+Kepler-381 c,Terrestrial,3638
+Kepler-381 d,Terrestrial,3639
+Kepler-382 b,Super-Earth,3640
+Kepler-382 c,Super-Earth,3641
+Kepler-383 b,Super-Earth,3642
+Kepler-383 c,Terrestrial,3643
+Kepler-384 b,Terrestrial,3644
+Kepler-384 c,Terrestrial,3645
+Kepler-385 b,Sub-Neptune,3646
+Kepler-385 c,Sub-Neptune,3647
+Kepler-385 d,Sub-Neptune,3648
+Kepler-386 b,Super-Earth,3649
+Kepler-386 c,Super-Earth,3650
+Kepler-387 b,Terrestrial,3651
+Kepler-387 c,Terrestrial,3652
+Kepler-388 b,Terrestrial,3653
+Kepler-388 c,Terrestrial,3654
+Kepler-389 b,Super-Earth,3655
+Kepler-389 c,Super-Earth,3656
+Kepler-39 b,Gas Giant,3657
+Kepler-390 b,Terrestrial,3658
+Kepler-390 c,Terrestrial,3659
+Kepler-391 b,Sub-Neptune,3660
+Kepler-391 c,Sub-Neptune,3661
+Kepler-392 b,Terrestrial,3662
+Kepler-392 c,Terrestrial,3663
+Kepler-393 b,Super-Earth,3664
+Kepler-393 c,Super-Earth,3665
+Kepler-394 b,Super-Earth,3666
+Kepler-394 c,Super-Earth,3667
+Kepler-394 d,Super-Earth,3668
+Kepler-395 b,Terrestrial,3669
+Kepler-395 c,Super-Earth,3670
+Kepler-396 b,Sub-Neptune,3671
+Kepler-396 c,Sub-Neptune,3672
+Kepler-397 b,Sub-Neptune,3673
+Kepler-397 c,Gas Giant,3674
+Kepler-398 b,Terrestrial,3675
+Kepler-398 c,Terrestrial,3676
+Kepler-398 d,Terrestrial,3677
+Kepler-399 b,Terrestrial,3678
+Kepler-399 c,Super-Earth,3679
+Kepler-399 d,Super-Earth,3680
+Kepler-4 b,Sub-Neptune,3681
+Kepler-40 b,Gas Giant,3682
+Kepler-400 b,Super-Earth,3683
+Kepler-400 c,Super-Earth,3684
+Kepler-401 b,Super-Earth,3685
+Kepler-401 c,Sub-Neptune,3686
+Kepler-401 d,Sub-Neptune,3687
+Kepler-402 b,Terrestrial,3688
+Kepler-402 c,Super-Earth,3689
+Kepler-402 d,Super-Earth,3690
+Kepler-402 e,Super-Earth,3691
+Kepler-403 b,Super-Earth,3692
+Kepler-403 c,Super-Earth,3693
+Kepler-403 d,Super-Earth,3694
+Kepler-404 b,Super-Earth,3695
+Kepler-404 c,Super-Earth,3696
+Kepler-405 b,Sub-Neptune,3697
+Kepler-405 c,Sub-Neptune,3698
+Kepler-406 b,Super-Earth,3699
+Kepler-406 c,Terrestrial,3700
+Kepler-407 b,Terrestrial,3701
+Kepler-407 c,Gas Giant,3702
+Kepler-409 b,Terrestrial,3703
+Kepler-41 b,Gas Giant,3704
+Kepler-410 A b,Sub-Neptune,3705
+Kepler-411 b,Sub-Neptune,3706
+Kepler-411 c,Sub-Neptune,3707
+Kepler-411 d,Sub-Neptune,3708
+Kepler-411 e,Sub-Neptune,3709
+Kepler-412 b,Gas Giant,3710
+Kepler-413 b,Sub-Neptune,3711
+Kepler-414 b,Super-Earth,3712
+Kepler-414 c,Sub-Neptune,3713
+Kepler-415 b,Terrestrial,3714
+Kepler-415 c,Sub-Neptune,3715
+Kepler-416 b,Sub-Neptune,3716
+Kepler-416 c,Sub-Neptune,3717
+Kepler-416 d,Super-Earth,3718
+Kepler-417 b,Sub-Neptune,3719
+Kepler-417 c,Sub-Neptune,3720
+Kepler-418 c,Sub-Neptune,3721
+Kepler-419 b,Gas Giant,3722
+Kepler-419 c,Gas Giant,3723
+Kepler-42 b,Terrestrial,3724
+Kepler-42 c,Terrestrial,3725
+Kepler-42 d,Terrestrial,3726
+Kepler-421 b,Sub-Neptune,3727
+Kepler-422 b,Gas Giant,3728
+Kepler-423 b,Gas Giant,3729
+Kepler-424 b,Gas Giant,3730
+Kepler-424 c,Gas Giant,3731
+Kepler-425 b,Gas Giant,3732
+Kepler-426 b,Gas Giant,3733
+Kepler-427 b,Gas Giant,3734
+Kepler-428 b,Gas Giant,3735
+Kepler-43 b,Gas Giant,3736
+Kepler-430 b,Sub-Neptune,3737
+Kepler-430 c,Super-Earth,3738
+Kepler-431 b,Terrestrial,3739
+Kepler-431 c,Terrestrial,3740
+Kepler-431 d,Terrestrial,3741
+Kepler-432 b,Gas Giant,3742
+Kepler-433 b,Gas Giant,3743
+Kepler-434 b,Gas Giant,3744
+Kepler-435 b,Gas Giant,3745
+Kepler-436 b,Sub-Neptune,3746
+Kepler-436 c,Sub-Neptune,3747
+Kepler-437 b,Sub-Neptune,3748
+Kepler-438 b,Terrestrial,3749
+Kepler-439 b,Sub-Neptune,3750
+Kepler-44 b,Gas Giant,3751
+Kepler-440 b,Super-Earth,3752
+Kepler-441 b,Super-Earth,3753
+Kepler-442 b,Super-Earth,3754
+Kepler-443 b,Sub-Neptune,3755
+Kepler-444 b,Terrestrial,3756
+Kepler-444 c,Terrestrial,3757
+Kepler-444 d,Terrestrial,3758
+Kepler-444 e,Terrestrial,3759
+Kepler-444 f,Terrestrial,3760
+Kepler-445 b,Super-Earth,3761
+Kepler-445 c,Sub-Neptune,3762
+Kepler-445 d,Super-Earth,3763
+Kepler-446 b,Super-Earth,3764
+Kepler-446 c,Terrestrial,3765
+Kepler-446 d,Super-Earth,3766
+Kepler-447 b,Gas Giant,3767
+Kepler-448 c,Gas Giant,3768
+Kepler-449 b,Sub-Neptune,3769
+Kepler-449 c,Sub-Neptune,3770
+Kepler-45 b,Gas Giant,3771
+Kepler-450 b,Gas Giant,3772
+Kepler-450 c,Sub-Neptune,3773
+Kepler-450 d,Terrestrial,3774
+Kepler-452 b,Super-Earth,3775
+Kepler-454 b,Sub-Neptune,3776
+Kepler-454 c,Gas Giant,3777
+Kepler-454 d,Gas Giant,3778
+Kepler-457 d,Sub-Neptune,3779
+Kepler-458 c,Sub-Neptune,3780
+Kepler-46 b,Gas Giant,3781
+Kepler-46 c,Gas Giant,3782
+Kepler-46 d,Super-Earth,3783
+Kepler-460 c,Sub-Neptune,3784
+Kepler-461 b,Sub-Neptune,3785
+Kepler-462 b,Sub-Neptune,3786
+Kepler-462 c,Sub-Neptune,3787
+Kepler-463 b,Sub-Neptune,3788
+Kepler-464 b,Sub-Neptune,3789
+Kepler-465 b,Sub-Neptune,3790
+Kepler-466 b,Sub-Neptune,3791
+Kepler-466 c,Super-Earth,3792
+Kepler-467 b,Sub-Neptune,3793
+Kepler-47 b,Sub-Neptune,3794
+Kepler-47 c,Sub-Neptune,3795
+Kepler-47 d,Gas Giant,3796
+Kepler-472 b,Sub-Neptune,3797
+Kepler-473 b,Sub-Neptune,3798
+Kepler-474 b,Sub-Neptune,3799
+Kepler-475 b,Sub-Neptune,3800
+Kepler-476 b,Sub-Neptune,3801
+Kepler-477 b,Sub-Neptune,3802
+Kepler-478 b,Sub-Neptune,3803
+Kepler-479 b,Sub-Neptune,3804
+Kepler-48 b,Super-Earth,3805
+Kepler-48 c,Sub-Neptune,3806
+Kepler-48 d,Sub-Neptune,3807
+Kepler-48 e,Gas Giant,3808
+Kepler-48 f,Gas Giant,3809
+Kepler-480 b,Sub-Neptune,3810
+Kepler-481 b,Sub-Neptune,3811
+Kepler-482 b,Sub-Neptune,3812
+Kepler-483 b,Sub-Neptune,3813
+Kepler-484 b,Sub-Neptune,3814
+Kepler-487 c,Sub-Neptune,3815
+Kepler-487 d,Sub-Neptune,3816
+Kepler-489 b,Gas Giant,3817
+Kepler-49 b,Sub-Neptune,3818
+Kepler-49 c,Sub-Neptune,3819
+Kepler-49 d,Super-Earth,3820
+Kepler-49 e,Super-Earth,3821
+Kepler-491 b,Gas Giant,3822
+Kepler-495 b,Sub-Neptune,3823
+Kepler-495 c,Terrestrial,3824
+Kepler-496 b,Sub-Neptune,3825
+Kepler-497 b,Gas Giant,3826
+Kepler-498 b,Sub-Neptune,3827
+Kepler-499 b,Sub-Neptune,3828
+Kepler-5 b,Gas Giant,3829
+Kepler-50 b,Super-Earth,3830
+Kepler-50 c,Sub-Neptune,3831
+Kepler-500 b,Sub-Neptune,3832
+Kepler-501 b,Sub-Neptune,3833
+Kepler-501 c,Super-Earth,3834
+Kepler-502 b,Sub-Neptune,3835
+Kepler-504 b,Super-Earth,3836
+Kepler-505 b,Sub-Neptune,3837
+Kepler-506 b,Sub-Neptune,3838
+Kepler-507 b,Super-Earth,3839
+Kepler-508 b,Super-Earth,3840
+Kepler-509 b,Sub-Neptune,3841
+Kepler-51 b,Gas Giant,3842
+Kepler-51 c,Gas Giant,3843
+Kepler-51 d,Gas Giant,3844
+Kepler-510 b,Sub-Neptune,3845
+Kepler-511 b,Gas Giant,3846
+Kepler-511 c,Sub-Neptune,3847
+Kepler-512 b,Sub-Neptune,3848
+Kepler-513 b,Sub-Neptune,3849
+Kepler-514 b,Super-Earth,3850
+Kepler-515 b,Super-Earth,3851
+Kepler-516 b,Sub-Neptune,3852
+Kepler-517 b,Sub-Neptune,3853
+Kepler-518 b,Sub-Neptune,3854
+Kepler-519 b,Sub-Neptune,3855
+Kepler-52 b,Sub-Neptune,3856
+Kepler-52 c,Super-Earth,3857
+Kepler-52 d,Super-Earth,3858
+Kepler-520 b,Super-Earth,3859
+Kepler-520 c,Terrestrial,3860
+Kepler-521 b,Sub-Neptune,3861
+Kepler-522 b,Gas Giant,3862
+Kepler-523 b,Super-Earth,3863
+Kepler-524 b,Super-Earth,3864
+Kepler-524 c,Terrestrial,3865
+Kepler-525 b,Sub-Neptune,3866
+Kepler-526 b,Super-Earth,3867
+Kepler-527 b,Sub-Neptune,3868
+Kepler-528 b,Sub-Neptune,3869
+Kepler-529 b,Super-Earth,3870
+Kepler-529 c,Sub-Neptune,3871
+Kepler-529 d,Sub-Neptune,3872
+Kepler-53 b,Sub-Neptune,3873
+Kepler-53 c,Sub-Neptune,3874
+Kepler-53 d,Sub-Neptune,3875
+Kepler-530 b,Sub-Neptune,3876
+Kepler-531 b,Sub-Neptune,3877
+Kepler-532 b,Sub-Neptune,3878
+Kepler-533 b,Sub-Neptune,3879
+Kepler-534 b,Sub-Neptune,3880
+Kepler-534 c,Terrestrial,3881
+Kepler-535 b,Sub-Neptune,3882
+Kepler-536 b,Sub-Neptune,3883
+Kepler-537 b,Super-Earth,3884
+Kepler-538 b,Sub-Neptune,3885
+Kepler-539 b,Gas Giant,3886
+Kepler-539 c,Gas Giant,3887
+Kepler-54 b,Sub-Neptune,3888
+Kepler-54 c,Terrestrial,3889
+Kepler-54 d,Super-Earth,3890
+Kepler-540 b,Sub-Neptune,3891
+Kepler-541 b,Sub-Neptune,3892
+Kepler-542 b,Super-Earth,3893
+Kepler-543 b,Sub-Neptune,3894
+Kepler-544 b,Sub-Neptune,3895
+Kepler-545 b,Sub-Neptune,3896
+Kepler-546 b,Gas Giant,3897
+Kepler-547 b,Sub-Neptune,3898
+Kepler-549 b,Sub-Neptune,3899
+Kepler-549 c,Sub-Neptune,3900
+Kepler-549 d,Sub-Neptune,3901
+Kepler-55 b,Sub-Neptune,3902
+Kepler-55 c,Sub-Neptune,3903
+Kepler-55 d,Super-Earth,3904
+Kepler-55 e,Super-Earth,3905
+Kepler-55 f,Super-Earth,3906
+Kepler-550 b,Sub-Neptune,3907
+Kepler-551 b,Sub-Neptune,3908
+Kepler-552 b,Sub-Neptune,3909
+Kepler-553 c,Gas Giant,3910
+Kepler-554 b,Sub-Neptune,3911
+Kepler-555 b,Sub-Neptune,3912
+Kepler-556 b,Sub-Neptune,3913
+Kepler-557 b,Sub-Neptune,3914
+Kepler-558 b,Sub-Neptune,3915
+Kepler-559 b,Sub-Neptune,3916
+Kepler-56 b,Gas Giant,3917
+Kepler-56 c,Gas Giant,3918
+Kepler-56 d,Gas Giant,3919
+Kepler-560 b,Super-Earth,3920
+Kepler-561 b,Gas Giant,3921
+Kepler-561 c,Sub-Neptune,3922
+Kepler-562 b,Sub-Neptune,3923
+Kepler-563 b,Sub-Neptune,3924
+Kepler-564 b,Sub-Neptune,3925
+Kepler-565 b,Sub-Neptune,3926
+Kepler-566 b,Sub-Neptune,3927
+Kepler-567 b,Sub-Neptune,3928
+Kepler-568 b,Sub-Neptune,3929
+Kepler-569 b,Sub-Neptune,3930
+Kepler-57 b,Sub-Neptune,3931
+Kepler-57 c,Sub-Neptune,3932
+Kepler-570 b,Sub-Neptune,3933
+Kepler-571 b,Sub-Neptune,3934
+Kepler-572 b,Sub-Neptune,3935
+Kepler-573 b,Sub-Neptune,3936
+Kepler-574 b,Sub-Neptune,3937
+Kepler-575 b,Sub-Neptune,3938
+Kepler-576 b,Sub-Neptune,3939
+Kepler-577 b,Sub-Neptune,3940
+Kepler-578 b,Sub-Neptune,3941
+Kepler-579 b,Sub-Neptune,3942
+Kepler-58 b,Sub-Neptune,3943
+Kepler-58 c,Sub-Neptune,3944
+Kepler-58 d,Sub-Neptune,3945
+Kepler-58 e,Super-Earth,3946
+Kepler-580 b,Sub-Neptune,3947
+Kepler-581 b,Sub-Neptune,3948
+Kepler-582 b,Sub-Neptune,3949
+Kepler-583 b,Sub-Neptune,3950
+Kepler-584 b,Sub-Neptune,3951
+Kepler-585 b,Sub-Neptune,3952
+Kepler-586 b,Sub-Neptune,3953
+Kepler-587 b,Sub-Neptune,3954
+Kepler-588 b,Sub-Neptune,3955
+Kepler-589 b,Sub-Neptune,3956
+Kepler-589 c,Terrestrial,3957
+Kepler-59 b,Terrestrial,3958
+Kepler-59 c,Super-Earth,3959
+Kepler-590 b,Sub-Neptune,3960
+Kepler-591 b,Sub-Neptune,3961
+Kepler-592 b,Sub-Neptune,3962
+Kepler-593 b,Sub-Neptune,3963
+Kepler-594 b,Sub-Neptune,3964
+Kepler-595 b,Sub-Neptune,3965
+Kepler-595 c,Terrestrial,3966
+Kepler-596 b,Sub-Neptune,3967
+Kepler-597 b,Sub-Neptune,3968
+Kepler-598 b,Super-Earth,3969
+Kepler-598 c,Sub-Neptune,3970
+Kepler-599 b,Sub-Neptune,3971
+Kepler-6 b,Gas Giant,3972
+Kepler-60 b,Super-Earth,3973
+Kepler-60 c,Super-Earth,3974
+Kepler-60 d,Super-Earth,3975
+Kepler-600 b,Sub-Neptune,3976
+Kepler-601 b,Super-Earth,3977
+Kepler-602 b,Sub-Neptune,3978
+Kepler-603 b,Sub-Neptune,3979
+Kepler-603 c,Gas Giant,3980
+Kepler-603 d,Super-Earth,3981
+Kepler-604 b,Sub-Neptune,3982
+Kepler-605 b,Super-Earth,3983
+Kepler-605 c,Terrestrial,3984
+Kepler-606 b,Sub-Neptune,3985
+Kepler-607 b,Terrestrial,3986
+Kepler-607 c,Sub-Neptune,3987
+Kepler-608 b,Sub-Neptune,3988
+Kepler-609 b,Sub-Neptune,3989
+Kepler-61 b,Sub-Neptune,3990
+Kepler-610 b,Sub-Neptune,3991
+Kepler-610 c,Sub-Neptune,3992
+Kepler-611 b,Super-Earth,3993
+Kepler-612 b,Sub-Neptune,3994
+Kepler-613 b,Sub-Neptune,3995
+Kepler-614 b,Sub-Neptune,3996
+Kepler-615 b,Super-Earth,3997
+Kepler-616 b,Sub-Neptune,3998
+Kepler-616 c,Sub-Neptune,3999
+Kepler-616 d,Sub-Neptune,4000
+Kepler-617 b,Super-Earth,4001
+Kepler-618 b,Sub-Neptune,4002
+Kepler-619 b,Sub-Neptune,4003
+Kepler-619 c,Super-Earth,4004
+Kepler-619 d,Sub-Neptune,4005
+Kepler-620 b,Sub-Neptune,4006
+Kepler-621 b,Sub-Neptune,4007
+Kepler-622 b,Sub-Neptune,4008
+Kepler-623 b,Sub-Neptune,4009
+Kepler-624 b,Sub-Neptune,4010
+Kepler-625 b,Super-Earth,4011
+Kepler-625 c,Terrestrial,4012
+Kepler-626 b,Sub-Neptune,4013
+Kepler-627 b,Sub-Neptune,4014
+Kepler-629 b,Super-Earth,4015
+Kepler-63 b,Gas Giant,4016
+Kepler-630 b,Sub-Neptune,4017
+Kepler-631 b,Sub-Neptune,4018
+Kepler-632 b,Sub-Neptune,4019
+Kepler-633 b,Super-Earth,4020
+Kepler-633 c,Sub-Neptune,4021
+Kepler-634 b,Super-Earth,4022
+Kepler-635 b,Sub-Neptune,4023
+Kepler-636 b,Sub-Neptune,4024
+Kepler-637 b,Sub-Neptune,4025
+Kepler-638 b,Super-Earth,4026
+Kepler-639 b,Sub-Neptune,4027
+Kepler-640 b,Sub-Neptune,4028
+Kepler-641 b,Super-Earth,4029
+Kepler-642 b,Sub-Neptune,4030
+Kepler-643 b,Gas Giant,4031
+Kepler-644 b,Sub-Neptune,4032
+Kepler-645 b,Sub-Neptune,4033
+Kepler-646 b,Super-Earth,4034
+Kepler-647 b,Terrestrial,4035
+Kepler-647 c,Sub-Neptune,4036
+Kepler-648 b,Sub-Neptune,4037
+Kepler-649 b,Sub-Neptune,4038
+Kepler-65 b,Super-Earth,4039
+Kepler-65 c,Sub-Neptune,4040
+Kepler-65 d,Super-Earth,4041
+Kepler-65 e,Gas Giant,4042
+Kepler-650 b,Sub-Neptune,4043
+Kepler-651 b,Sub-Neptune,4044
+Kepler-652 b,Sub-Neptune,4045
+Kepler-653 b,Super-Earth,4046
+Kepler-653 c,Terrestrial,4047
+Kepler-654 b,Sub-Neptune,4048
+Kepler-655 b,Sub-Neptune,4049
+Kepler-656 b,Sub-Neptune,4050
+Kepler-656 c,Super-Earth,4051
+Kepler-657 b,Sub-Neptune,4052
+Kepler-658 b,Super-Earth,4053
+Kepler-659 b,Sub-Neptune,4054
+Kepler-66 b,Sub-Neptune,4055
+Kepler-660 b,Sub-Neptune,4056
+Kepler-661 b,Sub-Neptune,4057
+Kepler-662 b,Sub-Neptune,4058
+Kepler-663 b,Sub-Neptune,4059
+Kepler-664 b,Sub-Neptune,4060
+Kepler-665 b,Sub-Neptune,4061
+Kepler-666 b,Sub-Neptune,4062
+Kepler-667 b,Sub-Neptune,4063
+Kepler-668 b,Sub-Neptune,4064
+Kepler-669 b,Sub-Neptune,4065
+Kepler-67 b,Sub-Neptune,4066
+Kepler-671 b,Sub-Neptune,4067
+Kepler-672 b,Sub-Neptune,4068
+Kepler-673 b,Gas Giant,4069
+Kepler-674 b,Super-Earth,4070
+Kepler-675 b,Sub-Neptune,4071
+Kepler-676 b,Sub-Neptune,4072
+Kepler-677 b,Sub-Neptune,4073
+Kepler-678 b,Sub-Neptune,4074
+Kepler-679 b,Sub-Neptune,4075
+Kepler-68 b,Sub-Neptune,4076
+Kepler-68 c,Terrestrial,4077
+Kepler-68 d,Gas Giant,4078
+Kepler-68 e,Gas Giant,4079
+Kepler-680 b,Sub-Neptune,4080
+Kepler-681 b,Sub-Neptune,4081
+Kepler-682 b,Gas Giant,4082
+Kepler-683 b,Super-Earth,4083
+Kepler-684 b,Sub-Neptune,4084
+Kepler-685 b,Gas Giant,4085
+Kepler-687 b,Sub-Neptune,4086
+Kepler-688 b,Gas Giant,4087
+Kepler-689 b,Sub-Neptune,4088
+Kepler-69 b,Sub-Neptune,4089
+Kepler-69 c,Super-Earth,4090
+Kepler-690 b,Sub-Neptune,4091
+Kepler-691 b,Sub-Neptune,4092
+Kepler-692 b,Sub-Neptune,4093
+Kepler-693 b,Gas Giant,4094
+Kepler-694 b,Sub-Neptune,4095
+Kepler-695 b,Gas Giant,4096
+Kepler-696 b,Gas Giant,4097
+Kepler-697 b,Sub-Neptune,4098
+Kepler-698 b,Sub-Neptune,4099
+Kepler-7 b,Gas Giant,4100
+Kepler-700 b,Sub-Neptune,4101
+Kepler-701 b,Sub-Neptune,4102
+Kepler-702 b,Gas Giant,4103
+Kepler-703 b,Gas Giant,4104
+Kepler-704 b,Sub-Neptune,4105
+Kepler-705 b,Sub-Neptune,4106
+Kepler-707 b,Super-Earth,4107
+Kepler-708 b,Sub-Neptune,4108
+Kepler-709 b,Sub-Neptune,4109
+Kepler-710 b,Super-Earth,4110
+Kepler-711 b,Sub-Neptune,4111
+Kepler-712 b,Sub-Neptune,4112
+Kepler-712 c,Sub-Neptune,4113
+Kepler-713 b,Sub-Neptune,4114
+Kepler-714 b,Gas Giant,4115
+Kepler-715 b,Sub-Neptune,4116
+Kepler-716 b,Sub-Neptune,4117
+Kepler-716 c,Super-Earth,4118
+Kepler-717 b,Sub-Neptune,4119
+Kepler-719 b,Gas Giant,4120
+Kepler-720 b,Gas Giant,4121
+Kepler-721 b,Sub-Neptune,4122
+Kepler-722 b,Sub-Neptune,4123
+Kepler-722 c,Sub-Neptune,4124
+Kepler-724 b,Sub-Neptune,4125
+Kepler-725 b,Gas Giant,4126
+Kepler-725 c,Sub-Neptune,4127
+Kepler-726 b,Sub-Neptune,4128
+Kepler-727 b,Sub-Neptune,4129
+Kepler-728 b,Sub-Neptune,4130
+Kepler-729 b,Sub-Neptune,4131
+Kepler-730 c,Super-Earth,4132
+Kepler-732 b,Sub-Neptune,4133
+Kepler-732 c,Super-Earth,4134
+Kepler-733 b,Sub-Neptune,4135
+Kepler-734 b,Sub-Neptune,4136
+Kepler-735 b,Sub-Neptune,4137
+Kepler-736 b,Sub-Neptune,4138
+Kepler-737 b,Super-Earth,4139
+Kepler-738 b,Sub-Neptune,4140
+Kepler-739 b,Sub-Neptune,4141
+Kepler-74 b,Gas Giant,4142
+Kepler-740 b,Sub-Neptune,4143
+Kepler-741 b,Sub-Neptune,4144
+Kepler-742 b,Sub-Neptune,4145
+Kepler-743 b,Terrestrial,4146
+Kepler-744 b,Super-Earth,4147
+Kepler-745 b,Sub-Neptune,4148
+Kepler-746 b,Terrestrial,4149
+Kepler-747 b,Sub-Neptune,4150
+Kepler-748 b,Sub-Neptune,4151
+Kepler-749 b,Sub-Neptune,4152
+Kepler-75 b,Gas Giant,4153
+Kepler-750 b,Sub-Neptune,4154
+Kepler-750 c,Super-Earth,4155
+Kepler-751 b,Sub-Neptune,4156
+Kepler-752 b,Sub-Neptune,4157
+Kepler-753 b,Super-Earth,4158
+Kepler-754 b,Sub-Neptune,4159
+Kepler-755 b,Super-Earth,4160
+Kepler-755 c,Super-Earth,4161
+Kepler-756 b,Terrestrial,4162
+Kepler-757 b,Super-Earth,4163
+Kepler-758 b,Sub-Neptune,4164
+Kepler-758 c,Super-Earth,4165
+Kepler-758 d,Sub-Neptune,4166
+Kepler-758 e,Super-Earth,4167
+Kepler-759 b,Sub-Neptune,4168
+Kepler-76 b,Gas Giant,4169
+Kepler-760 b,Sub-Neptune,4170
+Kepler-760 c,Super-Earth,4171
+Kepler-761 b,Sub-Neptune,4172
+Kepler-763 b,Terrestrial,4173
+Kepler-763 c,Super-Earth,4174
+Kepler-763 d,Super-Earth,4175
+Kepler-764 b,Super-Earth,4176
+Kepler-765 b,Sub-Neptune,4177
+Kepler-766 b,Sub-Neptune,4178
+Kepler-767 b,Gas Giant,4179
+Kepler-768 b,Super-Earth,4180
+Kepler-769 b,Sub-Neptune,4181
+Kepler-769 c,Super-Earth,4182
+Kepler-77 b,Gas Giant,4183
+Kepler-770 b,Sub-Neptune,4184
+Kepler-770 c,Terrestrial,4185
+Kepler-770 d,Super-Earth,4186
+Kepler-771 b,Super-Earth,4187
+Kepler-772 b,Super-Earth,4188
+Kepler-773 b,Super-Earth,4189
+Kepler-774 b,Sub-Neptune,4190
+Kepler-775 b,Terrestrial,4191
+Kepler-776 b,Super-Earth,4192
+Kepler-777 b,Super-Earth,4193
+Kepler-778 b,Super-Earth,4194
+Kepler-779 b,Terrestrial,4195
+Kepler-78 b,Terrestrial,4196
+Kepler-780 b,Terrestrial,4197
+Kepler-781 b,Sub-Neptune,4198
+Kepler-782 b,Sub-Neptune,4199
+Kepler-783 b,Terrestrial,4200
+Kepler-783 c,Sub-Neptune,4201
+Kepler-784 b,Super-Earth,4202
+Kepler-784 c,Super-Earth,4203
+Kepler-786 b,Sub-Neptune,4204
+Kepler-787 b,Super-Earth,4205
+Kepler-788 b,Sub-Neptune,4206
+Kepler-789 b,Sub-Neptune,4207
+Kepler-79 b,Sub-Neptune,4208
+Kepler-79 c,Sub-Neptune,4209
+Kepler-79 d,Gas Giant,4210
+Kepler-79 e,Sub-Neptune,4211
+Kepler-790 b,Sub-Neptune,4212
+Kepler-791 b,Sub-Neptune,4213
+Kepler-792 b,Super-Earth,4214
+Kepler-793 b,Super-Earth,4215
+Kepler-794 b,Sub-Neptune,4216
+Kepler-795 b,Super-Earth,4217
+Kepler-796 b,Super-Earth,4218
+Kepler-797 b,Sub-Neptune,4219
+Kepler-798 b,Sub-Neptune,4220
+Kepler-799 b,Gas Giant,4221
+Kepler-799 c,Sub-Neptune,4222
+Kepler-8 b,Gas Giant,4223
+Kepler-80 b,Sub-Neptune,4224
+Kepler-80 c,Sub-Neptune,4225
+Kepler-80 d,Super-Earth,4226
+Kepler-80 e,Super-Earth,4227
+Kepler-80 f,Terrestrial,4228
+Kepler-80 g,Terrestrial,4229
+Kepler-800 b,Sub-Neptune,4230
+Kepler-801 b,Sub-Neptune,4231
+Kepler-802 b,Sub-Neptune,4232
+Kepler-803 b,Sub-Neptune,4233
+Kepler-804 b,Super-Earth,4234
+Kepler-804 c,Terrestrial,4235
+Kepler-805 b,Sub-Neptune,4236
+Kepler-806 b,Terrestrial,4237
+Kepler-808 b,Super-Earth,4238
+Kepler-809 b,Sub-Neptune,4239
+Kepler-81 b,Sub-Neptune,4240
+Kepler-81 c,Sub-Neptune,4241
+Kepler-81 d,Terrestrial,4242
+Kepler-810 b,Super-Earth,4243
+Kepler-811 b,Sub-Neptune,4244
+Kepler-812 b,Sub-Neptune,4245
+Kepler-813 b,Sub-Neptune,4246
+Kepler-814 b,Sub-Neptune,4247
+Kepler-815 b,Sub-Neptune,4248
+Kepler-816 b,Gas Giant,4249
+Kepler-817 b,Gas Giant,4250
+Kepler-818 b,Sub-Neptune,4251
+Kepler-819 b,Sub-Neptune,4252
+Kepler-82 b,Sub-Neptune,4253
+Kepler-82 c,Sub-Neptune,4254
+Kepler-82 d,Super-Earth,4255
+Kepler-82 e,Sub-Neptune,4256
+Kepler-82 f,Sub-Neptune,4257
+Kepler-820 b,Gas Giant,4258
+Kepler-821 b,Super-Earth,4259
+Kepler-822 b,Super-Earth,4260
+Kepler-823 b,Super-Earth,4261
+Kepler-824 b,Super-Earth,4262
+Kepler-825 b,Super-Earth,4263
+Kepler-825 c,Super-Earth,4264
+Kepler-826 b,Super-Earth,4265
+Kepler-827 b,Sub-Neptune,4266
+Kepler-828 b,Super-Earth,4267
+Kepler-829 b,Sub-Neptune,4268
+Kepler-83 b,Sub-Neptune,4269
+Kepler-83 c,Sub-Neptune,4270
+Kepler-83 d,Super-Earth,4271
+Kepler-830 b,Super-Earth,4272
+Kepler-831 b,Super-Earth,4273
+Kepler-832 b,Sub-Neptune,4274
+Kepler-833 b,Sub-Neptune,4275
+Kepler-834 b,Sub-Neptune,4276
+Kepler-835 b,Sub-Neptune,4277
+Kepler-836 b,Sub-Neptune,4278
+Kepler-837 b,Sub-Neptune,4279
+Kepler-838 b,Sub-Neptune,4280
+Kepler-839 b,Sub-Neptune,4281
+Kepler-84 b,Sub-Neptune,4282
+Kepler-84 c,Sub-Neptune,4283
+Kepler-84 d,Super-Earth,4284
+Kepler-84 e,Sub-Neptune,4285
+Kepler-84 f,Sub-Neptune,4286
+Kepler-841 b,Sub-Neptune,4287
+Kepler-842 b,Super-Earth,4288
+Kepler-843 b,Sub-Neptune,4289
+Kepler-844 b,Super-Earth,4290
+Kepler-845 b,Sub-Neptune,4291
+Kepler-846 b,Sub-Neptune,4292
+Kepler-847 b,Terrestrial,4293
+Kepler-848 b,Super-Earth,4294
+Kepler-849 b,Gas Giant,4295
+Kepler-85 b,Super-Earth,4296
+Kepler-85 c,Super-Earth,4297
+Kepler-85 d,Terrestrial,4298
+Kepler-85 e,Super-Earth,4299
+Kepler-850 b,Super-Earth,4300
+Kepler-851 b,Super-Earth,4301
+Kepler-852 b,Sub-Neptune,4302
+Kepler-853 b,Super-Earth,4303
+Kepler-855 b,Gas Giant,4304
+Kepler-856 b,Gas Giant,4305
+Kepler-857 b,Gas Giant,4306
+Kepler-858 b,Sub-Neptune,4307
+Kepler-859 b,Sub-Neptune,4308
+Kepler-860 b,Sub-Neptune,4309
+Kepler-861 b,Sub-Neptune,4310
+Kepler-862 b,Sub-Neptune,4311
+Kepler-863 b,Sub-Neptune,4312
+Kepler-864 b,Sub-Neptune,4313
+Kepler-864 c,Super-Earth,4314
+Kepler-865 b,Sub-Neptune,4315
+Kepler-865 c,Terrestrial,4316
+Kepler-866 b,Super-Earth,4317
+Kepler-867 b,Sub-Neptune,4318
+Kepler-868 b,Sub-Neptune,4319
+Kepler-869 b,Sub-Neptune,4320
+Kepler-87 b,Gas Giant,4321
+Kepler-87 c,Gas Giant,4322
+Kepler-870 b,Sub-Neptune,4323
+Kepler-871 b,Sub-Neptune,4324
+Kepler-872 b,Super-Earth,4325
+Kepler-873 b,Sub-Neptune,4326
+Kepler-874 b,Sub-Neptune,4327
+Kepler-875 b,Sub-Neptune,4328
+Kepler-876 b,Super-Earth,4329
+Kepler-877 b,Sub-Neptune,4330
+Kepler-878 b,Super-Earth,4331
+Kepler-879 b,Sub-Neptune,4332
+Kepler-88 d,Gas Giant,4333
+Kepler-880 b,Sub-Neptune,4334
+Kepler-880 c,Sub-Neptune,4335
+Kepler-881 b,Super-Earth,4336
+Kepler-882 b,Terrestrial,4337
+Kepler-883 b,Super-Earth,4338
+Kepler-884 b,Terrestrial,4339
+Kepler-885 b,Sub-Neptune,4340
+Kepler-886 b,Super-Earth,4341
+Kepler-887 b,Super-Earth,4342
+Kepler-887 c,Terrestrial,4343
+Kepler-888 b,Super-Earth,4344
+Kepler-889 b,Terrestrial,4345
+Kepler-890 b,Gas Giant,4346
+Kepler-891 b,Gas Giant,4347
+Kepler-892 b,Sub-Neptune,4348
+Kepler-893 b,Sub-Neptune,4349
+Kepler-894 b,Sub-Neptune,4350
+Kepler-895 b,Super-Earth,4351
+Kepler-896 b,Sub-Neptune,4352
+Kepler-896 c,Sub-Neptune,4353
+Kepler-897 b,Sub-Neptune,4354
+Kepler-898 b,Super-Earth,4355
+Kepler-899 b,Sub-Neptune,4356
+Kepler-9 b,Gas Giant,4357
+Kepler-9 c,Gas Giant,4358
+Kepler-9 d,Super-Earth,4359
+Kepler-90 i,Super-Earth,4360
+Kepler-900 b,Sub-Neptune,4361
+Kepler-901 b,Super-Earth,4362
+Kepler-902 b,Sub-Neptune,4363
+Kepler-903 b,Sub-Neptune,4364
+Kepler-903 c,Sub-Neptune,4365
+Kepler-904 b,Super-Earth,4366
+Kepler-905 b,Super-Earth,4367
+Kepler-906 b,Sub-Neptune,4368
+Kepler-907 b,Terrestrial,4369
+Kepler-908 b,Terrestrial,4370
+Kepler-909 b,Super-Earth,4371
+Kepler-91 b,Gas Giant,4372
+Kepler-910 b,Terrestrial,4373
+Kepler-911 b,Sub-Neptune,4374
+Kepler-912 b,Sub-Neptune,4375
+Kepler-913 b,Sub-Neptune,4376
+Kepler-913 c,Sub-Neptune,4377
+Kepler-914 b,Super-Earth,4378
+Kepler-915 b,Super-Earth,4379
+Kepler-916 b,Super-Earth,4380
+Kepler-917 b,Super-Earth,4381
+Kepler-918 b,Super-Earth,4382
+Kepler-919 b,Sub-Neptune,4383
+Kepler-92 b,Sub-Neptune,4384
+Kepler-92 c,Sub-Neptune,4385
+Kepler-92 d,Sub-Neptune,4386
+Kepler-920 b,Sub-Neptune,4387
+Kepler-920 c,Sub-Neptune,4388
+Kepler-921 b,Sub-Neptune,4389
+Kepler-922 b,Super-Earth,4390
+Kepler-923 b,Super-Earth,4391
+Kepler-924 b,Sub-Neptune,4392
+Kepler-925 b,Sub-Neptune,4393
+Kepler-926 b,Sub-Neptune,4394
+Kepler-927 b,Super-Earth,4395
+Kepler-928 b,Super-Earth,4396
+Kepler-929 b,Terrestrial,4397
+Kepler-93 b,Super-Earth,4398
+Kepler-930 b,Sub-Neptune,4399
+Kepler-931 b,Super-Earth,4400
+Kepler-932 b,Super-Earth,4401
+Kepler-933 b,Sub-Neptune,4402
+Kepler-934 b,Sub-Neptune,4403
+Kepler-935 b,Super-Earth,4404
+Kepler-936 b,Super-Earth,4405
+Kepler-937 b,Sub-Neptune,4406
+Kepler-937 c,Sub-Neptune,4407
+Kepler-938 b,Sub-Neptune,4408
+Kepler-939 b,Super-Earth,4409
+Kepler-94 b,Sub-Neptune,4410
+Kepler-94 c,Gas Giant,4411
+Kepler-940 b,Sub-Neptune,4412
+Kepler-941 b,Sub-Neptune,4413
+Kepler-942 b,Sub-Neptune,4414
+Kepler-943 b,Sub-Neptune,4415
+Kepler-944 b,Sub-Neptune,4416
+Kepler-945 b,Sub-Neptune,4417
+Kepler-946 b,Super-Earth,4418
+Kepler-947 b,Sub-Neptune,4419
+Kepler-948 b,Super-Earth,4420
+Kepler-949 b,Sub-Neptune,4421
+Kepler-949 c,Sub-Neptune,4422
+Kepler-95 b,Sub-Neptune,4423
+Kepler-950 b,Gas Giant,4424
+Kepler-951 b,Sub-Neptune,4425
+Kepler-952 b,Gas Giant,4426
+Kepler-953 b,Sub-Neptune,4427
+Kepler-953 c,Terrestrial,4428
+Kepler-954 b,Sub-Neptune,4429
+Kepler-955 b,Sub-Neptune,4430
+Kepler-956 b,Sub-Neptune,4431
+Kepler-957 b,Sub-Neptune,4432
+Kepler-958 b,Sub-Neptune,4433
+Kepler-959 b,Sub-Neptune,4434
+Kepler-96 b,Sub-Neptune,4435
+Kepler-960 b,Sub-Neptune,4436
+Kepler-961 b,Sub-Neptune,4437
+Kepler-962 b,Super-Earth,4438
+Kepler-963 b,Sub-Neptune,4439
+Kepler-964 b,Sub-Neptune,4440
+Kepler-965 b,Sub-Neptune,4441
+Kepler-966 b,Sub-Neptune,4442
+Kepler-967 b,Sub-Neptune,4443
+Kepler-967 c,Sub-Neptune,4444
+Kepler-968 b,Sub-Neptune,4445
+Kepler-968 c,Super-Earth,4446
+Kepler-969 b,Sub-Neptune,4447
+Kepler-969 c,Terrestrial,4448
+Kepler-97 b,Super-Earth,4449
+Kepler-970 b,Sub-Neptune,4450
+Kepler-971 b,Sub-Neptune,4451
+Kepler-972 b,Sub-Neptune,4452
+Kepler-973 b,Super-Earth,4453
+Kepler-974 b,Super-Earth,4454
+Kepler-975 b,Super-Earth,4455
+Kepler-975 c,Gas Giant,4456
+Kepler-976 b,Sub-Neptune,4457
+Kepler-977 b,Sub-Neptune,4458
+Kepler-978 b,Sub-Neptune,4459
+Kepler-979 b,Sub-Neptune,4460
+Kepler-98 b,Super-Earth,4461
+Kepler-980 b,Sub-Neptune,4462
+Kepler-981 b,Sub-Neptune,4463
+Kepler-982 b,Sub-Neptune,4464
+Kepler-983 b,Sub-Neptune,4465
+Kepler-984 b,Sub-Neptune,4466
+Kepler-985 b,Sub-Neptune,4467
+Kepler-986 b,Sub-Neptune,4468
+Kepler-987 b,Sub-Neptune,4469
+Kepler-988 b,Sub-Neptune,4470
+Kepler-989 b,Sub-Neptune,4471
+Kepler-99 b,Super-Earth,4472
+Kepler-990 b,Sub-Neptune,4473
+Kepler-990 c,Super-Earth,4474
+Kepler-991 b,Sub-Neptune,4475
+Kepler-992 b,Super-Earth,4476
+Kepler-993 b,Sub-Neptune,4477
+Kepler-994 b,Super-Earth,4478
+Kepler-995 b,Sub-Neptune,4479
+Kepler-996 b,Super-Earth,4480
+Kepler-997 b,Super-Earth,4481
+Kepler-998 b,Sub-Neptune,4482
+Kepler-999 b,Sub-Neptune,4483
+L 168-9 b,Super-Earth,4484
+L 363-38 b,Sub-Neptune,4485
+L 98-59 b,Terrestrial,4486
+L 98-59 c,Super-Earth,4487
+L 98-59 d,Super-Earth,4488
+L 98-59 e,Super-Earth,4489
+L 98-59 f,Super-Earth,4490
+LHS 1140 b,Super-Earth,4491
+LHS 1140 c,Super-Earth,4492
+LHS 1478 b,Terrestrial,4493
+LHS 1678 b,Terrestrial,4494
+LHS 1678 c,Terrestrial,4495
+LHS 1678 d,Terrestrial,4496
+LHS 1815 b,Terrestrial,4497
+LHS 1903 b,Super-Earth,4498
+LHS 1903 c,Sub-Neptune,4499
+LHS 1903 d,Sub-Neptune,4500
+LHS 1903 e,Super-Earth,4501
+LHS 3154 b,Sub-Neptune,4502
+LHS 3844 b,Super-Earth,4503
+LHS 475 b,Terrestrial,4504
+LP 261-75 b,Gas Giant,4505
+LP 714-47 b,Sub-Neptune,4506
+LP 791-18 b,Terrestrial,4507
+LP 791-18 c,Sub-Neptune,4508
+LP 791-18 d,Terrestrial,4509
+LSPM J2116+0234 b,Sub-Neptune,4510
+LTT 1445 A b,Super-Earth,4511
+LTT 1445 A c,Terrestrial,4512
+LTT 3780 b,Super-Earth,4513
+LTT 3780 c,Sub-Neptune,4514
+LTT 9779 b,Sub-Neptune,4515
+Lupus-TR-3 b,Gas Giant,4516
+MASCARA-1 b,Gas Giant,4517
+MASCARA-4 b,Gas Giant,4518
+NGC 2682 Sand 1429 b,Gas Giant,4519
+NGTS-1 b,Gas Giant,4520
+NGTS-10 b,Gas Giant,4521
+NGTS-11 b,Gas Giant,4522
+NGTS-12 b,Gas Giant,4523
+NGTS-13 b,Gas Giant,4524
+NGTS-14 A b,Sub-Neptune,4525
+NGTS-15 b,Gas Giant,4526
+NGTS-16 b,Gas Giant,4527
+NGTS-17 b,Gas Giant,4528
+NGTS-18 b,Gas Giant,4529
+NGTS-2 b,Gas Giant,4530
+NGTS-20 b,Gas Giant,4531
+NGTS-21 b,Gas Giant,4532
+NGTS-23 b,Gas Giant,4533
+NGTS-24 b,Gas Giant,4534
+NGTS-25 b,Gas Giant,4535
+NGTS-26 b,Gas Giant,4536
+NGTS-27 b,Gas Giant,4537
+NGTS-3 A b,Gas Giant,4538
+NGTS-30 b,Gas Giant,4539
+NGTS-31 b,Gas Giant,4540
+NGTS-32 b,Gas Giant,4541
+NGTS-33 b,Gas Giant,4542
+NGTS-34 b,Sub-Neptune,4543
+NGTS-35 b,Gas Giant,4544
+NGTS-38 b,Gas Giant,4545
+NGTS-39 b,Gas Giant,4546
+NGTS-4 b,Sub-Neptune,4547
+NGTS-5 b,Gas Giant,4548
+NGTS-6 b,Gas Giant,4549
+NGTS-8 b,Gas Giant,4550
+NGTS-9 b,Gas Giant,4551
+NSVS 14256825 b,Gas Giant,4552
+NY Vir b,Gas Giant,4553
+OGLE-TR-10 b,Gas Giant,4554
+OGLE-TR-111 b,Gas Giant,4555
+OGLE-TR-113 b,Gas Giant,4556
+OGLE-TR-132 b,Gas Giant,4557
+OGLE-TR-182 b,Gas Giant,4558
+OGLE-TR-211 b,Gas Giant,4559
+OGLE-TR-56 b,Gas Giant,4560
+OGLE2-TR-L9 b,Gas Giant,4561
+Oph 11 b,Gas Giant,4562
+PDS 70 b,Gas Giant,4563
+PDS 70 c,Gas Giant,4564
+PH2 b,Gas Giant,4565
+POTS-1 b,Gas Giant,4566
+PZ Tel b,Gas Giant,4567
+Pr0201 b,Gas Giant,4568
+Pr0211 b,Gas Giant,4569
+Pr0211 c,Gas Giant,4570
+Proxima Cen b,Terrestrial,4571
+Proxima Cen d,Terrestrial,4572
+Qatar-1 b,Gas Giant,4573
+Qatar-10 b,Gas Giant,4574
+Qatar-2 b,Gas Giant,4575
+Qatar-3 b,Gas Giant,4576
+Qatar-4 b,Gas Giant,4577
+Qatar-5 b,Gas Giant,4578
+Qatar-6 b,Gas Giant,4579
+Qatar-7 b,Gas Giant,4580
+Qatar-8 b,Gas Giant,4581
+Qatar-9 b,Gas Giant,4582
+ROXs 12 b,Gas Giant,4583
+ROXs 42 B b,Gas Giant,4584
+RR Cae b,Gas Giant,4585
+Ross 128 b,Terrestrial,4586
+Ross 176 b,Super-Earth,4587
+Ross 458 c,Gas Giant,4588
+Ross 508 b,Super-Earth,4589
+TAP 26 b,Gas Giant,4590
+TCP J05074264+2447555 b,Sub-Neptune,4591
+TIC 139270665 b,Gas Giant,4592
+TIC 139270665 c,Gas Giant,4593
+TIC 147027702 b,Gas Giant,4594
+TIC 150070085 b,Sub-Neptune,4595
+TIC 172900988 b,Gas Giant,4596
+TIC 183374187 b,Gas Giant,4597
+TIC 231949697 b,Super-Earth,4598
+TIC 237913194 b,Gas Giant,4599
+TIC 241249530 b,Gas Giant,4600
+TIC 245076932 b,Gas Giant,4601
+TIC 257060897 b,Gas Giant,4602
+TIC 270471727 b,Sub-Neptune,4603
+TIC 279401253 b,Gas Giant,4604
+TIC 279401253 c,Gas Giant,4605
+TIC 365102760 b,Gas Giant,4606
+TIC 393818343 b,Gas Giant,4607
+TIC 434398831 b,Sub-Neptune,4608
+TIC 434398831 c,Sub-Neptune,4609
+TIC 46432937 b,Gas Giant,4610
+TIC 4672985 b,Gas Giant,4611
+TIC 52059926 b,Gas Giant,4612
+TIC 77552382 b,Sub-Neptune,4613
+TIC 87422071 b,Gas Giant,4614
+TIC 88785435 b,Sub-Neptune,4615
+TIC 9344899 b,Gas Giant,4616
+TOI-1011 b,Super-Earth,4617
+TOI-1036 b,Gas Giant,4618
+TOI-1052 b,Sub-Neptune,4619
+TOI-1052 c,Gas Giant,4620
+TOI-1054.01,Sub-Neptune,4621
+TOI-1062 b,Sub-Neptune,4622
+TOI-1062 c,Sub-Neptune,4623
+TOI-1064 b,Sub-Neptune,4624
+TOI-1064 c,Sub-Neptune,4625
+TOI-1075 b,Super-Earth,4626
+TOI-1105 b,Sub-Neptune,4627
+TOI-1107 b,Gas Giant,4628
+TOI-1117 b,Sub-Neptune,4629
+TOI-1117 c,Sub-Neptune,4630
+TOI-1117 d,Sub-Neptune,4631
+TOI-1130 b,Sub-Neptune,4632
+TOI-1130 c,Gas Giant,4633
+TOI-1135 b,Gas Giant,4634
+TOI-1136 b,Super-Earth,4635
+TOI-1136 c,Sub-Neptune,4636
+TOI-1136 d,Sub-Neptune,4637
+TOI-1136 e,Sub-Neptune,4638
+TOI-1136 f,Sub-Neptune,4639
+TOI-1136 g,Sub-Neptune,4640
+TOI-1173 b,Gas Giant,4641
+TOI-1174 b,Sub-Neptune,4642
+TOI-1180 b,Sub-Neptune,4643
+TOI-1181 b,Gas Giant,4644
+TOI-1184 b,Sub-Neptune,4645
+TOI-1194 b,Gas Giant,4646
+TOI-1199 b,Gas Giant,4647
+TOI-1201 b,Sub-Neptune,4648
+TOI-1203 b,Super-Earth,4649
+TOI-1203.01,Sub-Neptune,4650
+TOI-122 b,Sub-Neptune,4651
+TOI-1224 b,Sub-Neptune,4652
+TOI-1224 c,Sub-Neptune,4653
+TOI-1226 b,Sub-Neptune,4654
+TOI-1227 b,Gas Giant,4655
+TOI-1230.01,Sub-Neptune,4656
+TOI-1231 b,Sub-Neptune,4657
+TOI-1232 b,Gas Giant,4658
+TOI-1232 c,Gas Giant,4659
+TOI-1233.01,Sub-Neptune,4660
+TOI-1235 b,Super-Earth,4661
+TOI-1238 b,Terrestrial,4662
+TOI-1238 c,Sub-Neptune,4663
+TOI-1243 b,Sub-Neptune,4664
+TOI-1244 b,Sub-Neptune,4665
+TOI-1246 b,Sub-Neptune,4666
+TOI-1246 c,Sub-Neptune,4667
+TOI-1246 d,Sub-Neptune,4668
+TOI-1246 e,Sub-Neptune,4669
+TOI-1248 b,Gas Giant,4670
+TOI-1249 b,Sub-Neptune,4671
+TOI-125 b,Sub-Neptune,4672
+TOI-125 c,Sub-Neptune,4673
+TOI-125 d,Sub-Neptune,4674
+TOI-1259 A b,Gas Giant,4675
+TOI-1260 b,Sub-Neptune,4676
+TOI-1260 c,Sub-Neptune,4677
+TOI-1260 d,Sub-Neptune,4678
+TOI-1266 b,Sub-Neptune,4679
+TOI-1266 c,Super-Earth,4680
+TOI-1266 d,Super-Earth,4681
+TOI-1268 b,Gas Giant,4682
+TOI-1269 b,Sub-Neptune,4683
+TOI-1269 c,Sub-Neptune,4684
+TOI-1272 b,Sub-Neptune,4685
+TOI-1273 b,Gas Giant,4686
+TOI-1278 b,Gas Giant,4687
+TOI-1279 b,Sub-Neptune,4688
+TOI-128.01,Sub-Neptune,4689
+TOI-1288 b,Sub-Neptune,4690
+TOI-1288 c,Gas Giant,4691
+TOI-1291 b,Sub-Neptune,4692
+TOI-1294 b,Gas Giant,4693
+TOI-1294 c,Gas Giant,4694
+TOI-1295 b,Gas Giant,4695
+TOI-1296 b,Gas Giant,4696
+TOI-1298 b,Gas Giant,4697
+TOI-1301.01,Sub-Neptune,4698
+TOI-132 b,Sub-Neptune,4699
+TOI-1333 b,Gas Giant,4700
+TOI-1338 b,Gas Giant,4701
+TOI-1338 c,Gas Giant,4702
+TOI-1346 b,Sub-Neptune,4703
+TOI-1346 c,Sub-Neptune,4704
+TOI-1347 b,Super-Earth,4705
+TOI-1347 c,Super-Earth,4706
+TOI-1386 b,Gas Giant,4707
+TOI-1386 c,Gas Giant,4708
+TOI-139 b,Sub-Neptune,4709
+TOI-1408 b,Gas Giant,4710
+TOI-1408 c,Sub-Neptune,4711
+TOI-1410 c,Sub-Neptune,4712
+TOI-1410.01,Sub-Neptune,4713
+TOI-1411 b,Terrestrial,4714
+TOI-1416 b,Super-Earth,4715
+TOI-1420 b,Gas Giant,4716
+TOI-1422 b,Sub-Neptune,4717
+TOI-1422 c,Sub-Neptune,4718
+TOI-1431 b,Gas Giant,4719
+TOI-1437 b,Sub-Neptune,4720
+TOI-1438 b,Sub-Neptune,4721
+TOI-1438 c,Sub-Neptune,4722
+TOI-1439 b,Sub-Neptune,4723
+TOI-1442 b,Terrestrial,4724
+TOI-1443 b,Sub-Neptune,4725
+TOI-1444 b,Super-Earth,4726
+TOI-1450 A b,Terrestrial,4727
+TOI-1450 A c,Terrestrial,4728
+TOI-1451 b,Sub-Neptune,4729
+TOI-1452 b,Super-Earth,4730
+TOI-1453 b,Terrestrial,4731
+TOI-1453 c,Sub-Neptune,4732
+TOI-1466 b,Sub-Neptune,4733
+TOI-1467 b,Super-Earth,4734
+TOI-1468 b,Super-Earth,4735
+TOI-1468 c,Sub-Neptune,4736
+TOI-1470 b,Sub-Neptune,4737
+TOI-1470 c,Sub-Neptune,4738
+TOI-1472 b,Sub-Neptune,4739
+TOI-1472 c,Sub-Neptune,4740
+TOI-1478 b,Gas Giant,4741
+TOI-150.01,Gas Giant,4742
+TOI-1516 b,Gas Giant,4743
+TOI-1518 b,Gas Giant,4744
+TOI-1533 b,Sub-Neptune,4745
+TOI-1533 c,Gas Giant,4746
+TOI-157 b,Gas Giant,4747
+TOI-159 b,Gas Giant,4748
+TOI-1601 b,Gas Giant,4749
+TOI-163 b,Gas Giant,4750
+TOI-1630.01,Sub-Neptune,4751
+TOI-1634 b,Super-Earth,4752
+TOI-1648 b,Sub-Neptune,4753
+TOI-1659.01,Sub-Neptune,4754
+TOI-1669 b,Gas Giant,4755
+TOI-1669 c,Sub-Neptune,4756
+TOI-1670 b,Sub-Neptune,4757
+TOI-1670 c,Gas Giant,4758
+TOI-1680 b,Super-Earth,4759
+TOI-1683.01,Sub-Neptune,4760
+TOI-1685 b,Super-Earth,4761
+TOI-169 b,Gas Giant,4762
+TOI-1691 b,Sub-Neptune,4763
+TOI-1693 b,Super-Earth,4764
+TOI-1694 b,Sub-Neptune,4765
+TOI-1694 c,Gas Giant,4766
+TOI-1695 b,Super-Earth,4767
+TOI-1696 b,Sub-Neptune,4768
+TOI-1710 b,Sub-Neptune,4769
+TOI-1716.01,Sub-Neptune,4770
+TOI-1718 b,Sub-Neptune,4771
+TOI-172 b,Gas Giant,4772
+TOI-1722 b,Sub-Neptune,4773
+TOI-1723 b,Sub-Neptune,4774
+TOI-1728 b,Sub-Neptune,4775
+TOI-1732 b,Sub-Neptune,4776
+TOI-1736 b,Sub-Neptune,4777
+TOI-1736 c,Gas Giant,4778
+TOI-1739 b,Super-Earth,4779
+TOI-1742 b,Sub-Neptune,4780
+TOI-1743 b,Super-Earth,4781
+TOI-1744.01,Sub-Neptune,4782
+TOI-1750 b,Sub-Neptune,4783
+TOI-1751 b,Sub-Neptune,4784
+TOI-1752 b,Super-Earth,4785
+TOI-1752 c,Sub-Neptune,4786
+TOI-1753 b,Sub-Neptune,4787
+TOI-1756 b,Super-Earth,4788
+TOI-1758 b,Sub-Neptune,4789
+TOI-1759 b,Sub-Neptune,4790
+TOI-1768.01,Sub-Neptune,4791
+TOI-1772.01,Sub-Neptune,4792
+TOI-1774.01,Sub-Neptune,4793
+TOI-1775 b,Gas Giant,4794
+TOI-1776 b,Terrestrial,4795
+TOI-1777.01,Sub-Neptune,4796
+TOI-178 b,Terrestrial,4797
+TOI-178 c,Super-Earth,4798
+TOI-178 d,Sub-Neptune,4799
+TOI-178 e,Sub-Neptune,4800
+TOI-178 f,Sub-Neptune,4801
+TOI-178 g,Sub-Neptune,4802
+TOI-1782.01,Sub-Neptune,4803
+TOI-1782.02,Super-Earth,4804
+TOI-1789 b,Gas Giant,4805
+TOI-1794 b,Sub-Neptune,4806
+TOI-1798.01,Sub-Neptune,4807
+TOI-1798.02,Super-Earth,4808
+TOI-1799 b,Super-Earth,4809
+TOI-1801 b,Sub-Neptune,4810
+TOI-1803 b,Sub-Neptune,4811
+TOI-1803 c,Sub-Neptune,4812
+TOI-1806.01,Sub-Neptune,4813
+TOI-1807 b,Super-Earth,4814
+TOI-181 b,Gas Giant,4815
+TOI-1811 b,Gas Giant,4816
+TOI-1814 b,Sub-Neptune,4817
+TOI-1820 b,Gas Giant,4818
+TOI-1823 b,Gas Giant,4819
+TOI-1824 b,Sub-Neptune,4820
+TOI-1836 b,Gas Giant,4821
+TOI-1836 c,Sub-Neptune,4822
+TOI-1839 b,Sub-Neptune,4823
+TOI-1842 b,Gas Giant,4824
+TOI-1846 b,Super-Earth,4825
+TOI-1853 b,Sub-Neptune,4826
+TOI-1855 b,Gas Giant,4827
+TOI-1859 b,Gas Giant,4828
+TOI-1860 b,Super-Earth,4829
+TOI-1873 b,Sub-Neptune,4830
+TOI-1883 b,Sub-Neptune,4831
+TOI-1898 b,Gas Giant,4832
+TOI-1899 b,Gas Giant,4833
+TOI-1937 A b,Gas Giant,4834
+TOI-198 b,Super-Earth,4835
+TOI-199 b,Gas Giant,4836
+TOI-199 c,Gas Giant,4837
+TOI-1994 b,Gas Giant,4838
+TOI-2000 b,Sub-Neptune,4839
+TOI-2000 c,Gas Giant,4840
+TOI-201 b,Gas Giant,4841
+TOI-201 c,Gas Giant,4842
+TOI-201 d,Super-Earth,4843
+TOI-2010 b,Gas Giant,4844
+TOI-2015 b,Sub-Neptune,4845
+TOI-2015 c,Sub-Neptune,4846
+TOI-2018 b,Sub-Neptune,4847
+TOI-2019 b,Sub-Neptune,4848
+TOI-2025 b,Gas Giant,4849
+TOI-2031 A b,Gas Giant,4850
+TOI-2040 b,Gas Giant,4851
+TOI-2046 b,Gas Giant,4852
+TOI-2048 b,Sub-Neptune,4853
+TOI-2049 b,Gas Giant,4854
+TOI-205 b,Sub-Neptune,4855
+TOI-206 b,Super-Earth,4856
+TOI-2068 b,Super-Earth,4857
+TOI-2071 b,Sub-Neptune,4858
+TOI-2076 b,Sub-Neptune,4859
+TOI-2076 c,Sub-Neptune,4860
+TOI-2076 d,Sub-Neptune,4861
+TOI-2076 e,Super-Earth,4862
+TOI-2081 b,Sub-Neptune,4863
+TOI-2084 b,Sub-Neptune,4864
+TOI-2088 b,Sub-Neptune,4865
+TOI-209 b,Sub-Neptune,4866
+TOI-2092 b,Sub-Neptune,4867
+TOI-2093 b,Sub-Neptune,4868
+TOI-2093 c,Sub-Neptune,4869
+TOI-2094 b,Super-Earth,4870
+TOI-2096 b,Terrestrial,4871
+TOI-2096 c,Super-Earth,4872
+TOI-2104 b,Super-Earth,4873
+TOI-2107 b,Gas Giant,4874
+TOI-2109 b,Gas Giant,4875
+TOI-2128 b,Sub-Neptune,4876
+TOI-2133 b,Sub-Neptune,4877
+TOI-2134 b,Sub-Neptune,4878
+TOI-2134 c,Gas Giant,4879
+TOI-2136 b,Sub-Neptune,4880
+TOI-2141 b,Sub-Neptune,4881
+TOI-2141 c,Sub-Neptune,4882
+TOI-2141 d,Sub-Neptune,4883
+TOI-2145 b,Gas Giant,4884
+TOI-2147 b,Gas Giant,4885
+TOI-2152 A b,Gas Giant,4886
+TOI-2154 b,Gas Giant,4887
+TOI-2158 b,Gas Giant,4888
+TOI-216.01,Gas Giant,4889
+TOI-216.02,Gas Giant,4890
+TOI-2169 A b,Gas Giant,4891
+TOI-2180 b,Gas Giant,4892
+TOI-2184 b,Gas Giant,4893
+TOI-2193 A b,Gas Giant,4894
+TOI-2194 b,Super-Earth,4895
+TOI-2196 b,Sub-Neptune,4896
+TOI-220 b,Sub-Neptune,4897
+TOI-2200 b,Gas Giant,4898
+TOI-2202 b,Gas Giant,4899
+TOI-2202 c,Gas Giant,4900
+TOI-2207 b,Gas Giant,4901
+TOI-2211.01,Super-Earth,4902
+TOI-2227 b,Sub-Neptune,4903
+TOI-2236 b,Gas Giant,4904
+TOI-2257 b,Sub-Neptune,4905
+TOI-2260 b,Super-Earth,4906
+TOI-2266 b,Super-Earth,4907
+TOI-2267 b,Terrestrial,4908
+TOI-2267 c,Terrestrial,4909
+TOI-2267 d,Super-Earth,4910
+TOI-2274 b,Sub-Neptune,4911
+TOI-2295 b,Gas Giant,4912
+TOI-2295 c,Gas Giant,4913
+TOI-2322 b,Terrestrial,4914
+TOI-2322 c,Super-Earth,4915
+TOI-2328 b,Gas Giant,4916
+TOI-2337 b,Gas Giant,4917
+TOI-2338 b,Gas Giant,4918
+TOI-2345 b,Super-Earth,4919
+TOI-2345 c,Sub-Neptune,4920
+TOI-2346 b,Gas Giant,4921
+TOI-2364 b,Gas Giant,4922
+TOI-2368 b,Gas Giant,4923
+TOI-237 b,Super-Earth,4924
+TOI-237 c,Terrestrial,4925
+TOI-2373 b,Gas Giant,4926
+TOI-2374 b,Gas Giant,4927
+TOI-2379 b,Gas Giant,4928
+TOI-238 b,Super-Earth,4929
+TOI-238 c,Sub-Neptune,4930
+TOI-2382 b,Gas Giant,4931
+TOI-2384 b,Gas Giant,4932
+TOI-2407 b,Sub-Neptune,4933
+TOI-2411 b,Super-Earth,4934
+TOI-2416 b,Gas Giant,4935
+TOI-2420 b,Gas Giant,4936
+TOI-2421 b,Gas Giant,4937
+TOI-2427 b,Super-Earth,4938
+TOI-2431 b,Super-Earth,4939
+TOI-244 b,Super-Earth,4940
+TOI-2443 b,Sub-Neptune,4941
+TOI-2445 b,Super-Earth,4942
+TOI-2447 b,Gas Giant,4943
+TOI-2449 b,Gas Giant,4944
+TOI-2453 b,Sub-Neptune,4945
+TOI-2458 b,Sub-Neptune,4946
+TOI-2458 c,Sub-Neptune,4947
+TOI-2459 b,Sub-Neptune,4948
+TOI-2485 b,Gas Giant,4949
+TOI-2497 b,Gas Giant,4950
+TOI-2498 b,Gas Giant,4951
+TOI-2518 b,Sub-Neptune,4952
+TOI-2524 b,Gas Giant,4953
+TOI-2525 b,Gas Giant,4954
+TOI-2525 c,Gas Giant,4955
+TOI-2529 b,Gas Giant,4956
+TOI-2537 b,Gas Giant,4957
+TOI-2537 c,Gas Giant,4958
+TOI-2545 b,Sub-Neptune,4959
+TOI-2567 b,Gas Giant,4960
+TOI-257 b,Gas Giant,4961
+TOI-2570 b,Gas Giant,4962
+TOI-2578 b,Gas Giant,4963
+TOI-2580 b,Gas Giant,4964
+TOI-2583 A b,Gas Giant,4965
+TOI-2587 A b,Gas Giant,4966
+TOI-2589 b,Gas Giant,4967
+TOI-260 b,Super-Earth,4968
+TOI-261.01,Sub-Neptune,4969
+TOI-261.02,Sub-Neptune,4970
+TOI-262 b,Sub-Neptune,4971
+TOI-2641 b,Gas Giant,4972
+TOI-2654 b,Gas Giant,4973
+TOI-2669 b,Gas Giant,4974
+TOI-269 b,Sub-Neptune,4975
+TOI-270 b,Super-Earth,4976
+TOI-270 c,Sub-Neptune,4977
+TOI-270 d,Sub-Neptune,4978
+TOI-2714 b,Gas Giant,4979
+TOI-2719 b,Sub-Neptune,4980
+TOI-2768 b,Sub-Neptune,4981
+TOI-277 b,Sub-Neptune,4982
+TOI-2796 b,Gas Giant,4983
+TOI-2803 A b,Gas Giant,4984
+TOI-2818 b,Gas Giant,4985
+TOI-283 b,Sub-Neptune,4986
+TOI-2842 b,Gas Giant,4987
+TOI-286 b,Super-Earth,4988
+TOI-286 c,Super-Earth,4989
+TOI-2876 b,Gas Giant,4990
+TOI-2886 b,Gas Giant,4991
+TOI-2969 b,Gas Giant,4992
+TOI-2981 b,Gas Giant,4993
+TOI-2986 b,Gas Giant,4994
+TOI-2989 b,Gas Giant,4995
+TOI-2992 b,Gas Giant,4996
+TOI-3023 b,Gas Giant,4997
+TOI-3071 b,Gas Giant,4998
+TOI-3082 b,Sub-Neptune,4999
+TOI-3135 b,Gas Giant,5000
+TOI-3160 A b,Gas Giant,5001
+TOI-3235 b,Gas Giant,5002
+TOI-3261 b,Sub-Neptune,5003
+TOI-3288 b,Gas Giant,5004
+TOI-329 b,Sub-Neptune,5005
+TOI-332 b,Sub-Neptune,5006
+TOI-3321 b,Gas Giant,5007
+TOI-333 b,Sub-Neptune,5008
+TOI-3331 A b,Gas Giant,5009
+TOI-3353.01,Sub-Neptune,5010
+TOI-3362 b,Gas Giant,5011
+TOI-3364 b,Gas Giant,5012
+TOI-3464 b,Gas Giant,5013
+TOI-3474 b,Gas Giant,5014
+TOI-3486 b,Gas Giant,5015
+TOI-3493 b,Sub-Neptune,5016
+TOI-3523 A b,Gas Giant,5017
+TOI-3568 b,Sub-Neptune,5018
+TOI-3593 b,Gas Giant,5019
+TOI-3629 b,Gas Giant,5020
+TOI-3664 b,Gas Giant,5021
+TOI-3682 b,Gas Giant,5022
+TOI-3688 A b,Gas Giant,5023
+TOI-3693 b,Gas Giant,5024
+TOI-3714 b,Gas Giant,5025
+TOI-375 b,Gas Giant,5026
+TOI-375 c,Gas Giant,5027
+TOI-375 d,Gas Giant,5028
+TOI-3757 b,Gas Giant,5029
+TOI-3785 b,Sub-Neptune,5030
+TOI-3807 b,Gas Giant,5031
+TOI-3819 b,Gas Giant,5032
+TOI-3837 b,Gas Giant,5033
+TOI-3856 b,Gas Giant,5034
+TOI-3862 b,Sub-Neptune,5035
+TOI-3877 b,Gas Giant,5036
+TOI-3884 b,Gas Giant,5037
+TOI-3894 b,Gas Giant,5038
+TOI-3896 b,Sub-Neptune,5039
+TOI-3912 b,Gas Giant,5040
+TOI-3919 b,Gas Giant,5041
+TOI-3976 A b,Gas Giant,5042
+TOI-3980 b,Gas Giant,5043
+TOI-3984 A b,Gas Giant,5044
+TOI-4010 b,Sub-Neptune,5045
+TOI-4010 c,Sub-Neptune,5046
+TOI-4010 d,Gas Giant,5047
+TOI-4010 e,Gas Giant,5048
+TOI-4029 b,Gas Giant,5049
+TOI-4030 b,Sub-Neptune,5050
+TOI-4034 b,Gas Giant,5051
+TOI-406 c,Super-Earth,5052
+TOI-406.01,Sub-Neptune,5053
+TOI-4087 b,Gas Giant,5054
+TOI-411 b,Super-Earth,5055
+TOI-411 c,Sub-Neptune,5056
+TOI-4127 b,Gas Giant,5057
+TOI-4137 b,Gas Giant,5058
+TOI-4145 A b,Gas Giant,5059
+TOI-4153 b,Gas Giant,5060
+TOI-4155 b,Sub-Neptune,5061
+TOI-4156 b,Sub-Neptune,5062
+TOI-4156 c,Sub-Neptune,5063
+TOI-4184 b,Sub-Neptune,5064
+TOI-4201 b,Gas Giant,5065
+TOI-421 b,Sub-Neptune,5066
+TOI-421 c,Sub-Neptune,5067
+TOI-4214 b,Gas Giant,5068
+TOI-4308 b,Sub-Neptune,5069
+TOI-431 b,Super-Earth,5070
+TOI-431 c,Super-Earth,5071
+TOI-431 d,Sub-Neptune,5072
+TOI-4311 b,Super-Earth,5073
+TOI-4311 c,Sub-Neptune,5074
+TOI-4329 b,Gas Giant,5075
+TOI-4336 A b,Sub-Neptune,5076
+TOI-4336 A c,Super-Earth,5077
+TOI-4342 b,Sub-Neptune,5078
+TOI-4342 c,Sub-Neptune,5079
+TOI-4363 b,Super-Earth,5080
+TOI-4364 b,Sub-Neptune,5081
+TOI-4377 b,Gas Giant,5082
+TOI-4379 b,Gas Giant,5083
+TOI-4405 b,Sub-Neptune,5084
+TOI-4406 b,Gas Giant,5085
+TOI-4427 b,Gas Giant,5086
+TOI-4438 b,Sub-Neptune,5087
+TOI-444 b,Sub-Neptune,5088
+TOI-4443.01,Super-Earth,5089
+TOI-4458 b,Gas Giant,5090
+TOI-4463 A b,Gas Giant,5091
+TOI-4465 b,Gas Giant,5092
+TOI-4479 b,Sub-Neptune,5093
+TOI-4487 A b,Gas Giant,5094
+TOI-4495 b,Sub-Neptune,5095
+TOI-4495 c,Sub-Neptune,5096
+TOI-4504 b,Sub-Neptune,5097
+TOI-4504 c,Gas Giant,5098
+TOI-4504 d,Gas Giant,5099
+TOI-4507 b,Gas Giant,5100
+TOI-451 b,Super-Earth,5101
+TOI-451 c,Sub-Neptune,5102
+TOI-451 d,Sub-Neptune,5103
+TOI-4511 b,Sub-Neptune,5104
+TOI-4513 b,Sub-Neptune,5105
+TOI-4515 b,Gas Giant,5106
+TOI-4527.01,Terrestrial,5107
+TOI-4529 b,Super-Earth,5108
+TOI-4551 b,Gas Giant,5109
+TOI-4552 b,Terrestrial,5110
+TOI-4559 b,Super-Earth,5111
+TOI-4561 b,Super-Earth,5112
+TOI-4562 b,Gas Giant,5113
+TOI-4562 c,Gas Giant,5114
+TOI-4578 b,Sub-Neptune,5115
+TOI-4582 b,Gas Giant,5116
+TOI-4588 b,Sub-Neptune,5117
+TOI-4602.01,Sub-Neptune,5118
+TOI-4603 b,Gas Giant,5119
+TOI-4638.01,Sub-Neptune,5120
+TOI-4640 b,Sub-Neptune,5121
+TOI-4662 b,Sub-Neptune,5122
+TOI-4666 b,Gas Giant,5123
+TOI-469.01,Sub-Neptune,5124
+TOI-470 b,Sub-Neptune,5125
+TOI-4734 b,Gas Giant,5126
+TOI-4747 b,Sub-Neptune,5127
+TOI-4773 b,Gas Giant,5128
+TOI-4791 b,Gas Giant,5129
+TOI-4794 b,Gas Giant,5130
+TOI-480 b,Sub-Neptune,5131
+TOI-481 b,Gas Giant,5132
+TOI-4860 b,Gas Giant,5133
+TOI-4898 b,Sub-Neptune,5134
+TOI-4914 b,Gas Giant,5135
+TOI-4930 b,Gas Giant,5136
+TOI-4961 b,Gas Giant,5137
+TOI-4994 b,Gas Giant,5138
+TOI-500 b,Terrestrial,5139
+TOI-5005 b,Gas Giant,5140
+TOI-5007 b,Gas Giant,5141
+TOI-5027 b,Gas Giant,5142
+TOI-5076 b,Sub-Neptune,5143
+TOI-5082.01,Sub-Neptune,5144
+TOI-5108 b,Gas Giant,5145
+TOI-5110 b,Gas Giant,5146
+TOI-512 b,Super-Earth,5147
+TOI-5126 b,Sub-Neptune,5148
+TOI-5126 c,Sub-Neptune,5149
+TOI-5153 b,Gas Giant,5150
+TOI-5159 b,Super-Earth,5151
+TOI-5160 b,Sub-Neptune,5152
+TOI-5174 b,Sub-Neptune,5153
+TOI-5181 A b,Gas Giant,5154
+TOI-519 b,Gas Giant,5155
+TOI-5205 b,Gas Giant,5156
+TOI-521 b,Super-Earth,5157
+TOI-5210 b,Gas Giant,5158
+TOI-5232 b,Gas Giant,5159
+TOI-5238 b,Sub-Neptune,5160
+TOI-5261 b,Gas Giant,5161
+TOI-5292 A b,Gas Giant,5162
+TOI-5293 A b,Gas Giant,5163
+TOI-530 b,Gas Giant,5164
+TOI-5300 b,Gas Giant,5165
+TOI-5301 b,Gas Giant,5166
+TOI-5319 b,Sub-Neptune,5167
+TOI-532 b,Sub-Neptune,5168
+TOI-5322 b,Gas Giant,5169
+TOI-5335 b,Sub-Neptune,5170
+TOI-5340 b,Gas Giant,5171
+TOI-5344 b,Gas Giant,5172
+TOI-5349 b,Gas Giant,5173
+TOI-5350 b,Gas Giant,5174
+TOI-5380 b,Sub-Neptune,5175
+TOI-5386 A b,Gas Giant,5176
+TOI-5388.01,Terrestrial,5177
+TOI-5398 b,Gas Giant,5178
+TOI-5398 c,Sub-Neptune,5179
+TOI-540 b,Terrestrial,5180
+TOI-5422 b,Gas Giant,5181
+TOI-544 b,Sub-Neptune,5182
+TOI-5486 b,Sub-Neptune,5183
+TOI-5489 b,Super-Earth,5184
+TOI-5489 c,Super-Earth,5185
+TOI-5502 b,Sub-Neptune,5186
+TOI-5515 b,Sub-Neptune,5187
+TOI-5532 b,Sub-Neptune,5188
+TOI-5542 b,Gas Giant,5189
+TOI-5573 b,Gas Giant,5190
+TOI-558 b,Gas Giant,5191
+TOI-559 b,Gas Giant,5192
+TOI-5592 b,Gas Giant,5193
+TOI-5595 b,Sub-Neptune,5194
+TOI-5599 b,Gas Giant,5195
+TOI-5605 b,Sub-Neptune,5196
+TOI-561 b,Super-Earth,5197
+TOI-561 c,Sub-Neptune,5198
+TOI-561 d,Sub-Neptune,5199
+TOI-561 e,Sub-Neptune,5200
+TOI-5614 b,Sub-Neptune,5201
+TOI-5624 b,Sub-Neptune,5202
+TOI-5624 c,Sub-Neptune,5203
+TOI-5624 d,Sub-Neptune,5204
+TOI-5624 e,Sub-Neptune,5205
+TOI-5624 f,Sub-Neptune,5206
+TOI-5628 A b,Gas Giant,5207
+TOI-5630 b,Sub-Neptune,5208
+TOI-564 b,Gas Giant,5209
+TOI-5678 b,Sub-Neptune,5210
+TOI-5688 A b,Gas Giant,5211
+TOI-5704 b,Sub-Neptune,5212
+TOI-5713 b,Super-Earth,5213
+TOI-5716 b,Terrestrial,5214
+TOI-5726.01,Sub-Neptune,5215
+TOI-5728 b,Super-Earth,5216
+TOI-5734 b,Sub-Neptune,5217
+TOI-5736 b,Super-Earth,5218
+TOI-5777 b,Sub-Neptune,5219
+TOI-5786 b,Gas Giant,5220
+TOI-5788 b,Super-Earth,5221
+TOI-5788 c,Sub-Neptune,5222
+TOI-5789 b,Super-Earth,5223
+TOI-5789 c,Sub-Neptune,5224
+TOI-5789 d,Super-Earth,5225
+TOI-5789 e,Sub-Neptune,5226
+TOI-5795 b,Sub-Neptune,5227
+TOI-5799 b,Super-Earth,5228
+TOI-5799 c,Super-Earth,5229
+TOI-5800 b,Sub-Neptune,5230
+TOI-5803 b,Sub-Neptune,5231
+TOI-5817 b,Sub-Neptune,5232
+TOI-5882 b,Gas Giant,5233
+TOI-5916 b,Gas Giant,5234
+TOI-5926 b,Gas Giant,5235
+TOI-5938 b,Sub-Neptune,5236
+TOI-6000 b,Terrestrial,5237
+TOI-6002 b,Super-Earth,5238
+TOI-6016 b,Gas Giant,5239
+TOI-6019 b,Gas Giant,5240
+TOI-6029 b,Gas Giant,5241
+TOI-6034 b,Gas Giant,5242
+TOI-6038 A b,Gas Giant,5243
+TOI-6041 b,Sub-Neptune,5244
+TOI-6041 c,Gas Giant,5245
+TOI-6054.01,Sub-Neptune,5246
+TOI-6054.02,Sub-Neptune,5247
+TOI-6080 b,Sub-Neptune,5248
+TOI-6086 b,Terrestrial,5249
+TOI-6109 b,Sub-Neptune,5250
+TOI-6109 c,Sub-Neptune,5251
+TOI-6130 b,Gas Giant,5252
+TOI-615 b,Gas Giant,5253
+TOI-620 b,Sub-Neptune,5254
+TOI-622 b,Gas Giant,5255
+TOI-6223 b,Sub-Neptune,5256
+TOI-6255 b,Terrestrial,5257
+TOI-628 b,Gas Giant,5258
+TOI-6281 b,Super-Earth,5259
+TOI-6303 b,Gas Giant,5260
+TOI-6324 b,Terrestrial,5261
+TOI-6330 b,Gas Giant,5262
+TOI-6383 A b,Gas Giant,5263
+TOI-6393 b,Sub-Neptune,5264
+TOI-640 b,Gas Giant,5265
+TOI-6420 b,Gas Giant,5266
+TOI-6448 b,Gas Giant,5267
+TOI-6478 b,Sub-Neptune,5268
+TOI-654.01,Sub-Neptune,5269
+TOI-6564 b,Gas Giant,5270
+TOI-6628 b,Gas Giant,5271
+TOI-663 b,Sub-Neptune,5272
+TOI-663 c,Sub-Neptune,5273
+TOI-663 d,Super-Earth,5274
+TOI-6651 b,Sub-Neptune,5275
+TOI-6677 b,Sub-Neptune,5276
+TOI-669 b,Sub-Neptune,5277
+TOI-6692 b,Gas Giant,5278
+TOI-6695 b,Gas Giant,5279
+TOI-6695 c,Gas Giant,5280
+TOI-6699 b,Sub-Neptune,5281
+TOI-6707 b,Sub-Neptune,5282
+TOI-6716 b,Terrestrial,5283
+TOI-672 b,Sub-Neptune,5284
+TOI-674 b,Sub-Neptune,5285
+TOI-677 b,Gas Giant,5286
+TOI-682.01,Sub-Neptune,5287
+TOI-6884 b,Gas Giant,5288
+TOI-6894 b,Gas Giant,5289
+TOI-6954 b,Sub-Neptune,5290
+TOI-697 b,Sub-Neptune,5291
+TOI-700 b,Terrestrial,5292
+TOI-700 c,Sub-Neptune,5293
+TOI-700 d,Terrestrial,5294
+TOI-700 e,Terrestrial,5295
+TOI-7008 b,Sub-Neptune,5296
+TOI-7009 b,Sub-Neptune,5297
+TOI-7041 b,Gas Giant,5298
+TOI-707 b,Sub-Neptune,5299
+TOI-712 b,Sub-Neptune,5300
+TOI-712 c,Sub-Neptune,5301
+TOI-712 d,Sub-Neptune,5302
+TOI-7149 b,Gas Giant,5303
+TOI-715 b,Super-Earth,5304
+TOI-7155 b,Sub-Neptune,5305
+TOI-7166 b,Sub-Neptune,5306
+TOI-733 b,Super-Earth,5307
+TOI-7333 b,Sub-Neptune,5308
+TOI-7384 b,Sub-Neptune,5309
+TOI-7510 b,Gas Giant,5310
+TOI-7510 c,Gas Giant,5311
+TOI-7510 d,Gas Giant,5312
+TOI-756 b,Sub-Neptune,5313
+TOI-756 c,Gas Giant,5314
+TOI-757 b,Sub-Neptune,5315
+TOI-762 A b,Gas Giant,5316
+TOI-763 b,Sub-Neptune,5317
+TOI-763 c,Sub-Neptune,5318
+TOI-771 b,Super-Earth,5319
+TOI-771 c,Super-Earth,5320
+TOI-776 b,Super-Earth,5321
+TOI-776 c,Sub-Neptune,5322
+TOI-778 b,Gas Giant,5323
+TOI-784 b,Super-Earth,5324
+TOI-791 b,Gas Giant,5325
+TOI-791 c,Gas Giant,5326
+TOI-799 b,Sub-Neptune,5327
+TOI-808 b,Sub-Neptune,5328
+TOI-813 b,Gas Giant,5329
+TOI-815 b,Sub-Neptune,5330
+TOI-815 c,Sub-Neptune,5331
+TOI-824 b,Sub-Neptune,5332
+TOI-833 b,Super-Earth,5333
+TOI-836 b,Super-Earth,5334
+TOI-836.01,Sub-Neptune,5335
+TOI-837 b,Gas Giant,5336
+TOI-849 b,Sub-Neptune,5337
+TOI-858 B b,Gas Giant,5338
+TOI-871 b,Super-Earth,5339
+TOI-880 c,Sub-Neptune,5340
+TOI-880.02,Sub-Neptune,5341
+TOI-883 b,Gas Giant,5342
+TOI-892 b,Gas Giant,5343
+TOI-904 b,Sub-Neptune,5344
+TOI-904 c,Sub-Neptune,5345
+TOI-905 b,Gas Giant,5346
+TOI-907.01,Gas Giant,5347
+TOI-908 b,Sub-Neptune,5348
+TOI-912 b,Super-Earth,5349
+TOI-913 b,Sub-Neptune,5350
+TOI-921 b,Sub-Neptune,5351
+TOI-929 b,Sub-Neptune,5352
+TOI-938 b,Sub-Neptune,5353
+TOI-941 b,Gas Giant,5354
+TOI-954 b,Gas Giant,5355
+TOI-969 b,Sub-Neptune,5356
+TOI-969 c,Gas Giant,5357
+TRAPPIST-1 b,Terrestrial,5358
+TRAPPIST-1 c,Terrestrial,5359
+TRAPPIST-1 d,Terrestrial,5360
+TRAPPIST-1 e,Terrestrial,5361
+TRAPPIST-1 f,Terrestrial,5362
+TRAPPIST-1 g,Terrestrial,5363
+TRAPPIST-1 h,Terrestrial,5364
+TWA 7 b,Gas Giant,5365
+TYC 0434-04538-1 b,Gas Giant,5366
+TYC 1422-614-1 b,Gas Giant,5367
+TYC 1422-614-1 c,Gas Giant,5368
+TYC 2187-512-1 b,Gas Giant,5369
+TYC 3318-01333-1 b,Gas Giant,5370
+TYC 3667-1280-1 b,Gas Giant,5371
+TYC 4282-00605-1 b,Gas Giant,5372
+TYC 8998-760-1 b,Gas Giant,5373
+TYC 8998-760-1 c,Gas Giant,5374
+Teegarden's Star b,Terrestrial,5375
+Teegarden's Star c,Terrestrial,5376
+Teegarden's Star d,Terrestrial,5377
+TrES-1 b,Gas Giant,5378
+TrES-2 b,Gas Giant,5379
+TrES-3 b,Gas Giant,5380
+TrES-4 b,Gas Giant,5381
+TrES-5 b,Gas Giant,5382
+UCAC3 113-933 b,Gas Giant,5383
+USco CTIO 108 b,Gas Giant,5384
+USco1556 b,Gas Giant,5385
+USco1621 b,Gas Giant,5386
+V0391 Peg b,Gas Giant,5387
+V1298 Tau b,Gas Giant,5388
+V1298 Tau c,Sub-Neptune,5389
+V1298 Tau d,Gas Giant,5390
+V1298 Tau e,Gas Giant,5391
+V830 Tau b,Gas Giant,5392
+VHS J125601.92-125723.9 b,Gas Giant,5393
+WASP-1 b,Gas Giant,5394
+WASP-10 b,Gas Giant,5395
+WASP-100 b,Gas Giant,5396
+WASP-101 b,Gas Giant,5397
+WASP-102 b,Gas Giant,5398
+WASP-103 b,Gas Giant,5399
+WASP-104 b,Gas Giant,5400
+WASP-105 b,Gas Giant,5401
+WASP-106 b,Gas Giant,5402
+WASP-107 b,Gas Giant,5403
+WASP-108 b,Gas Giant,5404
+WASP-11 b,Gas Giant,5405
+WASP-110 b,Gas Giant,5406
+WASP-113 b,Gas Giant,5407
+WASP-114 b,Gas Giant,5408
+WASP-116 b,Gas Giant,5409
+WASP-117 b,Gas Giant,5410
+WASP-118 b,Gas Giant,5411
+WASP-119 b,Gas Giant,5412
+WASP-12 b,Gas Giant,5413
+WASP-120 b,Gas Giant,5414
+WASP-121 b,Gas Giant,5415
+WASP-123 b,Gas Giant,5416
+WASP-124 b,Gas Giant,5417
+WASP-126 b,Gas Giant,5418
+WASP-127 b,Gas Giant,5419
+WASP-129 b,Gas Giant,5420
+WASP-13 b,Gas Giant,5421
+WASP-130 b,Gas Giant,5422
+WASP-131 b,Gas Giant,5423
+WASP-132 b,Gas Giant,5424
+WASP-132 c,Super-Earth,5425
+WASP-132 d,Gas Giant,5426
+WASP-133 b,Gas Giant,5427
+WASP-135 b,Gas Giant,5428
+WASP-136 b,Gas Giant,5429
+WASP-138 b,Gas Giant,5430
+WASP-139 b,Gas Giant,5431
+WASP-14 b,Gas Giant,5432
+WASP-140 b,Gas Giant,5433
+WASP-141 b,Gas Giant,5434
+WASP-142 b,Gas Giant,5435
+WASP-144 b,Gas Giant,5436
+WASP-145 A b,Gas Giant,5437
+WASP-147 b,Gas Giant,5438
+WASP-148 b,Gas Giant,5439
+WASP-148 c,Gas Giant,5440
+WASP-149 b,Gas Giant,5441
+WASP-15 b,Gas Giant,5442
+WASP-150 b,Gas Giant,5443
+WASP-151 b,Gas Giant,5444
+WASP-153 b,Gas Giant,5445
+WASP-154 b,Gas Giant,5446
+WASP-155 b,Gas Giant,5447
+WASP-156 b,Gas Giant,5448
+WASP-157 b,Gas Giant,5449
+WASP-158 b,Gas Giant,5450
+WASP-159 b,Gas Giant,5451
+WASP-16 b,Gas Giant,5452
+WASP-160 B b,Gas Giant,5453
+WASP-161 b,Gas Giant,5454
+WASP-162 b,Gas Giant,5455
+WASP-163 b,Gas Giant,5456
+WASP-164 b,Gas Giant,5457
+WASP-165 b,Gas Giant,5458
+WASP-166 b,Gas Giant,5459
+WASP-168 b,Gas Giant,5460
+WASP-169 b,Gas Giant,5461
+WASP-17 b,Gas Giant,5462
+WASP-170 b,Gas Giant,5463
+WASP-171 b,Gas Giant,5464
+WASP-172 b,Gas Giant,5465
+WASP-173 A b,Gas Giant,5466
+WASP-174 b,Gas Giant,5467
+WASP-175 b,Gas Giant,5468
+WASP-176 b,Gas Giant,5469
+WASP-177 b,Gas Giant,5470
+WASP-178 b,Gas Giant,5471
+WASP-18 b,Gas Giant,5472
+WASP-180 A b,Gas Giant,5473
+WASP-181 b,Gas Giant,5474
+WASP-182 b,Gas Giant,5475
+WASP-183 b,Gas Giant,5476
+WASP-184 b,Gas Giant,5477
+WASP-185 b,Gas Giant,5478
+WASP-186 b,Gas Giant,5479
+WASP-187 b,Gas Giant,5480
+WASP-188 b,Gas Giant,5481
+WASP-189 b,Gas Giant,5482
+WASP-19 b,Gas Giant,5483
+WASP-190 b,Gas Giant,5484
+WASP-192 b,Gas Giant,5485
+WASP-193 b,Gas Giant,5486
+WASP-194 b,Gas Giant,5487
+WASP-195 b,Gas Giant,5488
+WASP-197 b,Gas Giant,5489
+WASP-2 b,Gas Giant,5490
+WASP-20 b,Gas Giant,5491
+WASP-21 b,Gas Giant,5492
+WASP-22 b,Gas Giant,5493
+WASP-23 b,Gas Giant,5494
+WASP-24 b,Gas Giant,5495
+WASP-25 b,Gas Giant,5496
+WASP-26 b,Gas Giant,5497
+WASP-28 b,Gas Giant,5498
+WASP-29 b,Gas Giant,5499
+WASP-3 b,Gas Giant,5500
+WASP-31 b,Gas Giant,5501
+WASP-32 b,Gas Giant,5502
+WASP-33 b,Gas Giant,5503
+WASP-34 b,Gas Giant,5504
+WASP-35 b,Gas Giant,5505
+WASP-36 b,Gas Giant,5506
+WASP-37 b,Gas Giant,5507
+WASP-38 b,Gas Giant,5508
+WASP-39 b,Gas Giant,5509
+WASP-4 b,Gas Giant,5510
+WASP-41 b,Gas Giant,5511
+WASP-41 c,Gas Giant,5512
+WASP-42 b,Gas Giant,5513
+WASP-43 b,Gas Giant,5514
+WASP-44 b,Gas Giant,5515
+WASP-45 b,Gas Giant,5516
+WASP-46 b,Gas Giant,5517
+WASP-47 b,Gas Giant,5518
+WASP-47 d,Sub-Neptune,5519
+WASP-47 e,Super-Earth,5520
+WASP-48 b,Gas Giant,5521
+WASP-49 b,Gas Giant,5522
+WASP-5 b,Gas Giant,5523
+WASP-50 b,Gas Giant,5524
+WASP-52 b,Gas Giant,5525
+WASP-53 b,Gas Giant,5526
+WASP-54 b,Gas Giant,5527
+WASP-55 b,Gas Giant,5528
+WASP-56 b,Gas Giant,5529
+WASP-57 b,Gas Giant,5530
+WASP-58 b,Gas Giant,5531
+WASP-59 b,Gas Giant,5532
+WASP-6 b,Gas Giant,5533
+WASP-60 b,Gas Giant,5534
+WASP-61 b,Gas Giant,5535
+WASP-62 b,Gas Giant,5536
+WASP-63 b,Gas Giant,5537
+WASP-64 b,Gas Giant,5538
+WASP-65 b,Gas Giant,5539
+WASP-66 b,Gas Giant,5540
+WASP-67 b,Gas Giant,5541
+WASP-68 b,Gas Giant,5542
+WASP-69 b,Gas Giant,5543
+WASP-7 b,Gas Giant,5544
+WASP-70 A b,Gas Giant,5545
+WASP-71 b,Gas Giant,5546
+WASP-72 b,Gas Giant,5547
+WASP-73 b,Gas Giant,5548
+WASP-74 b,Gas Giant,5549
+WASP-75 b,Gas Giant,5550
+WASP-76 b,Gas Giant,5551
+WASP-77 A b,Gas Giant,5552
+WASP-78 b,Gas Giant,5553
+WASP-79 b,Gas Giant,5554
+WASP-8 b,Gas Giant,5555
+WASP-8 c,Gas Giant,5556
+WASP-80 b,Gas Giant,5557
+WASP-81 b,Gas Giant,5558
+WASP-82 b,Gas Giant,5559
+WASP-83 b,Gas Giant,5560
+WASP-84 b,Gas Giant,5561
+WASP-84 c,Super-Earth,5562
+WASP-85 A b,Gas Giant,5563
+WASP-87 b,Gas Giant,5564
+WASP-88 b,Gas Giant,5565
+WASP-89 b,Gas Giant,5566
+WASP-90 b,Gas Giant,5567
+WASP-91 b,Gas Giant,5568
+WASP-92 b,Gas Giant,5569
+WASP-93 b,Gas Giant,5570
+WASP-94 A b,Gas Giant,5571
+WASP-94 B b,Gas Giant,5572
+WASP-95 b,Gas Giant,5573
+WASP-96 b,Gas Giant,5574
+WASP-97 b,Gas Giant,5575
+WASP-98 b,Gas Giant,5576
+WASP-99 b,Gas Giant,5577
+WD 0806-661 b,Gas Giant,5578
+WD 1856+534 b,Gas Giant,5579
+WISEP J121756.91+162640.2 A b,Gas Giant,5580
+WISPIT 1 b,Gas Giant,5581
+WISPIT 1 c,Gas Giant,5582
+WISPIT 2 b,Gas Giant,5583
+WISPIT 2 c,Gas Giant,5584
+WTS-1 b,Gas Giant,5585
+WTS-2 b,Gas Giant,5586
+Wendelstein-1 b,Gas Giant,5587
+Wendelstein-2 b,Gas Giant,5588
+Wolf 1061 b,Terrestrial,5589
+Wolf 1061 c,Super-Earth,5590
+Wolf 1061 d,Sub-Neptune,5591
+Wolf 1069 b,Terrestrial,5592
+Wolf 327 b,Terrestrial,5593
+Wolf 503 b,Sub-Neptune,5594
+XO-1 b,Gas Giant,5595
+XO-2 N b,Gas Giant,5596
+XO-2 S b,Gas Giant,5597
+XO-2 S c,Gas Giant,5598
+XO-2 S d,Gas Giant,5599
+XO-3 b,Gas Giant,5600
+XO-4 b,Gas Giant,5601
+XO-5 b,Gas Giant,5602
+XO-6 b,Gas Giant,5603
+XO-7 b,Gas Giant,5604
+YZ Cet b,Terrestrial,5605
+YZ Cet c,Terrestrial,5606
+YZ Cet d,Terrestrial,5607
+alf Ari b,Gas Giant,5608
+alf Tau b,Gas Giant,5609
+bet Cnc b,Gas Giant,5610
+bet Pic b,Gas Giant,5611
+bet Pic c,Gas Giant,5612
+bet Pic d,Gas Giant,5613
+bet UMi b,Gas Giant,5614
+eps CrB b,Gas Giant,5615
+eps Eri b,Gas Giant,5616
+eps Ind A b,Gas Giant,5617
+eps Tau b,Gas Giant,5618
+gam Cep b,Gas Giant,5619
+gam Lib b,Gas Giant,5620
+gam Lib c,Gas Giant,5621
+gam Psc b,Gas Giant,5622
+gam1 Leo b,Gas Giant,5623
+iot Dra b,Gas Giant,5624
+iot Dra c,Gas Giant,5625
+kap And b,Gas Giant,5626
+kap CrB b,Gas Giant,5627
+mu Leo b,Gas Giant,5628
+nu Oct A b,Gas Giant,5629
+nu Oph b,Gas Giant,5630
+nu Oph c,Gas Giant,5631
+ome Ser b,Gas Giant,5632
+omi CrB b,Gas Giant,5633
+omi UMa b,Gas Giant,5634
+pi Men c,Sub-Neptune,5635
+pi Men d,Sub-Neptune,5636
+psi1 Dra B b,Gas Giant,5637
+rho CrB b,Gas Giant,5638
+rho CrB c,Sub-Neptune,5639
+rho CrB e,Super-Earth,5640
+tau Boo b,Gas Giant,5641
+tau Cet f,Super-Earth,5642
+tau Cet g,Terrestrial,5643
+tau Cet h,Terrestrial,5644
+tau Gem b,Gas Giant,5645
+ups And b,Gas Giant,5646
+ups And c,Gas Giant,5647
+ups And d,Gas Giant,5648
+ups Leo b,Gas Giant,5649
+xi Aql b,Gas Giant,5650

@@ -1,0 +1,11 @@
+discoverymethod,DiscoveryMethodID
+Radial Velocity,1
+Imaging,2
+Eclipse Timing Variations,3
+Transit,4
+Astrometry,5
+Microlensing,6
+Disk Kinematics,7
+Transit Timing Variations,8
+Orbital Brightness Modulation,9
+Pulsation Timing Variations,10

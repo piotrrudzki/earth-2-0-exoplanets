@@ -1,0 +1,16 @@
+# Power BI Project (.pbip) - pliki lokalne, nie do repo
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+*.pbix.bak
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# System
+.DS_Store
+Thumbs.db
+desktop.ini
