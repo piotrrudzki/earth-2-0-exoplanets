@@ -1,0 +1,33 @@
+{
+  "name": "Earth 2.0 Space",
+  "dataColors": ["#4FD1E8", "#F2B64B", "#7C83FF", "#E86FA8", "#C9B8FF", "#3B4396", "#E8D18A", "#9BC4FF"],
+  "background": "#10173A",
+  "foreground": "#E8ECFF",
+  "tableAccent": "#4FD1E8",
+  "good": "#4FD1E8",
+  "neutral": "#F2B64B",
+  "bad": "#E86F6F",
+  "textClasses": {
+    "callout": { "fontSize": 30, "fontFace": "Segoe UI Semibold", "color": "#E8ECFF" },
+    "title": { "fontSize": 14, "fontFace": "Segoe UI Semibold", "color": "#E8ECFF" },
+    "header": { "fontSize": 13, "fontFace": "Segoe UI Semibold", "color": "#E8ECFF" },
+    "label": { "fontSize": 11, "fontFace": "Segoe UI", "color": "#9AA3D0" }
+  },
+  "visualStyles": {
+    "page": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#070B1F" } }, "transparency": 0 }],
+        "outspace": [{ "color": { "solid": { "color": "#070B1F" } } }]
+      }
+    },
+    "*": {
+      "*": {
+        "background": [{ "show": true, "color": { "solid": { "color": "#10173A" } }, "transparency": 0 }],
+        "border": [{ "show": true, "color": { "solid": { "color": "#232C5C" } }, "radius": 12 }],
+        "dropShadow": [{ "show": false }],
+        "title": [{ "show": true, "fontColor": { "solid": { "color": "#E8ECFF" } }, "fontSize": 14, "fontFamily": "Segoe UI Semibold" }],
+        "visualHeader": [{ "background": { "solid": { "color": "#10173A" } }, "foreground": { "solid": { "color": "#9AA3D0" } } }]
+      }
+    }
+  }
+}

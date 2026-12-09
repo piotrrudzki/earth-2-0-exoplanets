@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Earth20"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "a4fea59a-2b94-45ba-a8c9-5802efdff0a1"
+  }
+}
