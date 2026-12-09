@@ -3,6 +3,9 @@
 **/.pbi/cache.abf
 *.pbix.bak
 
+# Practice file (interview exercises) - kept outside the repo
+powerbi/exercises.pbix
+
 # Python
 __pycache__/
 *.pyc

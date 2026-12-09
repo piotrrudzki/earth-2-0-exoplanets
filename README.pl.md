@@ -17,10 +17,26 @@ Ustalenia i decyzje dotyczące jakości danych (wartości odstające, klasy widm
 ## Model danych
 Schemat gwiazdy: tabela faktów `fact_exoplanet_metrics` (ziarno: planeta) i 4 wymiary:
 `dim_planet`, `dim_star`, `dim_discovery`, `dim_calendar`.
-_Diagram i opis relacji – do uzupełnienia._
+| Z (wiele) | Do (jeden) | Klucz | Kierunek filtrowania |
+|---|---|---|---|
+| `fact_exoplanet_metrics` | `dim_planet` | `PlanetID` | jeden |
+| `fact_exoplanet_metrics` | `dim_star` | `StarID` | jeden |
+| `fact_exoplanet_metrics` | `dim_discovery` | `DiscoveryMethodID` | jeden |
+| `fact_exoplanet_metrics` | `dim_calendar` | `DiscoveryYear` → `Year` | jeden |
+
+Miary są w osobnej tabeli `_Measures`.
 
 ## R2.0 score
-_Opis wskaźnika – do uzupełnienia po etapie 2._
+Wynik od 0 do 100, liczony w Pythonie (`python/earth20_score.py`) i ładowany do Power BI jako kolumna:
+
+| Składnik | Punkty | Zasada |
+|---|---|---|
+| ESI | 50 | Earth Similarity Index (0–1) × 50 |
+| Strefa umiarkowana | 25 | pełne punkty dla temperatury równowagowej 180–270 K, liniowy spadek do 0 w ciągu 50 K poza strefą |
+| Typ planety | 15 | Terrestrial 15, Super-Earth 10, Sub-Neptune 3, Gas Giant 0 |
+| Gwiazda | 10 | podobieństwo temperatury gwiazdy do Słońca (5778 K) |
+
+Wagi i progi to założenia projektu, nie standard naukowy.
 
 ## Zrzuty ekranu
 _Do uzupełnienia._
