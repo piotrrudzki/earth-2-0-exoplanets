@@ -1,0 +1,16 @@
+relationship d8aa8e6e-3429-8ce3-640b-02501b5f5ac0
+	fromColumn: fact_exoplanet_metrics.StarID
+	toColumn: dim_star.StarID
+
+relationship 375c1d00-4e15-0f82-1838-acbc1f424419
+	fromColumn: fact_exoplanet_metrics.DiscoveryMethodID
+	toColumn: dim_discovery.DiscoveryMethodID
+
+relationship 730501e9-6f20-a2f3-1be5-2cec0fda1e89
+	fromColumn: fact_exoplanet_metrics.DiscoveryYear
+	toColumn: dim_calendar.Year
+
+relationship 18622a2c-75b5-15a1-879a-f754ac9865f3
+	fromColumn: fact_exoplanet_metrics.PlanetID
+	toColumn: dim_planet.PlanetID
+

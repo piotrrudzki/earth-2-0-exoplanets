@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Earth20"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "1bb1e6e1-0491-4a53-b5cd-3a98944e202b"
+  }
+}

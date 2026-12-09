@@ -1,0 +1,99 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 284,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 476,
+            "y": 382
+          },
+          "nodeIndex": "fact_exoplanet_metrics",
+          "nodeLineageTag": "ca76b097-c978-49dd-b883-3843404cf80e",
+          "size": {
+            "height": 363,
+            "width": 234
+          },
+          "zIndex": 1
+        },
+        {
+          "location": {
+            "x": 17,
+            "y": 0
+          },
+          "nodeIndex": "dim_star",
+          "nodeLineageTag": "d01ee854-7701-4bf6-a8f1-1cd6bf22d21b",
+          "size": {
+            "height": 291,
+            "width": 234
+          },
+          "zIndex": 2
+        },
+        {
+          "location": {
+            "x": 295,
+            "y": 0
+          },
+          "nodeIndex": "dim_planet",
+          "nodeLineageTag": "e3275a78-1e00-43bc-81bb-5f7ad96d5a32",
+          "size": {
+            "height": 291,
+            "width": 234
+          },
+          "zIndex": 3
+        },
+        {
+          "location": {
+            "x": 615,
+            "y": 9
+          },
+          "nodeIndex": "dim_discovery",
+          "nodeLineageTag": "2ee3c2ed-92c4-408c-b5c9-a99041a39bfd",
+          "size": {
+            "height": 282,
+            "width": 234
+          },
+          "zIndex": 4
+        },
+        {
+          "location": {
+            "x": 950,
+            "y": 0
+          },
+          "nodeIndex": "dim_calendar",
+          "nodeLineageTag": "361a714a-515c-4fa2-bfb2-9b341f2af614",
+          "size": {
+            "height": 285,
+            "width": 234
+          },
+          "zIndex": 5
+        },
+        {
+          "location": {
+            "x": 1217,
+            "y": 272.5
+          },
+          "nodeIndex": "_Measures",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 6
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}

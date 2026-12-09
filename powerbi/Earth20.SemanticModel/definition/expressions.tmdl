@@ -1,0 +1,9 @@
+expression pDataFolder =
+		let
+		    Source = "C:\Users\prudz\Desktop\EARTH 2.0 NEW PROJECT\data\" meta [IsParameterQuery = true, IsParameterQueryRequired = false, Type = type text]
+		in
+		    Source
+	lineageTag: be0534b1-64cb-4f0b-803f-0a675c81b14f
+
+	annotation PBI_ResultType = Text
+

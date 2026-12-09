@@ -1,0 +1,45 @@
+table dim_calendar
+	lineageTag: 361a714a-515c-4fa2-bfb2-9b341f2af614
+
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: 594425f1-338b-4d89-a02e-a13bef16269c
+		summarizeBy: none
+		sourceColumn: Year
+
+		annotation SummarizationSetBy = Automatic
+
+	column Decade
+		dataType: int64
+		formatString: 0
+		lineageTag: b5cca577-855e-4aee-bb23-7dcc202fe5ac
+		summarizeBy: none
+		sourceColumn: Decade
+
+		annotation SummarizationSetBy = Automatic
+
+	column DecadeLabel
+		dataType: string
+		lineageTag: 8ef9f148-f9e9-4933-b23e-28422601913b
+		summarizeBy: none
+		sourceColumn: DecadeLabel
+		sortByColumn: Decade
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_calendar = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(pDataFolder & "dim_calendar.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"Year", Int64.Type}, {"Decade", Int64.Type}}, "en-US"),
+				    AddedLabel = Table.AddColumn(Typed, "DecadeLabel", each Text.From([Decade]) & "s", type text)
+				in
+				    AddedLabel
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,118 @@
+table _Measures
+	lineageTag: 1df4a245-41ba-462b-8c86-d28365584356
+
+	measure Planets = COUNTROWS ( fact_exoplanet_metrics )
+		formatString: #,0
+		lineageTag: ca487a4e-09ed-45c6-8795-4c2165add846
+
+	measure 'Host Stars' = DISTINCTCOUNT ( fact_exoplanet_metrics[StarID] )
+		formatString: #,0
+		lineageTag: 9ecba92c-9cef-46e4-b8c8-9509a0f45409
+
+	measure 'Terrestrial Planets' =
+			
+			CALCULATE ( [Planets], dim_planet[PlanetClass] = "Terrestrial" )
+		formatString: 0
+		lineageTag: 5987bce9-497f-4939-b0cb-cce81fda1ff9
+
+	measure 'Terrestrial %' = DIVIDE ( [Terrestrial Planets], [Planets] )
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: f8dcc980-dcb0-45ca-8169-0419b7a7f0db
+
+	measure 'Temperate Zone Planets' =
+			
+			CALCULATE ( [Planets], fact_exoplanet_metrics[IsInTemperateZone] = 1 )
+		formatString: 0
+		lineageTag: b5aa3afa-7cf5-42dd-8a8f-5c8f06a5467e
+
+	measure 'Temperate Zone %' = DIVIDE ( [Temperate Zone Planets], [Planets] )
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: f1bd185d-f3ab-44a9-a947-072c6ce8ffc9
+
+	measure 'Discovery Methods' = DISTINCTCOUNT ( fact_exoplanet_metrics[DiscoveryMethodID] )
+		formatString: 0
+		lineageTag: 40e50d3a-203d-47ee-b12b-5eb2c814c57d
+
+	measure 'Planets Cumulative' =
+			
+			VAR _lastYear = MAX ( dim_calendar[Year] )
+			RETURN
+			    CALCULATE (
+			        [Planets],
+			        dim_calendar[Year] <= _lastYear,
+			        ALL ( dim_calendar )
+			    )
+		formatString: #,0
+		lineageTag: 2ce8b891-cd54-4a5c-bfd8-08e1ba734ca7
+
+	measure 'Method Share' =
+			
+			DIVIDE ( [Planets], CALCULATE ( [Planets], ALL ( dim_discovery ) ) )
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: 26411e0e-113a-421a-a7dc-9c95d1e0ebf8
+
+	measure 'Discovery Years' =
+			
+			MIN ( fact_exoplanet_metrics[DiscoveryYear] ) & "–"
+			    & MAX ( fact_exoplanet_metrics[DiscoveryYear] )
+		lineageTag: a515fbe9-d6ea-4676-b6c1-d428ac268929
+
+	measure 'Peak Label' =
+			
+			IF ( [Planets] >= 500, FORMAT ( [Planets], "#,0" ) )
+		lineageTag: b23fd703-975a-4cd0-8d58-13ef5e1d10d0
+
+	measure 'Cumulative Label' =
+			
+			VAR _lastYear = CALCULATE ( MAX ( fact_exoplanet_metrics[DiscoveryYear] ), ALL ( dim_calendar ) )
+			RETURN
+			    IF ( MAX ( dim_calendar[Year] ) = _lastYear,
+			         FORMAT ( [Planets Cumulative], "#,0" ) & " total" )
+		lineageTag: f8dab9bd-eee3-4a0e-9bf6-5dbe0f6b2df4
+
+	measure 'Method Label' =
+			
+			FORMAT ( [Planets], "#,0" ) & "  ·  " & FORMAT ( [Method Share], "0.0%" )
+		lineageTag: 57247c14-bbe4-4457-a7d2-685568b37c5e
+
+	measure 'Method Axis Max' =
+			
+			MAXX ( ALLSELECTED ( dim_discovery[MethodGroup] ), [Planets] ) * 1.45
+		lineageTag: cd646c55-49d0-4350-a5fc-1455851ec528
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Planet Type Share' =
+			
+			DIVIDE (
+			    [Planets],
+			    CALCULATE ( [Planets], ALL ( dim_planet[PlanetClass], dim_planet[PlanetClassOrder] ) )
+			)
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: f84ccd45-412e-490e-afda-e11475a2f0ea
+
+	measure 'Star Class Share' =
+			
+			DIVIDE (
+			    [Host Stars],
+			    CALCULATE ( [Host Stars], ALL ( dim_star[SpectralClass], dim_star[SpectralClassOrder] ) )
+			)
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: ccebe05f-7e2b-4215-b12b-19322db0aeb0
+
+	column Column
+		isHidden
+		formatString: 0
+		lineageTag: a849b779-23a3-4e00-9201-799f40cd71a8
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Column]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition _Measures = calculated
+		mode: import
+		source = Row("Column", BLANK())
+
+	annotation PBI_Id = 02d81c6ccaee4cd88f4030a60899d80d
+

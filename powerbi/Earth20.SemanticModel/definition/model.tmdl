@@ -1,0 +1,24 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	valueFilterBehavior: independent
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_QueryOrder = ["pDataFolder","fact_exoplanet_metrics","dim_star","dim_planet","dim_discovery","dim_calendar"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table fact_exoplanet_metrics
+ref table dim_star
+ref table dim_planet
+ref table dim_discovery
+ref table dim_calendar
+ref table _Measures
+
+ref cultureInfo en-US
+

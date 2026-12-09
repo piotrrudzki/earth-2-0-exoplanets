@@ -1,0 +1,191 @@
+table fact_exoplanet_metrics
+	lineageTag: ca76b097-c978-49dd-b883-3843404cf80e
+
+	column PlanetID
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: f9ba99e2-c65f-4356-ab15-45fa9db2ac32
+		summarizeBy: none
+		sourceColumn: PlanetID
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column StarID
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: e69348af-e45f-4fe8-acb5-b10e04f10431
+		summarizeBy: none
+		sourceColumn: StarID
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column DiscoveryMethodID
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 193dcc4d-2699-4049-97d3-21aec2be4bd2
+		summarizeBy: none
+		sourceColumn: DiscoveryMethodID
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column DiscoveryYear
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: ac23e712-224f-40a5-9d10-a41cfbfa3a8d
+		summarizeBy: none
+		sourceColumn: DiscoveryYear
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column pl_rade
+		dataType: double
+		lineageTag: 17a0a87b-f2d0-44c1-aa37-c61b578f8a57
+		summarizeBy: none
+		sourceColumn: pl_rade
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column pl_bmasse
+		dataType: double
+		lineageTag: e0b9e22b-c1a4-40e0-bfe6-955f1c67e063
+		summarizeBy: none
+		sourceColumn: pl_bmasse
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column pl_dens
+		dataType: double
+		lineageTag: 6bf0071a-f25e-4429-97d5-133d8873a096
+		summarizeBy: none
+		sourceColumn: pl_dens
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column pl_eqt
+		dataType: double
+		lineageTag: 7a6dc9f8-33f3-462e-8837-babb1c0e9b02
+		summarizeBy: none
+		sourceColumn: pl_eqt
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column IsInTemperateZone
+		dataType: int64
+		formatString: 0
+		lineageTag: f2f8d9e1-9314-4768-8a0e-56642842cd0c
+		summarizeBy: none
+		sourceColumn: IsInTemperateZone
+
+		annotation SummarizationSetBy = User
+
+	column esi_score
+		dataType: double
+		lineageTag: 611cb4b5-6a64-4acb-9f79-5b72610882cb
+		summarizeBy: none
+		sourceColumn: esi_score
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Earth20_Score
+		dataType: double
+		lineageTag: 251d3806-5b44-472a-ad13-89f1392c325b
+		summarizeBy: none
+		sourceColumn: Earth20_Score
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Earth20_EsiScore
+		dataType: double
+		lineageTag: ec4422f4-1f7d-4b64-adee-8f2b6615eeaa
+		summarizeBy: none
+		sourceColumn: Earth20_EsiScore
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Earth20_ZoneScore
+		dataType: double
+		lineageTag: fe81023c-2a53-4d6e-8db4-d60c4c8b5a8a
+		summarizeBy: none
+		sourceColumn: Earth20_ZoneScore
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Earth20_SizeScore
+		dataType: double
+		lineageTag: ec64b3a5-a932-4565-9e59-f2ca7e5978f2
+		summarizeBy: none
+		sourceColumn: Earth20_SizeScore
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Earth20_StarScore
+		dataType: double
+		lineageTag: 357a0089-4024-40b9-bfb5-9b82219dc0e2
+		summarizeBy: none
+		sourceColumn: Earth20_StarScore
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column HasDataQualityFlag
+		dataType: int64
+		formatString: 0
+		lineageTag: ccb63534-9ae2-4bfa-98e9-00868b129cff
+		summarizeBy: none
+		sourceColumn: HasDataQualityFlag
+
+		annotation SummarizationSetBy = User
+
+	partition fact_exoplanet_metrics = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(pDataFolder & "fact_exoplanet_metrics_scored.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {
+				        {"PlanetID", Int64.Type}, {"StarID", Int64.Type}, {"DiscoveryMethodID", Int64.Type}, {"DiscoveryYear", Int64.Type},
+				        {"pl_rade", type number}, {"pl_bmasse", type number}, {"pl_dens", type number}, {"pl_eqt", type number},
+				        {"IsInHabitableZone", Int64.Type}, {"esi_score", type number},
+				        {"Earth20_Score", type number}, {"Earth20_EsiScore", type number}, {"Earth20_ZoneScore", type number},
+				        {"Earth20_SizeScore", type number}, {"Earth20_StarScore", type number}
+				    }, "en-US"),
+				    Renamed = Table.RenameColumns(Typed, {{"IsInHabitableZone", "IsInTemperateZone"}}),
+				    Flagged = Table.AddColumn(Renamed, "HasDataQualityFlag", each if [pl_eqt] > 3000 or [pl_dens] > 30 then 1 else 0, Int64.Type)
+				in
+				    Flagged
+
+	changedProperty = Name
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,96 @@
+table dim_star
+	lineageTag: d01ee854-7701-4bf6-a8f1-1cd6bf22d21b
+
+	column hostname
+		dataType: string
+		lineageTag: 9c4f313d-8ceb-4b9a-a315-5dd8d63e014c
+		summarizeBy: none
+		sourceColumn: hostname
+
+		annotation SummarizationSetBy = Automatic
+
+	column st_teff
+		dataType: double
+		lineageTag: fb6f9c92-b1e1-4c20-a637-19c2d44f6665
+		summarizeBy: none
+		sourceColumn: st_teff
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column sy_dist
+		dataType: double
+		lineageTag: 69b553da-dd91-4ab7-b4a2-04ad29c22587
+		summarizeBy: none
+		sourceColumn: sy_dist
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column StarID
+		dataType: int64
+		formatString: 0
+		lineageTag: 88929268-6beb-4358-b8b7-a4d6a48ec0d1
+		summarizeBy: none
+		sourceColumn: StarID
+
+		annotation SummarizationSetBy = Automatic
+
+	column SpectralClass
+		dataType: string
+		lineageTag: 2bd2b0e4-b59f-4979-b8fc-3ecb13f404a0
+		summarizeBy: none
+		sourceColumn: SpectralClass
+		sortByColumn: SpectralClassOrder
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column SpectralClassOrder
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 4a53519a-e7fc-4b32-b745-b2f08eb4cb41
+		summarizeBy: none
+		sourceColumn: SpectralClassOrder
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column HasDataQualityFlag
+		dataType: int64
+		formatString: 0
+		lineageTag: 84a3ead5-70d4-480f-b78e-96661f2993ce
+		summarizeBy: none
+		sourceColumn: HasDataQualityFlag
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_star = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(pDataFolder & "dim_star.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {
+				        {"hostname", type text}, {"st_teff", type number}, {"SpectralClass", type text},
+				        {"sy_dist", type number}, {"StarID", Int64.Type}
+				    }, "en-US"),
+				    RemovedOldClass = Table.RemoveColumns(Typed, {"SpectralClass"}),
+				    AddedClass = Table.AddColumn(RemovedOldClass, "SpectralClass", each
+				        if [st_teff] < 3700 then "M (Red Dwarf)"
+				        else if [st_teff] < 5200 then "K (Orange Dwarf)"
+				        else if [st_teff] < 6000 then "G (Yellow Dwarf)"
+				        else "F/A/B/O (Hot Star)", type text),
+				    AddedOrder = Table.AddColumn(AddedClass, "SpectralClassOrder", each
+				        if [st_teff] < 3700 then 1 else if [st_teff] < 5200 then 2 else if [st_teff] < 6000 then 3 else 4, Int64.Type),
+				    Flagged = Table.AddColumn(AddedOrder, "HasDataQualityFlag", each if [st_teff] < 2300 or [st_teff] > 12000 then 1 else 0, Int64.Type)
+				in
+				    Flagged
+
+	annotation PBI_ResultType = Table
+
