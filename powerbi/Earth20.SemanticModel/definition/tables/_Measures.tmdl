@@ -11,7 +11,7 @@ table _Measures
 
 	measure 'Terrestrial Planets' =
 			
-			CALCULATE ( [Planets], dim_planet[PlanetClass] = "Terrestrial" )
+			COALESCE ( CALCULATE ( [Planets], dim_planet[PlanetClass] = "Terrestrial" ), 0 )
 		formatString: 0
 		lineageTag: 5987bce9-497f-4939-b0cb-cce81fda1ff9
 
@@ -21,7 +21,7 @@ table _Measures
 
 	measure 'Temperate Zone Planets' =
 			
-			CALCULATE ( [Planets], fact_exoplanet_metrics[IsInTemperateZone] = 1 )
+			COALESCE ( CALCULATE ( [Planets], fact_exoplanet_metrics[IsInTemperateZone] = 1 ), 0 )
 		formatString: 0
 		lineageTag: b5aa3afa-7cf5-42dd-8a8f-5c8f06a5467e
 
@@ -53,8 +53,9 @@ table _Measures
 
 	measure 'Discovery Years' =
 			
-			MIN ( fact_exoplanet_metrics[DiscoveryYear] ) & "–"
-			    & MAX ( fact_exoplanet_metrics[DiscoveryYear] )
+			VAR _min = MIN ( fact_exoplanet_metrics[DiscoveryYear] )
+			VAR _max = MAX ( fact_exoplanet_metrics[DiscoveryYear] )
+			RETURN IF ( _min = _max, FORMAT ( _min, "0" ), _min & "–" & _max )
 		lineageTag: a515fbe9-d6ea-4676-b6c1-d428ac268929
 
 	measure 'Peak Label' =

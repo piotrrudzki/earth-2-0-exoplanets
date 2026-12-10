@@ -23,13 +23,12 @@
                       "Entity": "dim_discovery"
                     }
                   },
-                  "Property": "discoverymethod"
+                  "Property": "MethodGroup"
                 }
               },
-              "queryRef": "dim_discovery.discoverymethod",
-              "nativeQueryRef": "Method",
-              "active": true,
-              "displayName": "Method"
+              "queryRef": "dim_discovery.MethodGroup",
+              "nativeQueryRef": "MethodGroup",
+              "active": true
             }
           ]
         }
@@ -251,7 +250,7 @@
   "filterConfig": {
     "filters": [
       {
-        "name": "691c84e71d2dacb504b4",
+        "name": "08a52563abfb797c2d44",
         "field": {
           "Column": {
             "Expression": {
@@ -259,7 +258,7 @@
                 "Entity": "dim_discovery"
               }
             },
-            "Property": "discoverymethod"
+            "Property": "MethodGroup"
           }
         },
         "type": "Categorical"
