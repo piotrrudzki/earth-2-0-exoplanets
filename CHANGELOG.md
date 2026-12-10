@@ -2,6 +2,39 @@
 
 🇬🇧 English first, 🇵🇱 Polish translation below each entry.
 
+## 2026-12-10
+### Done
+- Page 1 "Overview" finished: method slicer uses grouped methods (`MethodGroup`), Edit interactions (slicers don't filter their own chart), fixed year axis 1994–2027, cumulative axis from 0, KPIs show 0 instead of blank, `Discovery Years` shows one year when min = max.
+- Page 2 started: score measures (`R2.0 Score`, `ESI/Zone/Size/Star Points`, `Planet Rank` with RANKX).
+- Ranking "Top 8 by R2.0 score": table with a stacked score bar drawn as an SVG image by a DAX measure (`Score Bar SVG`, data category Image URL), star class letter colored by measure, Top N filter, sort locked.
+- Scatter "Where is Earth?": equilibrium temperature × radius (≤ 2.5 R⊕, 100–450 K, flagged data excluded), temperate zone lines at 180/270 K, Earth lines at 255 K and 1 R⊕, top 8 highlighted in gold and larger.
+
+### Decisions
+- Earth is shown as the intersection of reference lines, not as a data row (adding it would change KPIs and the ranking).
+- Star class letter uses `RELATED` through the fact table, because filters do not flow from `dim_planet` to `dim_star` (single-direction relationships).
+
+### Next
+- Page 2: "Selected planet" card (default = planet #1), slicers, insight text.
+- Final review, screenshots and README.
+
+<details>
+<summary>🇵🇱 Wersja polska</summary>
+
+### Zrobione
+- Strona 1 „Overview” zamknięta: slicer metod na grupach (`MethodGroup`), Edit interactions (slicery nie filtrują własnego wykresu), stała oś lat 1994–2027, oś narastająca od 0, KPI pokazują 0 zamiast pustych, `Discovery Years` pokazuje jeden rok, gdy min = max.
+- Strona 2 rozpoczęta: miary wyniku (`R2.0 Score`, `ESI/Zone/Size/Star Points`, `Planet Rank` z RANKX).
+- Ranking „Top 8 by R2.0 score”: tabela z paskiem składników rysowanym jako obraz SVG przez miarę DAX (`Score Bar SVG`, kategoria Image URL), litera klasy gwiazdy kolorowana miarą, filtr Top N, zablokowane sortowanie.
+- Wykres „Where is Earth?”: temperatura równowagowa × promień (≤ 2.5 R⊕, 100–450 K, bez danych z flagą), linie strefy 180/270 K, linie Ziemi 255 K i 1 R⊕, top 8 wyróżnione na złoto i większe.
+
+### Decyzje
+- Ziemia pokazana jako przecięcie linii referencyjnych, a nie jako wiersz danych (zmieniłaby KPI i ranking).
+- Litera klasy gwiazdy liczona przez `RELATED` w tabeli faktów, bo filtr nie przechodzi z `dim_planet` do `dim_star` (relacje jednokierunkowe).
+
+### Co dalej
+- Strona 2: karta „Selected planet” (domyślnie planeta nr 1), slicery, tekst z wnioskiem.
+- Końcowy przegląd, zrzuty ekranu i README.
+</details>
+
 ## 2026-12-09
 ### Done
 - Stage 5 (DAX): measure table `_Measures` with KPI measures: `Planets`, `Host Stars`, `Terrestrial Planets` / `%`, `Temperate Zone Planets` / `%`, `Discovery Methods`, `Discovery Years`, `Planets Cumulative`, shares (`Method Share`, `Planet Type Share`, `Star Class Share`) and label measures for charts.
