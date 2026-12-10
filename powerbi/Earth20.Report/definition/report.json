@@ -33,6 +33,19 @@
           }
         }
       }
+    ],
+    "outspacePane": [
+      {
+        "properties": {
+          "expanded": {
+            "expr": {
+              "Literal": {
+                "Value": "true"
+              }
+            }
+          }
+        }
+      }
     ]
   },
   "resourcePackages": [
@@ -57,6 +70,11 @@
           "type": "Image"
         },
         {
+          "name": "bg-page2-earth201059124735563507.png",
+          "path": "bg-page2-earth201059124735563507.png",
+          "type": "Image"
+        },
+        {
           "name": "Earth_2.0_Space25670120517302364.json",
           "path": "Earth_2.0_Space25670120517302364.json",
           "type": "CustomTheme"
@@ -65,6 +83,7 @@
     }
   ],
   "settings": {
+    "hideVisualContainerHeader": true,
     "useStylableVisualContainerHeader": true,
     "exportDataMode": "AllowSummarized",
     "defaultDrillFilterOtherVisuals": true,

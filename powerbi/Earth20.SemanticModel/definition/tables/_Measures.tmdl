@@ -101,6 +101,92 @@ table _Measures
 		formatString: 0.0%;-0.0%;0.0%
 		lineageTag: ccebe05f-7e2b-4215-b12b-19322db0aeb0
 
+	measure 'R2.0 Score' = AVERAGE ( fact_exoplanet_metrics[Earth20_Score] )
+		lineageTag: 71f5bd74-72c5-4bf7-8182-bb920008a998
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'ESI Points' = AVERAGE ( fact_exoplanet_metrics[Earth20_EsiScore] )
+		formatString: 0.0
+		lineageTag: 23dcb8f4-06c5-48ac-99d6-c2576dffbb71
+
+	measure 'Zone Points' = AVERAGE ( fact_exoplanet_metrics[Earth20_ZoneScore] )
+		formatString: 0.0
+		lineageTag: 3b712ff8-222d-4a86-997d-54d7ec54cd1d
+
+	measure 'Size Points' = AVERAGE ( fact_exoplanet_metrics[Earth20_SizeScore] )
+		formatString: 0.0
+		lineageTag: 54cb8c0e-eb36-4e4a-b901-648a45c03c55
+
+	measure 'Star Points' = AVERAGE ( fact_exoplanet_metrics[Earth20_StarScore] )
+		formatString: 0.0
+		lineageTag: 0efe9af1-26b6-48a7-9569-5ec0660c44bc
+
+	measure 'Planet Rank' =
+			
+			IF (
+			    HASONEVALUE ( dim_planet[pl_name] ),
+			    RANKX ( ALLSELECTED ( dim_planet[pl_name] ), [R2.0 Score], , DESC, Dense )
+			)
+		formatString: 0
+		lineageTag: 442dc70d-aa59-422b-a4c4-3948c66b4d47
+
+	measure 'Star Letter' =
+			
+			VAR _c = MAXX ( fact_exoplanet_metrics, RELATED ( dim_star[SpectralClass] ) )
+			RETURN
+			    IF (
+			        HASONEVALUE ( dim_planet[pl_name] ),
+			        LEFT ( _c, SEARCH ( " ", _c, 1, LEN ( _c ) + 1 ) - 1 )
+			    )
+		lineageTag: 552a5ef3-717b-41e1-84f2-2beaf8220e53
+
+	measure 'Star Class Color' =
+			
+			SWITCH ( [Star Letter], "M", "#E86F6F", "K", "#F2A05B", "G", "#F2D15B", "#9BC4FF" )
+		lineageTag: a645ad6b-cc62-42d1-b722-870cd232d36a
+
+	measure 'Score Bar SVG' =
+			
+			VAR _w = 300
+			VAR _h = 14
+			VAR _esi = ROUND ( [ESI Points] / 100 * _w, 1 )
+			VAR _zone = ROUND ( [Zone Points] / 100 * _w, 1 )
+			VAR _size = ROUND ( [Size Points] / 100 * _w, 1 )
+			VAR _star = ROUND ( [Star Points] / 100 * _w, 1 )
+			VAR _svg =
+			    "<svg xmlns='http://www.w3.org/2000/svg' width='" & _w & "' height='" & _h & "'>"
+			        & "<rect width='" & _w & "' height='" & _h & "' rx='4' fill='#1A2250'/>"
+			        & "<rect x='0' width='" & _esi & "' height='" & _h & "' fill='#4FD1E8'/>"
+			        & "<rect x='" & _esi & "' width='" & _zone & "' height='" & _h & "' fill='#7C83FF'/>"
+			        & "<rect x='" & _esi + _zone & "' width='" & _size & "' height='" & _h & "' fill='#F2B64B'/>"
+			        & "<rect x='" & _esi + _zone + _size & "' width='" & _star & "' height='" & _h & "' fill='#E86FA8'/>"
+			        & "</svg>"
+			RETURN
+			    IF (
+			        HASONEVALUE ( dim_planet[pl_name] ),
+			        "data:image/svg+xml;utf8," & SUBSTITUTE ( _svg, "#", "%23" )
+			    )
+		lineageTag: 0b0aad06-f228-4246-8af6-27720e645107
+		dataCategory: ImageUrl
+
+	measure 'Equilibrium Temp K' = AVERAGE ( fact_exoplanet_metrics[pl_eqt] )
+		lineageTag: c18b41ce-ee6e-4f85-87fb-cc37f2337f4f
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Radius Earth' = AVERAGE ( fact_exoplanet_metrics[pl_rade] )
+		lineageTag: f302b741-5281-4fed-90cc-143e7a30ff22
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Point Color' = IF ( [Planet Rank] <= 8, "#F2B64B", "#3B5B8F" )
+		lineageTag: de7a7de1-e4f0-425c-ac45-6c641316dce1
+
+	measure 'Point Size' = IF ( [Planet Rank] <= 8, 3, 1 )
+		formatString: 0
+		lineageTag: 90d574d3-f7d9-4c35-b139-95f918d84e0d
+
 	column Column
 		isHidden
 		formatString: 0
