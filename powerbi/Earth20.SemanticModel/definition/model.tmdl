@@ -9,7 +9,7 @@ model Model
 
 annotation __PBI_TimeIntelligenceEnabled = 0
 
-annotation PBI_QueryOrder = ["pDataFolder","fact_exoplanet_metrics","dim_star","dim_planet","dim_discovery","dim_calendar"]
+annotation PBI_QueryOrder = ["pServer","pDatabase","fact_exoplanet_metrics","dim_star","dim_planet","dim_discovery","dim_calendar"]
 
 annotation PBI_ProTooling = ["DevMode"]
 

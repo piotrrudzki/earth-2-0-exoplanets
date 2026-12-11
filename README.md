@@ -38,6 +38,22 @@ Score from 0 to 100, calculated in Python (`python/earth20_score.py`) and loaded
 
 Weights and thresholds are project assumptions, not a scientific standard.
 
+## SQL layer (SQL Server)
+Power BI reads the data from **SQL Server Express**, not from CSV files. Data flows through layers:
+
+**CSV → `stg` (staging) → `dw` (data warehouse) → `bi` (views) → Power BI**
+
+| Script | What it does |
+|---|---|
+| `sql/01_create_database.sql` | database `Earth20`, schemas `stg`, `dw`, `qa` |
+| `sql/02_load_staging.sql` | staging tables + `BULK INSERT` of the CSV files |
+| `sql/03_build_dw.sql` | clean star schema with primary/foreign keys, derived columns (spectral class from `st_teff`, method groups, data quality flags) |
+| `sql/04_create_views.sql` | schema `bi`: one view per table for Power BI + flat `vw_planet_profile` |
+| `sql/05_data_quality_tests.sql` | procedure `qa.usp_run_tests`: 18 tests (row counts, duplicates, orphans, score rules), results logged in `qa.test_log` |
+| `sql/06_analysis_queries.sql` | analytical questions with CTEs and window functions (`LAG`, `ROW_NUMBER`, `RANK`, `PERCENTILE_CONT`, running totals) |
+
+Power BI reads only the `bi` views: the report is decoupled from the physical tables.
+
 ## Screenshots
 _To be completed._
 
@@ -45,9 +61,12 @@ _To be completed._
 ```
 data/      CSV files (fact + dimensions)
 python/    earth20_score.py – score calculation
+sql/       SQL Server scripts (staging, warehouse, views, tests, analysis)
 powerbi/   report in .pbip format
 docs/      documentation and screenshots (docs/img)
 ```
 
 ## How to run
-_To be completed._
+1. Install SQL Server Express and SSMS.
+2. Run the scripts in `sql/` in order (01 → 05). In `02_load_staging.sql` set `@DataFolder` to your `data/` folder.
+3. Open `powerbi/Earth20.pbip` in Power BI Desktop. If needed, change the parameters `pServer` (default `localhost\SQLEXPRESS`) and `pDatabase` (`Earth20`) in **Transform data → Edit parameters**, then **Refresh**.

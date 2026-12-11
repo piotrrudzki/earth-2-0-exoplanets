@@ -18,37 +18,23 @@ table dim_discovery
 
 		annotation SummarizationSetBy = Automatic
 
-	column MethodGroup =
-			
-			SWITCH (
-			    dim_discovery[discoverymethod],
-			    "Transit", "Transit",
-			    "Radial Velocity", "Radial Velocity",
-			    "Imaging", "Imaging",
-			    "Transit Timing Variations", "Transit Timing Var.",
-			    "Other (6 methods)"
-			)
+	column MethodGroup
+		dataType: string
 		lineageTag: 85b341f0-2286-4432-8c2b-b64d2b423e9c
 		summarizeBy: none
+		sourceColumn: MethodGroup
 		sortByColumn: MethodGroupOrder
 
 		changedProperty = SortByColumn
 
 		annotation SummarizationSetBy = Automatic
 
-	column MethodGroupOrder =
-			
-			SWITCH (
-			    dim_discovery[discoverymethod],
-			    "Transit", 1,
-			    "Radial Velocity", 2,
-			    "Imaging", 3,
-			    "Transit Timing Variations", 4,
-			    5
-			)
+	column MethodGroupOrder
+		dataType: int64
 		formatString: 0
 		lineageTag: caa9524d-f731-454d-bde4-93495b46da8d
 		summarizeBy: none
+		sourceColumn: MethodGroupOrder
 
 		annotation SummarizationSetBy = Automatic
 
@@ -56,11 +42,10 @@ table dim_discovery
 		mode: import
 		source =
 				let
-				    Source = Csv.Document(File.Contents(pDataFolder & "dim_discovery.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
-				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
-				    Typed = Table.TransformColumnTypes(Promoted, {{"discoverymethod", type text}, {"DiscoveryMethodID", Int64.Type}}, "en-US")
+				    Source = Sql.Database(pServer, pDatabase),
+				    View = Source{[Schema = "bi", Item = "vw_dim_discovery"]}[Data]
 				in
-				    Typed
+				    View
 
 	annotation PBI_ResultType = Table
 

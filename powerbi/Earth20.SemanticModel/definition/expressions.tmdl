@@ -1,9 +1,10 @@
-expression pDataFolder =
-		let
-		    Source = "C:\Users\prudz\Desktop\EARTH 2.0 NEW PROJECT\data\" meta [IsParameterQuery = true, IsParameterQueryRequired = false, Type = type text]
-		in
-		    Source
-	lineageTag: be0534b1-64cb-4f0b-803f-0a675c81b14f
+expression pServer = "localhost\SQLEXPRESS" meta [IsParameterQuery = true, Type = type text, IsParameterQueryRequired = true]
+	lineageTag: 5a9e1676-b806-4a39-b3c8-7f27c12fd72b
+
+	annotation PBI_ResultType = Text
+
+expression pDatabase = "Earth20" meta [IsParameterQuery = true, Type = type text, IsParameterQueryRequired = true]
+	lineageTag: bb945b07-5917-4ca1-b46a-9939558019c8
 
 	annotation PBI_ResultType = Text
 

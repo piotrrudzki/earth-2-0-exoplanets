@@ -8,13 +8,16 @@
 - Page 2 slicers "Star class" and "Planet type" (same style and position as on page 1).
 - Insight text: all top 8 planets orbit red dwarfs (M-type); the first planet around a Sun-like G star, Kepler-452 b, ranks #9.
 - Stage 7 (dashboard) closed.
+- Stage 8 (SQL layer): database `Earth20` on SQL Server Express with layers `stg` → `dw` → `bi` (scripts `sql/01`–`06`): staging load with BULK INSERT, star schema with PK/FK and derived columns, reporting views, 18 data quality tests in `qa.usp_run_tests` (15 pass, 0 fail, 3 info), analytical queries with window functions.
+- Power BI now reads the `bi` views (parameters `pServer`, `pDatabase`) instead of CSV files; Power Query steps and DAX columns `MethodGroup`/`MethodGroupOrder` moved to SQL.
 
 ### Decisions
 - Card built as SVG images in tables instead of Card (new) visuals: full control over layout, matches the mockup.
 - Helper measures `Sel …` kept: they feed the SVG measures.
+- Transformations live in SQL (one place), Power BI only reads views; measurements stay FLOAT to keep CSV precision.
 
 ### Next
-- Stage 8: SQL layer (SQL Server Express + SSMS): staging tables, star-schema views, data quality tests, window-function queries, Power BI on views.
+- Stage 9: k-means clustering of planets in Python, compared with the rule-based planet types.
 
 <details>
 <summary>🇵🇱 Wersja polska</summary>
@@ -24,13 +27,16 @@
 - Slicery „Star class” i „Planet type” na stronie 2 (styl i miejsce jak na stronie 1).
 - Tekst z wnioskiem: cała top 8 krąży wokół czerwonych karłów (typ M); pierwsza planeta przy gwieździe typu G jak Słońce, Kepler-452 b, jest na 9. miejscu.
 - Etap 7 (dashboard) zamknięty.
+- Etap 8 (warstwa SQL): baza `Earth20` w SQL Server Express z warstwami `stg` → `dw` → `bi` (skrypty `sql/01`–`06`): ładowanie staging przez BULK INSERT, schemat gwiazdy z PK/FK i kolumnami pochodnymi, widoki raportowe, 18 testów jakości w `qa.usp_run_tests` (15 PASS, 0 FAIL, 3 INFO), zapytania analityczne z funkcjami okna.
+- Power BI czyta teraz widoki `bi` (parametry `pServer`, `pDatabase`) zamiast plików CSV; kroki Power Query i kolumny DAX `MethodGroup`/`MethodGroupOrder` przeniesione do SQL.
 
 ### Decyzje
 - Karta zbudowana z obrazów SVG w tabelach zamiast wizuali Card (new): pełna kontrola nad układem, zgodność z makietą.
 - Miary pomocnicze `Sel …` zostają: zasilają miary SVG.
+- Transformacje są w SQL (jedno miejsce), Power BI tylko czyta widoki; pomiary zostają jako FLOAT, żeby zachować precyzję z CSV.
 
 ### Co dalej
-- Etap 8: warstwa SQL (SQL Server Express + SSMS): tabele staging, widoki schematu gwiazdy, testy jakości danych, zapytania z funkcjami okna, Power BI na widokach.
+- Etap 9: klasteryzacja k-means planet w Pythonie, porównanie z typami planet wyznaczonymi regułami.
 </details>
 
 ## 2026-12-10

@@ -171,19 +171,10 @@ table fact_exoplanet_metrics
 		mode: import
 		source =
 				let
-				    Source = Csv.Document(File.Contents(pDataFolder & "fact_exoplanet_metrics_scored.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
-				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
-				    Typed = Table.TransformColumnTypes(Promoted, {
-				        {"PlanetID", Int64.Type}, {"StarID", Int64.Type}, {"DiscoveryMethodID", Int64.Type}, {"DiscoveryYear", Int64.Type},
-				        {"pl_rade", type number}, {"pl_bmasse", type number}, {"pl_dens", type number}, {"pl_eqt", type number},
-				        {"IsInHabitableZone", Int64.Type}, {"esi_score", type number},
-				        {"Earth20_Score", type number}, {"Earth20_EsiScore", type number}, {"Earth20_ZoneScore", type number},
-				        {"Earth20_SizeScore", type number}, {"Earth20_StarScore", type number}
-				    }, "en-US"),
-				    Renamed = Table.RenameColumns(Typed, {{"IsInHabitableZone", "IsInTemperateZone"}}),
-				    Flagged = Table.AddColumn(Renamed, "HasDataQualityFlag", each if [pl_eqt] > 3000 or [pl_dens] > 30 then 1 else 0, Int64.Type)
+				    Source = Sql.Database(pServer, pDatabase),
+				    View = Source{[Schema = "bi", Item = "vw_fact_exoplanet_metrics"]}[Data]
 				in
-				    Flagged
+				    View
 
 	changedProperty = Name
 

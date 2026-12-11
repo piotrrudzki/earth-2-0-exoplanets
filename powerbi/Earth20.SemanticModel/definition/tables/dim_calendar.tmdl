@@ -34,12 +34,10 @@ table dim_calendar
 		mode: import
 		source =
 				let
-				    Source = Csv.Document(File.Contents(pDataFolder & "dim_calendar.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
-				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
-				    Typed = Table.TransformColumnTypes(Promoted, {{"Year", Int64.Type}, {"Decade", Int64.Type}}, "en-US"),
-				    AddedLabel = Table.AddColumn(Typed, "DecadeLabel", each Text.From([Decade]) & "s", type text)
+				    Source = Sql.Database(pServer, pDatabase),
+				    View = Source{[Schema = "bi", Item = "vw_dim_calendar"]}[Data]
 				in
-				    AddedLabel
+				    View
 
 	annotation PBI_ResultType = Table
 

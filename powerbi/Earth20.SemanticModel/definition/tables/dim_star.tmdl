@@ -74,23 +74,10 @@ table dim_star
 		mode: import
 		source =
 				let
-				    Source = Csv.Document(File.Contents(pDataFolder & "dim_star.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
-				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
-				    Typed = Table.TransformColumnTypes(Promoted, {
-				        {"hostname", type text}, {"st_teff", type number}, {"SpectralClass", type text},
-				        {"sy_dist", type number}, {"StarID", Int64.Type}
-				    }, "en-US"),
-				    RemovedOldClass = Table.RemoveColumns(Typed, {"SpectralClass"}),
-				    AddedClass = Table.AddColumn(RemovedOldClass, "SpectralClass", each
-				        if [st_teff] < 3700 then "M (Red Dwarf)"
-				        else if [st_teff] < 5200 then "K (Orange Dwarf)"
-				        else if [st_teff] < 6000 then "G (Yellow Dwarf)"
-				        else "F/A/B/O (Hot Star)", type text),
-				    AddedOrder = Table.AddColumn(AddedClass, "SpectralClassOrder", each
-				        if [st_teff] < 3700 then 1 else if [st_teff] < 5200 then 2 else if [st_teff] < 6000 then 3 else 4, Int64.Type),
-				    Flagged = Table.AddColumn(AddedOrder, "HasDataQualityFlag", each if [st_teff] < 2300 or [st_teff] > 12000 then 1 else 0, Int64.Type)
+				    Source = Sql.Database(pServer, pDatabase),
+				    View = Source{[Schema = "bi", Item = "vw_dim_star"]}[Data]
 				in
-				    Flagged
+				    View
 
 	annotation PBI_ResultType = Table
 

@@ -38,6 +38,22 @@ Wynik od 0 do 100, liczony w Pythonie (`python/earth20_score.py`) i ładowany do
 
 Wagi i progi to założenia projektu, nie standard naukowy.
 
+## Warstwa SQL (SQL Server)
+Power BI czyta dane z **SQL Server Express**, a nie z plików CSV. Dane przechodzą przez warstwy:
+
+**CSV → `stg` (staging) → `dw` (hurtownia) → `bi` (widoki) → Power BI**
+
+| Skrypt | Co robi |
+|---|---|
+| `sql/01_create_database.sql` | baza `Earth20`, schematy `stg`, `dw`, `qa` |
+| `sql/02_load_staging.sql` | tabele staging + `BULK INSERT` plików CSV |
+| `sql/03_build_dw.sql` | czysty schemat gwiazdy z kluczami głównymi i obcymi, kolumny pochodne (klasa gwiazdy z `st_teff`, grupy metod, flagi jakości) |
+| `sql/04_create_views.sql` | schemat `bi`: jeden widok na tabelę dla Power BI + płaski `vw_planet_profile` |
+| `sql/05_data_quality_tests.sql` | procedura `qa.usp_run_tests`: 18 testów (liczba wierszy, duplikaty, sieroty, reguły wyniku), wyniki zapisywane w `qa.test_log` |
+| `sql/06_analysis_queries.sql` | pytania analityczne z CTE i funkcjami okna (`LAG`, `ROW_NUMBER`, `RANK`, `PERCENTILE_CONT`, sumy narastające) |
+
+Power BI czyta tylko widoki `bi`: raport jest oddzielony od fizycznych tabel.
+
 ## Zrzuty ekranu
 _Do uzupełnienia._
 
@@ -45,9 +61,12 @@ _Do uzupełnienia._
 ```
 data/      pliki CSV (fakt + wymiary)
 python/    earth20_score.py – obliczanie wskaźnika
+sql/       skrypty SQL Server (staging, hurtownia, widoki, testy, analizy)
 powerbi/   raport w formacie .pbip
 docs/      dokumentacja i zrzuty ekranu (docs/img)
 ```
 
 ## Jak uruchomić
-_Do uzupełnienia._
+1. Zainstaluj SQL Server Express i SSMS.
+2. Uruchom skrypty z `sql/` po kolei (01 → 05). W `02_load_staging.sql` ustaw `@DataFolder` na swój folder `data/`.
+3. Otwórz `powerbi/Earth20.pbip` w Power BI Desktop. W razie potrzeby zmień parametry `pServer` (domyślnie `localhost\SQLEXPRESS`) i `pDatabase` (`Earth20`) w **Transform data → Edit parameters**, potem **Refresh**.
