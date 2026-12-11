@@ -2,6 +2,37 @@
 
 🇬🇧 English first, 🇵🇱 Polish translation below each entry.
 
+## 2026-12-11
+### Done
+- Page 2 "Selected planet" card: three SVG images drawn by DAX measures (`Planet Card SVG Left/Middle/Right`): planet name, type, star and R2.0 score; 2×2 tiles with score components; comparison with Earth (radius, mass, density, equilibrium temperature, star temperature) as bars with an Earth marker. Default = planet #1 by R2.0 score (`Card Planet ID` with TOPN), clicking a planet in the ranking or scatter changes it.
+- Page 2 slicers "Star class" and "Planet type" (same style and position as on page 1).
+- Insight text: all top 8 planets orbit red dwarfs (M-type); the first planet around a Sun-like G star, Kepler-452 b, ranks #9.
+- Stage 7 (dashboard) closed.
+
+### Decisions
+- Card built as SVG images in tables instead of Card (new) visuals: full control over layout, matches the mockup.
+- Helper measures `Sel …` kept: they feed the SVG measures.
+
+### Next
+- Stage 8: SQL layer (SQL Server Express + SSMS): staging tables, star-schema views, data quality tests, window-function queries, Power BI on views.
+
+<details>
+<summary>🇵🇱 Wersja polska</summary>
+
+### Zrobione
+- Karta „Selected planet” na stronie 2: trzy obrazy SVG rysowane miarami DAX (`Planet Card SVG Left/Middle/Right`): nazwa planety, typ, gwiazda i wynik R2.0; kafelki 2×2 ze składnikami wyniku; porównanie z Ziemią (promień, masa, gęstość, temperatura równowagowa, temperatura gwiazdy) jako paski ze znacznikiem Ziemi. Domyślnie planeta nr 1 wg R2.0 (`Card Planet ID` z TOPN), kliknięcie planety w rankingu lub na wykresie ją zmienia.
+- Slicery „Star class” i „Planet type” na stronie 2 (styl i miejsce jak na stronie 1).
+- Tekst z wnioskiem: cała top 8 krąży wokół czerwonych karłów (typ M); pierwsza planeta przy gwieździe typu G jak Słońce, Kepler-452 b, jest na 9. miejscu.
+- Etap 7 (dashboard) zamknięty.
+
+### Decyzje
+- Karta zbudowana z obrazów SVG w tabelach zamiast wizuali Card (new): pełna kontrola nad układem, zgodność z makietą.
+- Miary pomocnicze `Sel …` zostają: zasilają miary SVG.
+
+### Co dalej
+- Etap 8: warstwa SQL (SQL Server Express + SSMS): tabele staging, widoki schematu gwiazdy, testy jakości danych, zapytania z funkcjami okna, Power BI na widokach.
+</details>
+
 ## 2026-12-10
 ### Done
 - Page 1 "Overview" finished: method slicer uses grouped methods (`MethodGroup`), Edit interactions (slicers don't filter their own chart), fixed year axis 1994–2027, cumulative axis from 0, KPIs show 0 instead of blank, `Discovery Years` shows one year when min = max.
