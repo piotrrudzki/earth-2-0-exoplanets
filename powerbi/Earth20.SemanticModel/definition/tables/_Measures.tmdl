@@ -187,6 +187,198 @@ table _Measures
 		formatString: 0
 		lineageTag: 90d574d3-f7d9-4c35-b139-95f918d84e0d
 
+	measure 'Card Planet ID' =
+			
+			MAXX (
+			    TOPN ( 1, VALUES ( dim_planet[PlanetID] ), [R2.0 Score], DESC ),
+			    dim_planet[PlanetID]
+			)
+		formatString: 0
+		lineageTag: 4ece24e4-706c-4078-82e4-ec5cb3cedfb1
+
+	measure 'Sel Planet Name' =
+			
+			VAR _id = [Card Planet ID]
+			RETURN CALCULATE ( SELECTEDVALUE ( dim_planet[pl_name] ), dim_planet[PlanetID] = _id )
+		lineageTag: 1b7e218e-2bd2-4088-b88a-2d460f1b2671
+
+	measure 'Sel Planet Info' =
+			
+			VAR _id = [Card Planet ID]
+			RETURN
+			    CALCULATE (
+			        SELECTEDVALUE ( dim_planet[PlanetClass] ) & " · star "
+			            & MAXX ( fact_exoplanet_metrics, RELATED ( dim_star[hostname] ) )
+			            & " (" & [Star Letter] & ")",
+			        dim_planet[PlanetID] = _id
+			    )
+		lineageTag: b778bf1d-679a-4e29-a4ce-0fdbd4ce91d3
+
+	measure 'Sel Planet Details' =
+			
+			VAR _id = [Card Planet ID]
+			RETURN
+			    CALCULATE (
+			        FORMAT ( MAXX ( fact_exoplanet_metrics, RELATED ( dim_star[sy_dist] ) ), "0.0" ) & " pc · discovered "
+			            & MAX ( fact_exoplanet_metrics[DiscoveryYear] ) & " · "
+			            & MAXX ( fact_exoplanet_metrics, RELATED ( dim_discovery[discoverymethod] ) ),
+			        dim_planet[PlanetID] = _id
+			    )
+		lineageTag: a493d491-fc86-445a-a2cf-af32ffbbb134
+
+	measure 'Sel Score' =
+			
+			VAR _id = [Card Planet ID]
+			RETURN CALCULATE ( [R2.0 Score], dim_planet[PlanetID] = _id )
+		formatString: 0.0
+		lineageTag: 4d58e6c6-42ad-4542-ac42-92fc5fbf450f
+
+	measure 'Sel ESI Points' =
+			
+			VAR _id = [Card Planet ID]
+			RETURN CALCULATE ( [ESI Points], dim_planet[PlanetID] = _id )
+		formatString: 0.0
+		lineageTag: 15de4523-a216-4a15-8286-126003adc7bf
+
+	measure 'Sel Zone Points' =
+			
+			VAR _id = [Card Planet ID]
+			RETURN CALCULATE ( [Zone Points], dim_planet[PlanetID] = _id )
+		formatString: 0.0
+		lineageTag: bfb3482b-da44-4616-947d-8187f8948a8e
+
+	measure 'Sel Size Points' =
+			
+			VAR _id = [Card Planet ID]
+			RETURN CALCULATE ( [Size Points], dim_planet[PlanetID] = _id )
+		formatString: 0.0
+		lineageTag: d15b27d5-724c-457d-b262-aacee7a33947
+
+	measure 'Sel Star Points' =
+			
+			VAR _id = [Card Planet ID]
+			RETURN CALCULATE ( [Star Points], dim_planet[PlanetID] = _id )
+		formatString: 0.0
+		lineageTag: 63e6e87a-c196-40b0-9738-47d55ba50b58
+
+	measure 'Sel Radius' =
+			
+			VAR _id = [Card Planet ID]
+			RETURN CALCULATE ( AVERAGE ( fact_exoplanet_metrics[pl_rade] ), dim_planet[PlanetID] = _id )
+		formatString: 0.00
+		lineageTag: f0e4fc5a-fefd-4080-bd29-5e7a227f3f8f
+
+	measure 'Sel Mass' =
+			
+			VAR _id = [Card Planet ID]
+			RETURN CALCULATE ( AVERAGE ( fact_exoplanet_metrics[pl_bmasse] ), dim_planet[PlanetID] = _id )
+		formatString: 0.00
+		lineageTag: 3bf99de2-1186-44a8-9424-38cde0f98d53
+
+	measure 'Sel Density' =
+			
+			VAR _id = [Card Planet ID]
+			RETURN CALCULATE ( AVERAGE ( fact_exoplanet_metrics[pl_dens] ), dim_planet[PlanetID] = _id )
+		formatString: 0.00
+		lineageTag: ecdc4661-07db-4d85-a117-2ec382ed3415
+
+	measure 'Sel Eq Temp' =
+			
+			VAR _id = [Card Planet ID]
+			RETURN CALCULATE ( AVERAGE ( fact_exoplanet_metrics[pl_eqt] ), dim_planet[PlanetID] = _id )
+		formatString: #,0
+		lineageTag: 96e239c1-1d2f-4ca5-9bfc-1fbbc005f3a6
+
+	measure 'Sel Star Temp' =
+			
+			VAR _id = [Card Planet ID]
+			RETURN CALCULATE ( MAXX ( fact_exoplanet_metrics, RELATED ( dim_star[st_teff] ) ), dim_planet[PlanetID] = _id )
+		formatString: #,0
+		lineageTag: b42231cb-f668-4531-8b7a-1a8b38998d52
+
+	measure 'Planet Card SVG Left' =
+			
+			VAR _name = SUBSTITUTE ( SUBSTITUTE ( [Sel Planet Name], "&", "&amp;" ), "<", "&lt;" )
+			VAR _info = SUBSTITUTE ( SUBSTITUTE ( [Sel Planet Info], "&", "&amp;" ), "<", "&lt;" )
+			VAR _det = SUBSTITUTE ( SUBSTITUTE ( [Sel Planet Details], "&", "&amp;" ), "<", "&lt;" )
+			VAR _score = FORMAT ( [Sel Score], "0.00" )
+			VAR _svg =
+			    "<svg xmlns='http://www.w3.org/2000/svg' width='460' height='290'>"
+			        & "<text x='2' y='18' font-family='Segoe UI, sans-serif' font-size='14' letter-spacing='2' fill='#9AA3D0'>SELECTED PLANET</text>"
+			        & "<text x='0' y='62' font-family='Segoe UI, sans-serif' font-size='32' font-weight='700' fill='#E8ECFF'>" & _name & "</text>"
+			        & "<text x='2' y='98' font-family='Segoe UI, sans-serif' font-size='17' fill='#C9CFF0'>" & _info & "</text>"
+			        & "<text x='2' y='124' font-family='Segoe UI, sans-serif' font-size='17' fill='#C9CFF0'>" & _det & "</text>"
+			        & "<text x='0' y='270' font-family='Segoe UI, sans-serif'><tspan font-size='50' font-weight='700' fill='#F2B64B'>" & _score & "</tspan><tspan dx='12' font-size='17' fill='#9AA3D0'>R2.0 score / 100</tspan></text>"
+			        & "</svg>"
+			RETURN "data:image/svg+xml;utf8," & SUBSTITUTE ( _svg, "#", "%23" )
+		lineageTag: 56d4b5c5-2268-42ae-960c-eff96122f1e7
+		dataCategory: ImageUrl
+
+	measure 'Planet Card SVG Middle' =
+			
+			VAR _svg =
+			    "<svg xmlns='http://www.w3.org/2000/svg' width='360' height='230'>"
+			        & "<rect x='0' y='0' width='173' height='108' rx='12' fill='#161E48'/>"
+			        & "<rect x='16' y='20' width='12' height='12' rx='3' fill='#4FD1E8'/>"
+			        & "<text x='36' y='31' font-family='Segoe UI, sans-serif' font-size='16' fill='#C9CFF0'>ESI</text>"
+			        & "<text x='16' y='84' font-family='Segoe UI, sans-serif'><tspan font-size='30' font-weight='700' fill='#E8ECFF'>" & FORMAT ( [Sel ESI Points], "0.0" ) & "</tspan><tspan font-size='16' fill='#9AA3D0'> / 50</tspan></text>"
+			        & "<rect x='187' y='0' width='173' height='108' rx='12' fill='#161E48'/>"
+			        & "<rect x='203' y='20' width='12' height='12' rx='3' fill='#7C83FF'/>"
+			        & "<text x='223' y='31' font-family='Segoe UI, sans-serif' font-size='16' fill='#C9CFF0'>Zone</text>"
+			        & "<text x='203' y='84' font-family='Segoe UI, sans-serif'><tspan font-size='30' font-weight='700' fill='#E8ECFF'>" & FORMAT ( [Sel Zone Points], "0.0" ) & "</tspan><tspan font-size='16' fill='#9AA3D0'> / 25</tspan></text>"
+			        & "<rect x='0' y='122' width='173' height='108' rx='12' fill='#161E48'/>"
+			        & "<rect x='16' y='142' width='12' height='12' rx='3' fill='#F2B64B'/>"
+			        & "<text x='36' y='153' font-family='Segoe UI, sans-serif' font-size='16' fill='#C9CFF0'>Type</text>"
+			        & "<text x='16' y='206' font-family='Segoe UI, sans-serif'><tspan font-size='30' font-weight='700' fill='#E8ECFF'>" & FORMAT ( [Sel Size Points], "0" ) & "</tspan><tspan font-size='16' fill='#9AA3D0'> / 15</tspan></text>"
+			        & "<rect x='187' y='122' width='173' height='108' rx='12' fill='#161E48'/>"
+			        & "<rect x='203' y='142' width='12' height='12' rx='3' fill='#E86FA8'/>"
+			        & "<text x='223' y='153' font-family='Segoe UI, sans-serif' font-size='16' fill='#C9CFF0'>Star</text>"
+			        & "<text x='203' y='206' font-family='Segoe UI, sans-serif'><tspan font-size='30' font-weight='700' fill='#E8ECFF'>" & FORMAT ( [Sel Star Points], "0.0" ) & "</tspan><tspan font-size='16' fill='#9AA3D0'> / 10</tspan></text>"
+			        & "</svg>"
+			RETURN "data:image/svg+xml;utf8," & SUBSTITUTE ( _svg, "#", "%23" )
+		lineageTag: ee9eb4f3-d235-49f1-beca-ed28b821c540
+		dataCategory: ImageUrl
+
+	measure 'Planet Card SVG Right' =
+			
+			VAR _w0 = ROUND ( MIN ( 1, DIVIDE ( [Sel Radius], 1 ) / 2 ) * 400, 1 )
+			VAR _w1 = ROUND ( MIN ( 1, DIVIDE ( [Sel Mass], 1 ) / 2 ) * 400, 1 )
+			VAR _w2 = ROUND ( MIN ( 1, DIVIDE ( [Sel Density], 5.51 ) / 2 ) * 400, 1 )
+			VAR _w3 = ROUND ( MIN ( 1, DIVIDE ( [Sel Eq Temp], 255 ) / 2 ) * 400, 1 )
+			VAR _w4 = ROUND ( MIN ( 1, DIVIDE ( [Sel Star Temp], 5778 ) / 2 ) * 400, 1 )
+			VAR _svg =
+			    "<svg xmlns='http://www.w3.org/2000/svg' width='860' height='290'>"
+			        & "<text x='0' y='24' font-family='Segoe UI, sans-serif' font-size='22' font-weight='700' fill='#E8ECFF'>Comparison with Earth</text>"
+			        & "<text x='0' y='82' font-family='Segoe UI, sans-serif' font-size='17' fill='#C9CFF0'>Radius</text>"
+			        & "<text x='400' y='82' text-anchor='end' font-family='Segoe UI, sans-serif' font-size='17'><tspan font-weight='700' fill='#E8ECFF'>" & FORMAT ( [Sel Radius], "0.00" ) & " R⊕</tspan><tspan fill='#9AA3D0'> · Earth 1.00</tspan></text>"
+			        & "<rect x='0' y='94' width='400' height='10' rx='5' fill='#1A2250'/>"
+			        & "<rect x='0' y='94' width='" & _w0 & "' height='10' rx='5' fill='#4FD1E8'/>"
+			        & "<rect x='198.5' y='89' width='3' height='20' fill='#F2B64B'/>"
+			        & "<text x='460' y='82' font-family='Segoe UI, sans-serif' font-size='17' fill='#C9CFF0'>Mass</text>"
+			        & "<text x='860' y='82' text-anchor='end' font-family='Segoe UI, sans-serif' font-size='17'><tspan font-weight='700' fill='#E8ECFF'>" & FORMAT ( [Sel Mass], "0.00" ) & " M⊕</tspan><tspan fill='#9AA3D0'> · Earth 1.00</tspan></text>"
+			        & "<rect x='460' y='94' width='400' height='10' rx='5' fill='#1A2250'/>"
+			        & "<rect x='460' y='94' width='" & _w1 & "' height='10' rx='5' fill='#4FD1E8'/>"
+			        & "<rect x='658.5' y='89' width='3' height='20' fill='#F2B64B'/>"
+			        & "<text x='0' y='168' font-family='Segoe UI, sans-serif' font-size='17' fill='#C9CFF0'>Density</text>"
+			        & "<text x='400' y='168' text-anchor='end' font-family='Segoe UI, sans-serif' font-size='17'><tspan font-weight='700' fill='#E8ECFF'>" & FORMAT ( [Sel Density], "0.00" ) & " g/cm³</tspan><tspan fill='#9AA3D0'> · Earth 5.51</tspan></text>"
+			        & "<rect x='0' y='180' width='400' height='10' rx='5' fill='#1A2250'/>"
+			        & "<rect x='0' y='180' width='" & _w2 & "' height='10' rx='5' fill='#4FD1E8'/>"
+			        & "<rect x='198.5' y='175' width='3' height='20' fill='#F2B64B'/>"
+			        & "<text x='460' y='168' font-family='Segoe UI, sans-serif' font-size='17' fill='#C9CFF0'>Equilibrium temp.</text>"
+			        & "<text x='860' y='168' text-anchor='end' font-family='Segoe UI, sans-serif' font-size='17'><tspan font-weight='700' fill='#E8ECFF'>" & FORMAT ( [Sel Eq Temp], "#,0" ) & " K</tspan><tspan fill='#9AA3D0'> · Earth ≈255 K</tspan></text>"
+			        & "<rect x='460' y='180' width='400' height='10' rx='5' fill='#1A2250'/>"
+			        & "<rect x='460' y='180' width='" & _w3 & "' height='10' rx='5' fill='#4FD1E8'/>"
+			        & "<rect x='658.5' y='175' width='3' height='20' fill='#F2B64B'/>"
+			        & "<text x='0' y='254' font-family='Segoe UI, sans-serif' font-size='17' fill='#C9CFF0'>Star temperature</text>"
+			        & "<text x='400' y='254' text-anchor='end' font-family='Segoe UI, sans-serif' font-size='17'><tspan font-weight='700' fill='#E8ECFF'>" & FORMAT ( [Sel Star Temp], "#,0" ) & " K</tspan><tspan fill='#9AA3D0'> · Sun 5,778 K</tspan></text>"
+			        & "<rect x='0' y='266' width='400' height='10' rx='5' fill='#1A2250'/>"
+			        & "<rect x='0' y='266' width='" & _w4 & "' height='10' rx='5' fill='#4FD1E8'/>"
+			        & "<rect x='198.5' y='261' width='3' height='20' fill='#F2B64B'/>"
+			        & "</svg>"
+			RETURN "data:image/svg+xml;utf8," & SUBSTITUTE ( _svg, "#", "%23" )
+		lineageTag: eec9f00d-aba2-4af7-a916-9bf110bfd0bd
+		dataCategory: ImageUrl
+
 	column Column
 		isHidden
 		formatString: 0
