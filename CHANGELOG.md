@@ -2,6 +2,51 @@
 
 🇬🇧 English first, 🇵🇱 Polish translation below each entry.
 
+## 2026-12-13
+### Done
+- Stage 9 (clustering), notebook `python/planet_clustering.ipynb`: data loaded from SQL Server views with `pyodbc`, features log10(radius, mass, equilibrium temperature) + z-score, k chosen with elbow and silhouette (k = 3, silhouette 0.559).
+- k-means, silhouette and Adjusted Rand Index implemented in numpy (`python/kmeans_numpy.py`) and validated against scikit-learn (identical inertia, silhouette and ARI for k = 2–8).
+- Clusters: Small planets (3,771), Cool giants (681, median ~226 K), Hot giants (1,135, median ~1,250 K). Agreement with rule-based `PlanetClass`: ARI 0.36.
+- Result saved to SQL Server (`dw.planet_cluster`, `sql/07_planet_clusters.sql`) and exposed as `Cluster` in `bi.vw_dim_planet`; planets with a data quality flag = "Not clustered" (63).
+- Charts in `docs/img/clustering_*.png`.
+
+### Decisions
+- Windows Smart App Control blocks compiled modules of SQLAlchemy and scikit-learn on the author's machine: plain `pyodbc` for SQL, own numpy implementation for k-means.
+- k = 3 (highest silhouette) instead of forcing k = 4 to match `PlanetClass`.
+
+### Findings
+- Terrestrial, Super-Earth and Sub-Neptune form one continuous group: the radius thresholds are a convention, not a natural gap in the data.
+- Giants split by temperature (hot vs cool), which `PlanetClass` does not capture.
+- Many giants share a radius of ~12–13 R⊕, likely estimated from mass rather than measured (to verify).
+
+### Next
+- Add `Cluster` to the Power BI model and a visual; walk through `kmeans_numpy.py`.
+- Stage 10: Key insights, README, screenshots.
+
+<details>
+<summary>🇵🇱 Wersja polska</summary>
+
+### Zrobione
+- Etap 9 (klasteryzacja), notebook `python/planet_clustering.ipynb`: dane z widoków SQL Server przez `pyodbc`, cechy log10(promień, masa, temperatura równowagowa) + standaryzacja, k wybrane metodą łokcia i silhouette (k = 3, silhouette 0.559).
+- k-means, silhouette i Adjusted Rand Index napisane w numpy (`python/kmeans_numpy.py`) i sprawdzone ze scikit-learn (identyczne inertia, silhouette i ARI dla k = 2–8).
+- Klastry: Small planets (3 771), Cool giants (681, mediana ~226 K), Hot giants (1 135, mediana ~1 250 K). Zgodność z `PlanetClass`: ARI 0.36.
+- Wynik zapisany w SQL Server (`dw.planet_cluster`, `sql/07_planet_clusters.sql`) i dostępny jako `Cluster` w `bi.vw_dim_planet`; planety z flagą jakości = „Not clustered” (63).
+- Wykresy w `docs/img/clustering_*.png`.
+
+### Decyzje
+- Windows Smart App Control blokuje skompilowane moduły SQLAlchemy i scikit-learn na komputerze autora: czysty `pyodbc` do SQL, własna implementacja k-means w numpy.
+- k = 3 (najwyższe silhouette) zamiast wymuszania k = 4 pod `PlanetClass`.
+
+### Wnioski
+- Terrestrial, Super-Earth i Sub-Neptune tworzą jedną ciągłą grupę: progi promienia to konwencja, a nie naturalna przerwa w danych.
+- Olbrzymy dzielą się według temperatury (gorące i chłodne), czego `PlanetClass` nie uwzględnia.
+- Wiele olbrzymów ma promień ~12–13 R⊕, prawdopodobnie oszacowany z masy, a nie zmierzony (do sprawdzenia).
+
+### Co dalej
+- Dodać `Cluster` do modelu Power BI i wizualizację; omówić `kmeans_numpy.py`.
+- Etap 10: Key insights, README, zrzuty ekranu.
+</details>
+
 ## 2026-12-11
 ### Done
 - Page 2 "Selected planet" card: three SVG images drawn by DAX measures (`Planet Card SVG Left/Middle/Right`): planet name, type, star and R2.0 score; 2×2 tiles with score components; comparison with Earth (radius, mass, density, equilibrium temperature, star temperature) as bars with an Earth marker. Default = planet #1 by R2.0 score (`Card Planet ID` with TOPN), clicking a planet in the ranking or scatter changes it.
