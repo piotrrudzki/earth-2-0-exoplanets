@@ -9,6 +9,13 @@ table _Measures
 		formatString: #,0
 		lineageTag: 9ecba92c-9cef-46e4-b8c8-9509a0f45409
 
+	measure 'Planets KPI' = FORMAT ( [Planets], "#,0" )
+		lineageTag: a7d25908-81a3-469a-b171-712ce1452a4c
+
+	/// Text version for KPI cards: FORMAT uses the model culture (en-US), so the thousands separator is always a comma
+	measure 'Host Stars KPI' = FORMAT ( [Host Stars], "#,0" )
+		lineageTag: 1dbdaa34-0e56-47d9-9f91-bd26a7ed7b7c
+
 	measure 'Terrestrial Planets' =
 			
 			COALESCE ( CALCULATE ( [Planets], dim_planet[PlanetClass] = "Terrestrial" ), 0 )

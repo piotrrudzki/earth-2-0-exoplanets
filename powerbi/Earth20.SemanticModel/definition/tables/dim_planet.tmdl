@@ -41,6 +41,25 @@ table dim_planet
 
 		annotation SummarizationSetBy = Automatic
 
+	column Cluster
+		dataType: string
+		lineageTag: d15232ac-4772-499b-935d-45ab10ea27ca
+		summarizeBy: none
+		sourceColumn: Cluster
+		sortByColumn: ClusterOrder
+
+		annotation SummarizationSetBy = Automatic
+
+	column ClusterOrder
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: a17bbfa9-c03a-4ae6-a371-3f5bc3acf264
+		summarizeBy: none
+		sourceColumn: ClusterOrder
+
+		annotation SummarizationSetBy = Automatic
+
 	partition dim_planet = m
 		mode: import
 		source =

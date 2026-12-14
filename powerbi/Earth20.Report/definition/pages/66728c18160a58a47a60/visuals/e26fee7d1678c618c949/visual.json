@@ -27,8 +27,9 @@
                 }
               },
               "queryRef": "dim_discovery.MethodGroup",
-              "nativeQueryRef": "MethodGroup",
-              "active": true
+              "nativeQueryRef": "Method",
+              "active": true,
+              "displayName": "Method"
             }
           ]
         }

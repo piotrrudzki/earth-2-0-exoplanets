@@ -23,11 +23,12 @@
                       "Entity": "_Measures"
                     }
                   },
-                  "Property": "Planets"
+                  "Property": "Planets KPI"
                 }
               },
-              "queryRef": "_Measures.Planets",
-              "nativeQueryRef": "Planets"
+              "queryRef": "_Measures.Planets KPI",
+              "nativeQueryRef": "Planets",
+              "displayName": "Planets"
             },
             {
               "field": {
@@ -37,11 +38,12 @@
                       "Entity": "_Measures"
                     }
                   },
-                  "Property": "Host Stars"
+                  "Property": "Host Stars KPI"
                 }
               },
-              "queryRef": "_Measures.Host Stars",
-              "nativeQueryRef": "Host Stars"
+              "queryRef": "_Measures.Host Stars KPI",
+              "nativeQueryRef": "Host Stars",
+              "displayName": "Host Stars"
             },
             {
               "field": {
@@ -140,7 +142,7 @@
             }
           },
           "selector": {
-            "metadata": "_Measures.Planets"
+            "metadata": "_Measures.Planets KPI"
           }
         },
         {
@@ -154,7 +156,7 @@
             }
           },
           "selector": {
-            "metadata": "_Measures.Host Stars"
+            "metadata": "_Measures.Host Stars KPI"
           }
         },
         {
@@ -1080,7 +1082,7 @@
                 "Entity": "_Measures"
               }
             },
-            "Property": "Planets"
+            "Property": "Planets KPI"
           }
         },
         "type": "Advanced"
@@ -1094,7 +1096,7 @@
                 "Entity": "_Measures"
               }
             },
-            "Property": "Host Stars"
+            "Property": "Host Stars KPI"
           }
         },
         "type": "Advanced"

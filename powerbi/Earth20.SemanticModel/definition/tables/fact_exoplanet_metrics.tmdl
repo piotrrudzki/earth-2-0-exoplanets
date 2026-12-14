@@ -176,7 +176,5 @@ table fact_exoplanet_metrics
 				in
 				    View
 
-	changedProperty = Name
-
 	annotation PBI_ResultType = Table
 
