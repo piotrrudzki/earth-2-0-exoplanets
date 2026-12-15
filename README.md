@@ -8,7 +8,16 @@ that ranks planets by how similar they are to Earth.
 > Work in progress. See [CHANGELOG.md](CHANGELOG.md) for progress.
 
 ## Project goal
-_To be completed._
+Find the exoplanets most similar to Earth and show it in a clear dashboard – end to end, like a real BI project:
+data audit → SQL Server warehouse with data quality tests → custom score in Python → star-schema model and DAX in Power BI → clustering to validate the rule-based planet types.
+
+## Key insights
+1. **The best Earth 2.0 candidates orbit red dwarfs.** All top 8 planets by R2.0 score orbit M-type stars (TOI-700 d leads with 92.98). The first planet around a Sun-like G star, Kepler-452 b, ranks #9. M stars host only 6.8% of the planets, yet their median R2.0 score is 43.0 vs 30.1 for G stars.
+2. **Real candidates are rare.** Only 25 of 5,594 planets (flagged data excluded) score 80 or more.
+3. **Some are close.** The nearest strong candidate (R2.0 ≥ 80) is Proxima Cen b – 1.30 pc away, score 85.47.
+4. **Discoveries exploded with transit missions.** 2016 is the record year (1,468 planets); transit dominates the 2010s (86% of discoveries) and the 2020s (76%), radial velocity dominated the 2000s (78%).
+5. **"Temperate" is not "Earth-like".** 159 of 235 planets in the 180–270 K zone are gas giants – temperature alone does not find Earth 2.0, which is why the R2.0 score also rewards size.
+6. **Clustering: small-planet types are a convention, giants split by temperature.** k-means (k = 3) puts Terrestrial, Super-Earth and Sub-Neptune into one continuous group, and splits giants into *cool* (median ~226 K) and *hot* (~1,250 K). Agreement with the rule-based types: ARI 0.36.
 
 ## Data source
 [NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/), prepared as a star schema in CSV files (`data/`).
@@ -54,13 +63,31 @@ Power BI reads the data from **SQL Server Express**, not from CSV files. Data fl
 
 Power BI reads only the `bi` views: the report is decoupled from the physical tables.
 
+## Clustering (k-means)
+Notebook: [`python/planet_clustering.ipynb`](python/planet_clustering.ipynb). Question: does an algorithm find the same groups as the rule-based `PlanetClass` (which uses radius only)?
+
+* Features: log10 of radius, mass and equilibrium temperature, standardised (z-score); flagged data excluded (5,587 planets).
+* k chosen with the elbow method and silhouette score → **k = 3** (silhouette 0.559; 0.393 for k = 4).
+* k-means, silhouette and ARI are implemented in numpy ([`python/kmeans_numpy.py`](python/kmeans_numpy.py)), because Windows Smart App Control blocked the compiled scikit-learn modules on the author's machine; results were validated against scikit-learn (identical for k = 2–8).
+* The result is saved to SQL Server (`dw.planet_cluster`) and used in Power BI as the *Cluster (k-means)* slicer.
+
+| Cluster | Planets | Median radius | Median temperature | Median R2.0 |
+|---|---|---|---|---|
+| Small planets | 3,771 | 2.2 R⊕ | 752 K | 33.3 |
+| Cool giants | 681 | 12.9 R⊕ | 226 K | 29.8 |
+| Hot giants | 1,135 | 12.9 R⊕ | 1,250 K | 14.7 |
+
+![Choosing k](docs/img/clustering_choose_k.png)
+![Clusters](docs/img/clustering_clusters.png)
+![Clusters vs PlanetClass](docs/img/clustering_vs_planetclass.png)
+
 ## Screenshots
 _To be completed._
 
 ## Repository structure
 ```
 data/      CSV files (fact + dimensions)
-python/    earth20_score.py – score calculation
+python/    earth20_score.py – score calculation; planet_clustering.ipynb + kmeans_numpy.py – clustering
 sql/       SQL Server scripts (staging, warehouse, views, tests, analysis)
 powerbi/   report in .pbip format
 docs/      documentation and screenshots (docs/img)
@@ -68,5 +95,5 @@ docs/      documentation and screenshots (docs/img)
 
 ## How to run
 1. Install SQL Server Express and SSMS.
-2. Run the scripts in `sql/` in order (01 → 05). In `02_load_staging.sql` set `@DataFolder` to your `data/` folder.
+2. Run the scripts in `sql/` in order (01 → 05, then 07). In `02_load_staging.sql` set `@DataFolder` to your `data/` folder.
 3. Open `powerbi/Earth20.pbip` in Power BI Desktop. If needed, change the parameters `pServer` (default `localhost\SQLEXPRESS`) and `pDatabase` (`Earth20`) in **Transform data → Edit parameters**, then **Refresh**.

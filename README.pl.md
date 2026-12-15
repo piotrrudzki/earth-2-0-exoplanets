@@ -8,7 +8,16 @@ który porządkuje planety według podobieństwa do Ziemi.
 > Projekt w trakcie budowy. Postęp prac: [CHANGELOG.md](CHANGELOG.md).
 
 ## Cel projektu
-_Do uzupełnienia._
+Znaleźć egzoplanety najbardziej podobne do Ziemi i pokazać to w czytelnym dashboardzie – od początku do końca, jak w prawdziwym projekcie BI:
+audyt danych → hurtownia w SQL Server z testami jakości → autorski wskaźnik w Pythonie → model gwiazdy i DAX w Power BI → klasteryzacja, która weryfikuje typy planet wyznaczone regułami.
+
+## Najważniejsze wnioski
+1. **Najlepsi kandydaci na Ziemię 2.0 krążą wokół czerwonych karłów.** Cała top 8 według R2.0 krąży wokół gwiazd typu M (prowadzi TOI-700 d z wynikiem 92.98). Pierwsza planeta przy gwieździe typu G jak Słońce, Kepler-452 b, jest na 9. miejscu. Gwiazdy M to tylko 6.8% planet, a mediana R2.0 wynosi dla nich 43.0, a dla gwiazd G 30.1.
+2. **Prawdziwi kandydaci są rzadcy.** Tylko 25 z 5 594 planet (bez danych z flagą) ma wynik 80 lub więcej.
+3. **Niektórzy są blisko.** Najbliższy silny kandydat (R2.0 ≥ 80) to Proxima Cen b – 1.30 pc, wynik 85.47.
+4. **Odkrycia wystrzeliły dzięki misjom tranzytowym.** Rekordowy rok to 2016 (1 468 planet); metoda tranzytu dominuje w latach 2010. (86% odkryć) i 2020. (76%), a w latach 2000. dominowała prędkość radialna (78%).
+5. **„Umiarkowana” nie znaczy „podobna do Ziemi”.** 159 z 235 planet w strefie 180–270 K to gazowe olbrzymy – sama temperatura nie wystarcza, dlatego R2.0 daje też punkty za rozmiar.
+6. **Klasteryzacja: typy małych planet to umowa, olbrzymy dzielą się według temperatury.** k-means (k = 3) łączy Terrestrial, Super-Earth i Sub-Neptune w jedną ciągłą grupę, a olbrzymy dzieli na *chłodne* (mediana ~226 K) i *gorące* (~1 250 K). Zgodność z typami z reguł: ARI 0.36.
 
 ## Źródło danych
 [NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/), przygotowane jako schemat gwiazdy w plikach CSV (`data/`).
@@ -54,13 +63,31 @@ Power BI czyta dane z **SQL Server Express**, a nie z plików CSV. Dane przechod
 
 Power BI czyta tylko widoki `bi`: raport jest oddzielony od fizycznych tabel.
 
+## Klasteryzacja (k-means)
+Notebook: [`python/planet_clustering.ipynb`](python/planet_clustering.ipynb). Pytanie: czy algorytm znajdzie te same grupy co typy `PlanetClass` wyznaczone regułami (tylko na podstawie promienia)?
+
+* Cechy: log10 promienia, masy i temperatury równowagowej, ustandaryzowane (z-score); bez danych z flagą (5 587 planet).
+* k wybrane metodą łokcia i miarą silhouette → **k = 3** (silhouette 0.559; 0.393 dla k = 4).
+* k-means, silhouette i ARI napisane w numpy ([`python/kmeans_numpy.py`](python/kmeans_numpy.py)), bo Windows Smart App Control zablokował skompilowane moduły scikit-learn na komputerze autora; wyniki sprawdzone ze scikit-learn (identyczne dla k = 2–8).
+* Wynik zapisany w SQL Server (`dw.planet_cluster`) i użyty w Power BI jako slicer *Cluster (k-means)*.
+
+| Klaster | Planety | Mediana promienia | Mediana temperatury | Mediana R2.0 |
+|---|---|---|---|---|
+| Small planets | 3 771 | 2.2 R⊕ | 752 K | 33.3 |
+| Cool giants | 681 | 12.9 R⊕ | 226 K | 29.8 |
+| Hot giants | 1 135 | 12.9 R⊕ | 1 250 K | 14.7 |
+
+![Wybór k](docs/img/clustering_choose_k.png)
+![Klastry](docs/img/clustering_clusters.png)
+![Klastry a PlanetClass](docs/img/clustering_vs_planetclass.png)
+
 ## Zrzuty ekranu
 _Do uzupełnienia._
 
 ## Struktura repozytorium
 ```
 data/      pliki CSV (fakt + wymiary)
-python/    earth20_score.py – obliczanie wskaźnika
+python/    earth20_score.py – obliczanie wskaźnika; planet_clustering.ipynb + kmeans_numpy.py – klasteryzacja
 sql/       skrypty SQL Server (staging, hurtownia, widoki, testy, analizy)
 powerbi/   raport w formacie .pbip
 docs/      dokumentacja i zrzuty ekranu (docs/img)
@@ -68,5 +95,5 @@ docs/      dokumentacja i zrzuty ekranu (docs/img)
 
 ## Jak uruchomić
 1. Zainstaluj SQL Server Express i SSMS.
-2. Uruchom skrypty z `sql/` po kolei (01 → 05). W `02_load_staging.sql` ustaw `@DataFolder` na swój folder `data/`.
+2. Uruchom skrypty z `sql/` po kolei (01 → 05, potem 07). W `02_load_staging.sql` ustaw `@DataFolder` na swój folder `data/`.
 3. Otwórz `powerbi/Earth20.pbip` w Power BI Desktop. W razie potrzeby zmień parametry `pServer` (domyślnie `localhost\SQLEXPRESS`) i `pDatabase` (`Earth20`) w **Transform data → Edit parameters**, potem **Refresh**.
