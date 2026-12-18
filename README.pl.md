@@ -5,7 +5,9 @@
 Dashboard Power BI (2 strony) o egzoplanetach z autorskim wskaźnikiem **R2.0 score**,
 który porządkuje planety według podobieństwa do Ziemi.
 
-> Projekt w trakcie budowy. Postęp prac: [CHANGELOG.md](CHANGELOG.md).
+**Technologie:** SQL Server (T-SQL) · Python (pandas, numpy, matplotlib) · Power BI (Power Query, DAX, PBIP) · Git
+
+Historia projektu: [CHANGELOG.md](CHANGELOG.md).
 
 ## Cel projektu
 Znaleźć egzoplanety najbardziej podobne do Ziemi i pokazać to w czytelnym dashboardzie – od początku do końca, jak w prawdziwym projekcie BI:
@@ -82,7 +84,13 @@ Notebook: [`python/planet_clustering.ipynb`](python/planet_clustering.ipynb). Py
 ![Klastry a PlanetClass](docs/img/clustering_vs_planetclass.png)
 
 ## Zrzuty ekranu
-_Do uzupełnienia._
+**Strona 1 – Overview:** KPI, odkrycia w czasie, metody odkryć, typy planet i klasy gwiazd.
+
+![Overview](docs/img/dashboard_overview.png)
+
+**Strona 2 – Where is Earth?:** top 8 według R2.0, wykres promień × temperatura ze strefą umiarkowaną, karta wybranej planety w porównaniu z Ziemią.
+
+![Where is Earth?](docs/img/dashboard_where_is_earth.png)
 
 ## Struktura repozytorium
 ```

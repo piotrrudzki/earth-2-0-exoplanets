@@ -2,6 +2,37 @@
 
 🇬🇧 English first, 🇵🇱 Polish translation below each entry.
 
+## 2026-12-18
+### Done
+- Power BI: `Cluster` column (k-means) in `dim_planet` and a *Cluster (k-means)* slicer on page 1.
+- KPI cards use text measures `Planets KPI` / `Host Stars KPI` (`FORMAT(…, "#,0")`), so the thousands separator is a comma regardless of Windows regional settings.
+- README (EN + PL): project goal, tech stack, 6 key insights, clustering section with charts, dashboard screenshots, how to run.
+- Stage 9 (clustering) and stage 10 (insights + documentation) closed.
+
+### Decisions
+- Publication without Power BI Service (requires a work or school account): the dashboard is presented with screenshots in the README; the `.pbip` project can be opened in Power BI Desktop.
+
+### Future work
+- NASA Exoplanet Archive API (TAP, table `pscomppars`) for automatic refresh; ESI would have to be calculated in the pipeline, because the archive does not provide it.
+- Check whether giant radii of ~12–13 R⊕ are estimated from mass rather than measured.
+
+<details>
+<summary>🇵🇱 Wersja polska</summary>
+
+### Zrobione
+- Power BI: kolumna `Cluster` (k-means) w `dim_planet` i slicer *Cluster (k-means)* na stronie 1.
+- Karty KPI używają miar tekstowych `Planets KPI` / `Host Stars KPI` (`FORMAT(…, "#,0")`), więc separatorem tysięcy jest przecinek niezależnie od ustawień regionalnych Windows.
+- README (EN + PL): cel projektu, technologie, 6 najważniejszych wniosków, sekcja klasteryzacji z wykresami, zrzuty dashboardu, jak uruchomić.
+- Etap 9 (klasteryzacja) i etap 10 (wnioski + dokumentacja) zamknięte.
+
+### Decyzje
+- Publikacja bez Power BI Service (wymaga konta firmowego lub szkolnego): dashboard pokazany na zrzutach w README; projekt `.pbip` można otworzyć w Power BI Desktop.
+
+### Przyszłe kroki
+- API NASA Exoplanet Archive (TAP, tabela `pscomppars`) do automatycznego odświeżania; ESI trzeba by liczyć w pipeline, bo archiwum go nie udostępnia.
+- Sprawdzić, czy promienie olbrzymów ~12–13 R⊕ są szacowane z masy, a nie mierzone.
+</details>
+
 ## 2026-12-13
 ### Done
 - Stage 9 (clustering), notebook `python/planet_clustering.ipynb`: data loaded from SQL Server views with `pyodbc`, features log10(radius, mass, equilibrium temperature) + z-score, k chosen with elbow and silhouette (k = 3, silhouette 0.559).
